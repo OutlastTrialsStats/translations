@@ -104,7 +104,7 @@
       "monitor": "TOTStatsMonitor",
       "privacyPolicy": "informativa sulla privacy",
       "github": "GitHub",
-      "linkAccountFaq": "reclama il tuo profilo",
+      "linkAccountFaq": "rivendica il tuo profilo",
       "hideProfileFaq": "Come nascondo il mio profilo?",
       "deleteAccountFaq": "Come posso eliminare il mio account?",
       "leaderboards": "classifiche",
@@ -441,7 +441,7 @@
     }
   },
   "home": {
-    "evaluationCta": null,
+    "evaluationCta": "Vota ora",
     "hero": {
       "title": "The Outlast Trials Stats",
       "subline": "Statistiche, classifiche, mappe & skins. Tutto in un unico posto."
@@ -513,10 +513,10 @@
     "faqHint": "Domande sul monitoraggio, sugli aggiornamenti o sul tuo profilo?",
     "faqLink": "Leggi le FAQ",
     "kofi": {
-      "eyebrow": null,
-      "title": null,
-      "description": null,
-      "action": null
+      "eyebrow": "Relazione Investitori Murkoff",
+      "title": "Investi in un domani migliore",
+      "description": "Murkoff rende il mondo un posto migliore, un Reagente alla volta. Diventa un investitore: le tue donazioni finanziano i nostri server, dati e nuovi esperimenti. Gratuito per ogni Reagente, senza pubblicità.",
+      "action": "Diventa un investitore"
     },
     "topPlayers": "I Giocatori Migliori",
     "errors": {
@@ -537,21 +537,21 @@
     "sortMostOwned": "Più Comuni",
     "sortRarest": "Più Rari",
     "sortMostEquipped": "Più Equipaggiati",
-    "sortTopCollectors": null,
-    "cosmeticSearchPlaceholder": null,
-    "cosmeticRarityGroup": null,
-    "cosmeticsOwned": null,
+    "sortTopCollectors": "Collezionisti",
+    "cosmeticSearchPlaceholder": "Cerca accessori",
+    "cosmeticRarityGroup": "Rarità",
+    "cosmeticsOwned": "Accessori posseduti",
     "cosmeticType": "Tipo",
     "cosmeticTypeAll": "Tutti",
     "cosmeticGroupCharacter": "Personaggio",
     "cosmeticGroupProfile": "Profilo",
     "cosmeticGroupCell": "Cella",
-    "cosmeticGroupSkins": null,
+    "cosmeticGroupSkins": "Skin & Pose",
     "cosmeticExcludedGroup": "Categorie",
     "cosmeticFilterNone": "Nessuna Categoria",
-    "cosmeticObtainGroup": null,
-    "cosmeticFlagOnly": null,
-    "cosmeticFlagHide": null,
+    "cosmeticObtainGroup": "Provenienza",
+    "cosmeticFlagOnly": "Solo",
+    "cosmeticFlagHide": "Nascondi",
     "subtitle": "Scopri la tua posizione tra tutti i reagenti",
     "trialsProgram": "Programma",
     "trialsTrial": "Test",
@@ -608,15 +608,15 @@
       "IGNORE": "Questo oggetto è stato volutamente nascosto dalle classifiche normali."
     },
     "excludedLabel": {
-      "DATAMINE": null,
-      "WIP_ITEM": null,
-      "DEFAULT_ITEM": null,
-      "IGNORE": null
+      "DATAMINE": "Glitch",
+      "WIP_ITEM": "In lavorazione",
+      "DEFAULT_ITEM": "Oggetto default",
+      "IGNORE": "Nascosto"
     },
     "legacyHint": "Oggetto legacy - Questo accessorio è stato rimosso dal gioco e non è più ottenibile.",
-    "legacyLabel": null,
-    "dlcHint": null,
-    "dlcLabel": null,
+    "legacyLabel": "Legacy",
+    "dlcHint": "Oggetto DLC — questo accessorio si trova in un DLC a pagamento.",
+    "dlcLabel": "DLC",
     "loadingDetails": "Caricamento dettagli accessorio...",
     "errorTitle": "Errore nel caricamento accessorio",
     "errorMessage": "Impossibile caricare i dettagli dell'accessorio. Riprova più tardi.",
@@ -638,101 +638,101 @@
       "rarity": "Rarità",
       "thumbnailAlt": "Anteprima di {name}",
       "loadError": "Errore caricamento dettagli accessorio",
-      "descriptionTitle": null,
-      "obtainTitle": null,
-      "availabilityTitle": null,
-      "glitchedLegacyHint": null,
-      "variantsTitle": null,
-      "partsTitle": null,
-      "partOfTitle": null,
-      "currentVariant": null,
-      "event": null,
-      "unreleasedHint": null,
-      "unreleasedLabel": null,
-      "noCatalogHint": null,
-      "rarityRank": null,
-      "rarityRankType": null,
+      "descriptionTitle": "Descrizione",
+      "obtainTitle": "Come ottenerlo",
+      "availabilityTitle": "Disponibilità",
+      "glitchedLegacyHint": "Rimosso dal gioco. Poteva essere trovato solo attraverso un glitch e non è più ottenibile.",
+      "variantsTitle": "Varianti",
+      "partsTitle": "Parti d'abito",
+      "partOfTitle": "Parte di",
+      "currentVariant": "Corrente",
+      "event": "Evento",
+      "unreleasedHint": "Quest'oggetto non è stato ancora rilasciato. È stato trovato nei file di gioco e non può essere ottenuto.",
+      "unreleasedLabel": "Non rilasciato",
+      "noCatalogHint": "Non ci sono ancora dati di gioco per quest'oggetto, perciò descrizioni, rarità e provenienza sono sconosciuti.",
+      "rarityRank": "#{rank} più raro su {total}",
+      "rarityRankType": "#{rank} {type} più raro su {total}",
       "stats": {
-        "title": null,
-        "owners": null,
-        "ownerShare": null,
-        "equipped": null,
-        "equipRate": null,
-        "belowPercent": null
+        "title": "Possesso",
+        "owners": "Possessori",
+        "ownerShare": "Dei giocatori tracciati",
+        "equipped": "Equipaggiato",
+        "equipRate": "Dei possessori lo porta",
+        "belowPercent": "<{percent}"
       },
       "facts": {
-        "title": null,
-        "slot": null,
-        "featureSwitch": null,
-        "defaultItem": null,
-        "sourceNote": null,
-        "yes": null,
+        "title": "Fatti",
+        "slot": "Slot",
+        "featureSwitch": "Contenuto",
+        "defaultItem": "Sbloccato per tutti",
+        "sourceNote": "Note dati gioco",
+        "yes": "Sì",
         "slots": {
-          "PropSmall": null,
-          "PropMedium": null,
-          "Hacking": null,
-          "Chem": null,
-          "Pharma": null,
-          "Amp": null,
-          "Spec": null,
-          "DoorBlocker": null
+          "PropSmall": "Oggetto piccolo",
+          "PropMedium": "Oggetto medio",
+          "Hacking": "Artefatto jammer",
+          "Chem": "Artefatto accecante",
+          "Pharma": "Artefatto curativo",
+          "Amp": "Artefatto stordente",
+          "Spec": "Artefatto a raggi x",
+          "DoorBlocker": "Artefatto barricante"
         },
         "featureSwitches": {
-          "dlc1": null,
-          "dlc2": null,
-          "dlc3": null,
-          "preorder": null,
-          "prestige": null
+          "dlc1": "DLC 1",
+          "dlc2": "DLC 2",
+          "dlc3": "DLC 3",
+          "preorder": "Bonus preordine",
+          "prestige": "Premio prestigio"
         }
       },
       "sources": {
-        "BATTLE_PASS": null,
-        "BATTLE_PASS_UNNAMED": null,
-        "SHOP": null,
-        "TASK": null,
-        "TASK_UNNAMED": null,
-        "REWARD_BOX": null,
-        "LEVEL": null,
-        "RELEASE": null,
-        "TRIAL_REWARD": null,
-        "COMMUNITY_EVENT": null,
-        "INVASION": null,
-        "PROGRESSION": null,
-        "BADGE": null,
-        "position": null,
-        "cost": null,
-        "premiumUnlock": null,
-        "timeLimited": null,
-        "released": null,
-        "milestone": null,
-        "rewardTier": null,
+        "BATTLE_PASS": "Catalogo {name}",
+        "BATTLE_PASS_UNNAMED": "Catalogo",
+        "SHOP": "Negozio",
+        "TASK": "Attività: {name}",
+        "TASK_UNNAMED": "Attività",
+        "REWARD_BOX": "Box premio",
+        "LEVEL": "Raggiungi il livello {level}",
+        "RELEASE": "Raggiungi la rinascita {count}",
+        "TRIAL_REWARD": "Premio test",
+        "COMMUNITY_EVENT": "Evento comunitario {name}",
+        "INVASION": "Rango Invasione {name}",
+        "PROGRESSION": "Premio progresso",
+        "BADGE": "Premio encomio: {name}",
+        "position": "Pagina {page}, slot {slot}",
+        "cost": "{cost} {currency}",
+        "premiumUnlock": "Sblocco premium: {cost}",
+        "timeLimited": "A tempo limitato",
+        "released": "Rilasciato {date}",
+        "milestone": "Traguardo {amount}",
+        "rewardTier": "Livello {amount}",
         "currencies": {
-          "BATTLE_PASS_TOKEN": null,
-          "EVENT_TOKEN": null,
-          "PREMIUM_TOKEN": null
+          "BATTLE_PASS_TOKEN": "Sigilli",
+          "EVENT_TOKEN": "Token evento",
+          "PREMIUM_TOKEN": "Monete Murkoff"
         },
         "pools": {
-          "RewardBox": null,
-          "RewardBox_RareEpic": null,
-          "RewardBox_Legendary": null
+          "RewardBox": "Pool standard",
+          "RewardBox_RareEpic": "Pool raro",
+          "RewardBox_Legendary": "Pool leggendario"
         }
       }
     },
     "rarities": {
-      "BASIC": null,
-      "ADVANCED": null,
-      "EVENT": null,
-      "CLASSIFIED": null,
-      "DELUXE": null
+      "BASIC": "Base",
+      "ADVANCED": "Potenziata",
+      "EVENT": "Evento",
+      "CLASSIFIED": "Confidenziale",
+      "DELUXE": "Deluxe"
     },
     "obtainCategories": {
-      "DLC": null,
-      "STARTER": null,
-      "CATALOG": null,
-      "TRIALS": null,
-      "INVASION": null,
-      "TWITCH": null,
-      "OTHER": null
+      "DLC": "DLC",
+      "STARTER": "Starter",
+      "CATALOG": "Catalogo",
+      "TRIALS": "Test",
+      "INVASION": "Invasione",
+      "TWITCH": "Twitch Drops",
+      "OTHER": "Altro"
     }
   },
   "siteFooter": {
@@ -792,67 +792,67 @@
   },
   "profileHighlights": {
     "groups": {
-      "ADMIN": null,
-      "MODERATOR": null,
-      "RED_BARRELS_EMPLOYEE": null,
-      "WHISTLEBLOWER": null
+      "ADMIN": "Admin",
+      "MODERATOR": "Moderatore",
+      "RED_BARRELS_EMPLOYEE": "Dipendente Red Barrels",
+      "WHISTLEBLOWER": "Murkoff Whistleblower"
     }
   },
   "badges": {
     "subtitle": "Colleziona e mostra i tuoi traguardi",
     "retiredTitle": "Non Più Assegnato",
     "retired": "Questo encomio non viene più assegnato perché il gioco non fornisce più questa informazione.",
-    "rankedFirstIn": null,
-    "earnedAt": null,
-    "unknownDescription": null,
+    "rankedFirstIn": "#1 classificato in",
+    "earnedAt": "Ricevuto: {date}",
+    "unknownDescription": "Encomio sconosciuto",
     "definitions": {
       "RED_BARRELS_EMPLOYEE": {
-        "description": null
+        "description": "Account del team di Red Barrels"
       },
       "TOTSTATS_STAFF": {
-        "description": null
+        "description": "Membri del team di Outlast Trials Stats"
       },
       "LOG_FLAG": {
-        "description": null
+        "description": "Account col flag profilo \"LOG_FLAG\""
       },
       "CONTRIBUTOR": {
-        "description": null
+        "description": "Giocatori che hanno contribuito inviando il proprio ID profilo per il tracciamento"
       },
       "MAP_CONTRIBUTOR": {
-        "description": null
+        "description": "Giocatori che hanno contribuito ai contenuti in mappe di Outlast Trials Stats"
       },
       "WHISTLEBLOWER": {
-        "description": null
+        "description": "Creatori di contenuti del programma partner ufficiale di Red Barrels, Murkoff Whistleblowers"
       },
       "CLOSED_BETA_ACCOUNT": {
-        "description": null
+        "description": "L'account è stato creato durante la fase di closed beta"
       },
       "EARLY_ACCESS_ACCOUNT": {
-        "description": null
+        "description": "L'account è stato creato durante la fase d'accesso anticipato"
       },
       "SPECIAL_ACCESS_ACCOUNT": {
-        "description": null
+        "description": "Questi account hanno avuto accesso al gioco durante la fase di sviluppo pre-rilascio, quando ancora non era giocabile pubblicamente"
       },
       "REAGENT_RELEASES_100": {
-        "description": null
+        "description": "Veterani che hanno rilasciato più di 100 reagenti"
       },
       "REAGENT_RELEASES_250": {
-        "description": null
+        "description": "Giocatori esperti che hanno rilasciato oltre 250 reagenti"
       },
       "REAGENT_RELEASES_500": {
-        "description": null
+        "description": "Maestri assoluti che hanno rilasciato oltre 500 reagenti"
       },
       "ALL_ITEMS_COLLECTED": {
-        "description": null
+        "description": "Giocatori che hanno collezionato ogni oggetto presente nel gioco"
       },
       "SPEED_RUNNER": {
-        "description": null
+        "description": "Giocatori che hanno ottenuto il tempo di completamento più veloce di tutti in almeno un test"
       },
       "RECORD_HOLDER": {
-        "description": null
+        "description": "Giocatori classificati #1 in almeno una categoria della classifica generale"
       },
       "PERFECT_SUBJECT": {
-        "description": null
+        "description": "Reagente modello di Murkoff — ha ottenuto il voto perfetto A+ in tutti i test a difficoltà Neurochirurgia"
       }
     }
   },
@@ -1035,7 +1035,7 @@
     },
     "visibility": {
       "hidden": "Profilo nascosto dal proprietario",
-      "profileHiddenEyebrow": null,
+      "profileHiddenEyebrow": "Confidenziale",
       "profileHiddenTitle": "Profilo Nascosto",
       "profileHidden": "Questo profilo è stato nascosto dal proprietario.",
       "profileHiddenNoticeTitle": "Il profilo è nascosto",
@@ -1043,9 +1043,9 @@
       "visibleToYou": "Visibile a te"
     },
     "dataDeletion": {
-      "title": null,
-      "message": null,
-      "cancel": null
+      "title": "Profilo in coda per l'eliminazione",
+      "message": "Tutti i dati di questo profilo verranno eliminati in data {date}.",
+      "cancel": "Annulla nelle impostazioni"
     },
     "tabErrors": {
       "statsTitle": "Impossibile caricare le statistiche",
@@ -1340,8 +1340,8 @@
         "description": "Aiutaci a tradurre OutlastTrialsStats nella tua lingua su GitHub"
       },
       "kofi": {
-        "title": null,
-        "description": null
+        "title": "Supportaci",
+        "description": "Aiutaci a coprire i costi dei server e mantenere in vita Outlast Trials Stats"
       },
       "contribute": {
         "description": "App Companion con Discord Rich Presence che ci aiuta a trovare nuovi giocatori"
@@ -1355,7 +1355,7 @@
   "auth": {
     "login": "Accedi",
     "logout": "Esci",
-    "login_benefit": "Collega il tuo account Discord per reclamare il tuo profilo di gioco e accedere a funzionalità personali.",
+    "login_benefit": "Collega il tuo account Discord per rivendicare il tuo profilo di gioco e accedere a funzionalità personali.",
     "login_with_discord": "Accedi con Discord",
     "login_notice": "I nostri {terms} si applicano al tuo accesso. Gli account sono per chiunque abbia 16 anni o più; sotto i 18 anni soltanto col consenso di un genitore o tutore legale. Come gestiamo i tuoi dati: {privacy}.",
     "login_notice_terms": "Termini d'uso",
@@ -1368,16 +1368,16 @@
     "error_getting_url": "URL di autorizzazione Discord non recuperato",
     "view_profile": "Mostra Profilo",
     "discord_account": "Account Discord",
-    "claim_profile": "Reclama Profilo",
+    "claim_profile": "Rivendica Profilo",
     "claim_profile_description": "Seleziona il tuo profilo di gioco dalle piattaforme collegate al tuo Discord.",
-    "claim": "Reclama",
+    "claim": "Rivendica",
     "claim_success": "Profilo collegato con successo!",
     "claim_failed": "Reclamo profilo fallito",
     "loading_connections": "Caricamento piattaforme collegate...",
     "failed_load_connections": "Caricamento piattaforme fallito",
     "no_profile_found": "Nessun profilo trovato",
-    "already_claimed": "Già reclamato",
-    "linked_to_you": null,
+    "already_claimed": "Già rivendicato",
+    "linked_to_you": "Collegato al tuo account",
     "profile_pending": "Ricerca in corso...",
     "claim_pending": "Pre-seleziona",
     "claim_pending_success": "Stiamo cercando il tuo profilo. Verrà collegato automaticamente una volta trovato.",
@@ -1393,30 +1393,30 @@
     "already_linked_title": "Già Collegato",
     "already_linked_description": "Il tuo account Discord è già collegato a un profilo di gioco.",
     "go_to_profile": "Vai al mio profilo",
-    "add_profile": null,
+    "add_profile": "Aggiungi profilo di gioco",
     "continue": "Continua",
     "continue_to_maps": "Continua alle Mappe",
-    "link_claim_hint": null,
-    "link_claim_action": null,
-    "no_connections_claim": null,
-    "claim_not_found_hint": null,
+    "link_claim_hint": "Non riesci a collegare il tuo profilo automaticamente?",
+    "link_claim_action": "Richiedi un controllo manuale con prove",
+    "no_connections_claim": "Nessuna piattaforma di gioco collegata a Discord. Connecti Steam, PlayStation, o Xbox nelle tue impostazioni Discord, o richiedi un controllo manuale presentando screenshot come prova.",
+    "claim_not_found_hint": "Il tuo profilo non viene mostrato o non può essere trovato?",
     "page_title": "Collega Account",
     "page_subtitle": "Collega il tuo profilo di gioco al tuo account Discord",
     "step_1_title": "Collega piattaforma a Discord",
     "step_1_desc": "Nelle Impostazioni Discord → {connections}, collega il tuo account Steam, PlayStation, Xbox o Epic.",
     "steps": {
-      "discord_desc": null,
-      "profile_desc": null,
-      "done": null,
-      "done_desc": null
+      "discord_desc": "Accedi cosicché riusciamo a vedere le piattaforme collegate al tuo Discord.",
+      "profile_desc": "Scegli il tuo profilo di gioco o verificalo con il tuo codice amico.",
+      "done": "Fatto",
+      "done_desc": "Le tue statistiche, encomi e impostazioni sono pronti."
     },
     "verification": {
       "method_title": "Come vuoi collegare il tuo profilo?",
       "method_discord_title": "Connessioni Discord",
       "method_discord_desc": "Scegli il tuo profilo dall'account Steam, PlayStation o Xbox collegato al tuo account Discord.",
       "method_friend_code_badge": "Tutte le piattaforme",
-      "method_friend_request_title": null,
-      "method_friend_request_desc": null,
+      "method_friend_request_title": "Richiesta d'amicizia",
+      "method_friend_request_desc": "Prova che il profilo è tuo accettando una richiesta d'amicizia dal nostro bot in gioco e rimuovendola subito dopo.",
       "change_method": "Scegli un altro metodo",
       "claim_fallback_title": "La rivendicazione non funziona?",
       "claim_fallback_desc": "Verifica il tuo profilo col tuo codice amico. Funziona per ogni piattaforma, anche se una connessione è elencata qui.",
@@ -1453,8 +1453,8 @@
         "INVALID_FRIEND_CODE_FORMAT": "Per favore inserisci un codice amico valido nel formato XXXX-XXXX.",
         "PROFILE_NOT_VERIFIABLE": "Questo profilo non può essere verificato. Contatta il supporto se pensi che sia un errore.",
         "USER_ALREADY_LINKED": "Il tuo account è già collegato ad un profilo di gioco.",
-        "ALREADY_LINKED_TO_YOU": null,
-        "LINK_LIMIT_REACHED": null,
+        "ALREADY_LINKED_TO_YOU": "Questo profilo è già collegato al tuo account.",
+        "LINK_LIMIT_REACHED": "Hai raggiunto il limite dei profili collegati.",
         "SOURCE_UNAVAILABLE": "La nostra fonte dati di gioco non è attualmente disponibile. Riprova più tardi.",
         "SOURCE_ERROR": "I server di gioco hanno ritornato un errore. Riprova più tardi.",
         "STAFF_OVERRIDE": "La verifica è stata interrotta perché un membro dello staff ha cambiato il profilo collegato.",
@@ -1464,19 +1464,19 @@
         "GENERIC": "Si è verificato un errore. Riprova."
       },
       "friend_request": {
-        "intro": null,
-        "resolving_desc": null,
-        "title": null,
-        "desc": null,
-        "desc_named": null,
-        "title_remove": null,
-        "desc_remove": null,
-        "waiting": null,
-        "waiting_remove": null,
-        "instruction_1": null,
-        "instruction_2": null,
-        "instruction_3": null,
-        "removal_hint": null
+        "intro": "Cerchiamo il tuo profilo e il nostro bot {bot} invia una richiesta d'amicizia in gioco. Accetta la richiesta e poi rimuovilo dalla tua lista. Non appena il bot verrà rimosso, il tuo profilo sarà collegato al tuo account Discord.",
+        "resolving_desc": "Stiamo controllando il tuo profilo. Normalmente ci vogliono alcuni secondi.",
+        "title": "Accetta la richiesta d'amicizia del nostro bot",
+        "desc": "Il nostro bot {bot} ha inviato una richiesta d'amicizia al tuo profilo. Accettala in gioco.",
+        "desc_named": "Il nostro bot {bot} ha inviato una richiesta d'amicizia a {name}. Accettala in gioco.",
+        "title_remove": "Ora rimuovi il nostro bot",
+        "desc_remove": "La richiesta è stata accettata. Rimuovi {bot} dalla tua lista amici nel gioco per completare la verifica.",
+        "waiting": "In attesa che tu accetti la richiesta...",
+        "waiting_remove": "In attesa che tu rimuova il bot...",
+        "instruction_1": "Avvia The Outlast Trials e apri il menu amici.",
+        "instruction_2": "Accetta la richiesta d'amicizia di {bot}.",
+        "instruction_3": "Rimuovi {bot} dalla tua lista amici e tieni aperta questa pagina. Collegeremo il tuo profilo non appena il bot verrà rimosso.",
+        "removal_hint": "Accettare soltanto non sarà sufficiente per il collegamento, rimuovere il bot è la prova che garantisce che il profilo sia il tuo. Se hai rifiutato la richiesta, annulla e riprova da capo."
       }
     }
   },
@@ -1490,8 +1490,8 @@
     "saving": "Salvataggio…",
     "saved": "Salvato",
     "saveError": "Salvataggio fallito",
-    "loadError": null,
-    "loadRetry": null,
+    "loadError": "Non siamo riusciti a caricare le impostazioni di questo profilo.",
+    "loadRetry": "Riprova",
     "visibleTabs": "Schede visibili",
     "visibleTabsHint": "Si applica solo quando il tuo profilo è visibile.",
     "visibleTabItems": {
@@ -1507,19 +1507,19 @@
       "hint": "Disponibile mentre il tuo profilo è nascosto."
     },
     "accounts": {
-      "title": null,
-      "description": null,
-      "unknownName": null,
-      "primaryBadge": null,
-      "makePrimary": null,
-      "primarySuccess": null,
-      "primaryFailed": null,
-      "linkedOn": null,
-      "limitReached": null,
-      "unlinkConfirm": null,
-      "addChip": null,
-      "actions": null,
-      "wipeScheduled": null
+      "title": "Profili di Gioco",
+      "description": "Questi profili di gioco sono collegati al tuo account Discord. Il tuo profilo principale viene usato per il bot Discord, crediti mappa e il profilo collegato nel menu.",
+      "unknownName": "Profilo sconosciuto",
+      "primaryBadge": "Profilo principale",
+      "makePrimary": "Imposta come principale",
+      "primarySuccess": "Profilo principale aggiornato.",
+      "primaryFailed": "Errore nel cambio profilo principale",
+      "linkedOn": "Collegato il {date}",
+      "limitReached": "Hai raggiunto il limite di {max} profili collegati.",
+      "unlinkConfirm": "Sei sicuro di voler scollegare {name} dal tuo account Discord? Puoi ricollegarlo di nuovo successivamente.",
+      "addChip": "Aggiungi",
+      "actions": "Azioni profilo",
+      "wipeScheduled": "Eliminazione dati programmata"
     },
     "profileDetails": {
       "title": "Cosa vedono gli altri",
@@ -1622,7 +1622,7 @@
     "deleteProfile": {
       "sectionTitle": "Zona Pericolosa",
       "title": "Elimina Dati Profilo",
-      "profileTitle": null,
+      "profileTitle": "Elimina i dati di {name}",
       "hint": "Cancella tutti i dati salvati su outlasttrialsstats.com. Non avrà alcun effetto sul gioco, il tuo accesso a Discord e profilo collegato rimarranno intatti.",
       "whatHeader": "Verranno eliminati i seguenti:",
       "whatItems": [
@@ -1636,13 +1636,13 @@
       ],
       "button": "Elimina tutti i dati del profilo",
       "confirmTitle": "Eliminare tutti i dati del profilo?",
-      "profileConfirmTitle": null,
+      "profileConfirmTitle": "Eliminare tutti i dati di {name}?",
       "confirmText": "Tutte le tue statistiche, gli accessori, encomi, dati Invasione, test e pacchetti del negozi verranno rimossi del tutto. Il tuo profilo sarà nascosto e bloccato da future collezioni fino al momento in cui non deciderai tu stesso di riattivarlo e di renderlo nuovamente visibile. Il tuo account Discord e profilo collegato resteranno intatti.",
       "gracePeriod": "I tuoi dati verranno eliminati dopo 7 giorni. Fino a quel momento puoi annullare l'eliminazione dalle impostazioni.",
       "understand": "Comprendo che i miei dati del profilo verranno eliminati per sempre tra 7 giorni.",
       "scheduled": "I dati del tuo profilo verranno eliminati il {date}.",
       "scheduledTitle": "I dati profilo verranno eliminati il {date}",
-      "profileScheduledTitle": null,
+      "profileScheduledTitle": "I dati di {name} saranno eliminati il {date}",
       "scheduledHint": "Puoi annullare l'eliminazione fino ad allora.",
       "cancelButton": "Annulla eliminazione",
       "cancelled": "L'eliminazione dei dati del tuo profilo è stata annullata.",
@@ -1680,7 +1680,7 @@
         "sections": {
           "account": "Account",
           "linkedProfile": "Profilo collegato",
-          "linkedProfiles": null,
+          "linkedProfiles": "Profili collegati",
           "profileSettings": "Profile settings",
           "processingBlock": "Blocco processato",
           "leaderboardModeration": "Moderazione classifica",
@@ -1693,8 +1693,8 @@
           "recentTrials": "Test recenti",
           "joinedEvents": "Eventi partecipati",
           "verifications": "Verifiche",
-          "pendingClaims": "Reclami in attesa",
-          "claimRequests": null,
+          "pendingClaims": "Rivendicazioni in attesa",
+          "claimRequests": "Richieste rivendicazione",
           "auditEntries": "Log attività"
         }
       },
@@ -1707,7 +1707,7 @@
         "I token di accesso a Discord che abbiamo salvato (non appena darai conferma; faremo la revoca direttamente a Discord)",
         "Il tuo link profilo, richieste in attesa e cronologia verifiche"
       ],
-      "deleteKeptHint": null,
+      "deleteKeptHint": "Le richieste di rivendicazione che invii restano memorizzate come prova del collegamento, senza il tuo account.",
       "profileChoiceTitle": "Cosa dovrebbe accadere al tuo profilo di gioco collegato?",
       "profileKeep": "Mantieni il mio profilo di gioco sul sito",
       "profileKeepHint": "Il tuo profilo rimane sul sito come quello di qualsiasi altro giocatore senza un account, con le impostazioni di visibilità attuali. la tua bio, nazione, test preferito e link ai social verranno rimossi. Per cambiarli in un secondo momento, dovrai ricollegare il tuo profilo.",
@@ -1729,8 +1729,8 @@
       "staffBlocked": "Gli account dello staff non possono essere cancellati da qui. Prima chiedi ad un admin di rimuovere il tuo ruolo da staff."
     },
     "accountSection": {
-      "title": null,
-      "description": null
+      "title": "Account & Dati",
+      "description": "Scarica una copia dei tuoi dati o cancella il tuo profilo sul sito."
     }
   },
   "profileDeletionRequest": {
@@ -1778,7 +1778,7 @@
       "confirm": "Sono il proprietario del profilo e comprendo che la sua eliminazione sia permanente.",
       "confirmRequired": "Si prega di confermare prima di inviare la richiesta.",
       "submit": "Invia richiesta di eliminazione",
-      "privacyNote": null,
+      "privacyNote": "Utilizziamo le tue informazioni solo per gestire questa richiesta. Soltanto lo staff le vede, il tuo contatto, messaggi e screenshot verranno eliminati a fine gestione del caso. Manteniamo lo stato e le date in modo che il tuo link status continui a funzionare.",
       "privacyLink": "Informativa sulla privacy"
     },
     "screenshots": {
@@ -1796,12 +1796,12 @@
     "success": {
       "title": "Richiesta ricevuta",
       "desc": "Controlleremo che il profilo sia tuo e potremmo ricontattarti. Una volta confermato, le statistiche verranno cancellate e il profilo nascosto.",
-      "statusLabel": null,
-      "statusHint": null,
-      "copy": null,
-      "copied": null,
-      "copyFailed": null,
-      "openStatus": null,
+      "statusLabel": "Il tuo link status",
+      "statusHint": "Salva questo link. È l'unico modo per controllare lo stato della tua richiesta. Questo browser lo memorizza anche sotto la categoria Le Mie Richieste.",
+      "copy": "Copia link",
+      "copied": "Link copiato",
+      "copyFailed": "Non è stato possibile copiare il link. Selezionalo e copialo a mano.",
+      "openStatus": "Mostra stato",
       "another": "Invia un'altra richiesta"
     }
   },
@@ -1942,7 +1942,7 @@
     "save": "Salva",
     "loading": "Caricamento...",
     "retry": "Riprova",
-    "errorEyebrow": null,
+    "errorEyebrow": "Segnale perso",
     "scrollToTop": "Torna in cima"
   },
   "trials": {
@@ -2231,46 +2231,46 @@
     }
   },
   "notifications": {
-    "title": null,
-    "open": null,
-    "empty": null,
-    "markAllRead": null,
+    "title": "Notifiche",
+    "open": "Apri le notifiche",
+    "empty": "Ancora nessuna notifica",
+    "markAllRead": "Segna tutto come già letto",
     "types": {
       "BADGE_GRANTED": {
-        "title": null,
-        "body": null
+        "title": "Encomio ricevuto",
+        "body": "Il tuo profilo ha ricevuto l'encomio {badge}."
       },
       "BADGE_REVOKED": {
-        "title": null,
-        "body": null
+        "title": "Encomio rimosso",
+        "body": "L'encomio {badge} è stato rimosso dal tuo profilo."
       },
       "TOPLIST_EXCLUDED": {
-        "title": null,
-        "body": null
+        "title": "Nascosto dalle classifiche",
+        "body": "Il tuo profilo non è più mostrato nelle classifiche. Ragione: {reason}"
       },
       "RUN_SUBMISSION_APPROVED": {
-        "title": null,
-        "body": null
+        "title": "Run approvata",
+        "body": "La run che ci hai inviato su {map} ({difficulty}) è ora nella classifica delle speedrun."
       },
       "RUN_SUBMISSION_REJECTED": {
-        "title": null,
-        "body": null
+        "title": "Run rifiutata",
+        "body": "La run che ci hai inviato su {map} ({difficulty}) non è stata accettata. Apri la richiesta per scoprire perché."
       },
       "RUN_SUBMISSION_REVOKED": {
-        "title": null,
-        "body": null
+        "title": "Run rimossa",
+        "body": "La tua run su {map} ({difficulty}) non è più nella classifica delle speedrun."
       },
       "CLAIM_REQUEST_APPROVED": {
-        "title": null,
-        "body": null
+        "title": "Profilo collegato",
+        "body": "La tua richiesta di rivendicazione è stata approvata. Il profilo è ora collegato al tuo account."
       },
       "CLAIM_REQUEST_REJECTED": {
-        "title": null,
-        "body": null
+        "title": "Richiesta rivendicazione rifiutata",
+        "body": "La tua richiesta di rivendicazione non è stata accettata. Apri Le Mie Richieste per scoprire perché."
       },
       "REQUEST_MESSAGE_FROM_STAFF": {
-        "title": null,
-        "body": null
+        "title": "Nuovo messaggio dallo staff",
+        "body": "Lo staff ti ha scritto riguardo a una delle tue richieste. Aprila per rispondere."
       }
     }
   },
@@ -2290,425 +2290,425 @@
   },
   "runSubmission": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Invia una Run",
+      "subline": "Più veloce dei nostri record? Inviaci una prova e lo staff aggiungerà il tuo tempo."
     },
     "entry": {
-      "eyebrow": null,
-      "title": null,
-      "desc": null,
-      "button": null
+      "eyebrow": "Classifica speedrun",
+      "title": "Manca un miglior tempo?",
+      "desc": "Inviaci una run con un video o screenshot per la classifica speedrun.",
+      "button": "Invia una run"
     },
     "notLinked": {
-      "title": null,
-      "desc": null,
-      "button": null
+      "title": "Prima collega il tuo profilo",
+      "desc": "Puoi inviare run soltanto per il tuo profilo di gioco. Collegalo al tuo account Discord, poi torna qui.",
+      "button": "Collega il mio profilo"
     },
     "form": {
       "steps": {
         "trial": {
-          "title": null,
-          "desc": null
+          "title": "Test",
+          "desc": "In che test hai eseguito la run?"
         },
         "result": {
-          "title": null,
-          "desc": null
+          "title": "Risultato",
+          "desc": "Il tuo tempo mostrato nella schermata finale."
         },
         "team": {
-          "title": null,
-          "desc": null
+          "title": "Team",
+          "desc": "Chi ha giocato con te?"
         },
         "proof": {
-          "title": null,
-          "desc": null
+          "title": "Prove",
+          "desc": "Lo staff controlla ogni run a mano prima di inserirla."
         }
       },
-      "or": null,
-      "programLabel": null,
+      "or": "o",
+      "programLabel": "Programma",
       "programs": {
-        "core": null,
-        "chain": null,
-        "creator": null,
-        "event": null,
-        "weekly": null
+        "core": "Genesi",
+        "chain": "Intensificazione",
+        "creator": "Macchina dei Test",
+        "event": "Evento",
+        "weekly": "Routine"
       },
-      "eventLabel": null,
-      "familyLabel": null,
-      "mapLabel": null,
-      "difficultyLabel": null,
-      "timeLabel": null,
-      "timeHint": null,
-      "timeInvalid": null,
-      "dateLabel": null,
-      "dateInvalid": null,
-      "teamSizeLabel": null,
-      "teammatesLabel": null,
-      "teammatesHint": null,
-      "teammatesPlaceholder": null,
-      "removeTeammate": null,
-      "videoLabel": null,
-      "videoHint": null,
-      "videoInvalid": null,
-      "screenshotsHint": null,
-      "proofRequired": null,
-      "commentLabel": null,
-      "required": null,
-      "submit": null,
-      "next": null,
-      "back": null,
-      "privacyNote": null
+      "eventLabel": "Evento",
+      "familyLabel": "Mappa",
+      "mapLabel": "Test",
+      "difficultyLabel": "Difficoltà",
+      "timeLabel": "Tempo",
+      "timeHint": "Minuti e Secondi, per es. 12:34.5",
+      "timeInvalid": "Inserisci il tempo come min:sec o min:sec.ms.",
+      "dateLabel": "Giocato su",
+      "dateInvalid": "La data non può essere nel futuro.",
+      "teamSizeLabel": "Partecipanti",
+      "teammatesLabel": "Compagni di squadra (facoltativo)",
+      "teammatesHint": "Aggiungi i profili dei compagni. Una volta approvato, il tempo varrà anche per loro.",
+      "teammatesPlaceholder": "Cerca un compagno di squadra",
+      "removeTeammate": "Rimuovi {name}",
+      "videoLabel": "Link al video",
+      "videoHint": "YouTube, Twitch o altri link che lo staff può usare per verificare l'intera run.",
+      "videoInvalid": "Inserisci un link che inizia per https://",
+      "screenshotsHint": "Screenshot dell'intera schermata dei risultati che mostra il test, la difficoltà e il tempo.",
+      "proofRequired": "Aggiungi il link a un video o almeno uno screenshot.",
+      "commentLabel": "Commento (facoltativo)",
+      "required": "Richiesto",
+      "submit": "Invia run",
+      "next": "Continua",
+      "back": "Indietro",
+      "privacyNote": "Soltanto lo staff vedrà le tue prove. Le teniamo permanentemente in modo che rimanga verificabile in classifica."
     },
     "success": {
-      "title": null,
-      "desc": null,
-      "another": null,
-      "requests": null
+      "title": "Run inviata",
+      "desc": "Lo staff la verificherà presto. Riceverai una notifica una volta che sarà gestita.",
+      "another": "Invia un'altra run",
+      "requests": "Vai alle mie richieste"
     },
     "errors": {
-      "NO_LINKED_PROFILE": null,
-      "INVALID_TRIAL": null,
-      "INVALID_TIME": null,
-      "INVALID_DATE": null,
-      "INVALID_TEAMMATES": null,
-      "PROOF_REQUIRED": null,
-      "INVALID_VIDEO_URL": null,
-      "INVALID_SCREENSHOT": null,
-      "REQUEST_ALREADY_PENDING": null,
-      "TOO_MANY_PENDING": null,
-      "rateLimited": null,
-      "disabled": null,
-      "generic": null
+      "NO_LINKED_PROFILE": "Collega il tuo profilo di gioco prima di inviare una run.",
+      "INVALID_TRIAL": "Seleziona un programma, test e difficoltà validi.",
+      "INVALID_TIME": "Il tempo non è valido.",
+      "INVALID_DATE": "La data non può essere nel futuro.",
+      "INVALID_TEAMMATES": "Uno dei compagni di squadra non può essere aggiunto. Controlla il numero di giocatori e profili selezionati.",
+      "PROOF_REQUIRED": "Aggiungi il link a un video o almeno uno screenshot.",
+      "INVALID_VIDEO_URL": "Il link al video non è valido.",
+      "INVALID_SCREENSHOT": "Uno degli screenshot non è stato processato correttamente. Rimuovilo o riprova con un'altra immagine.",
+      "REQUEST_ALREADY_PENDING": "Una richiesta per questo test è già in attesa di revisione.",
+      "TOO_MANY_PENDING": "Hai già inviato 5 richieste in attesa di revisione. Aspetta finché un membro dello staff non le avrà gestite.",
+      "rateLimited": "Troppe richieste. Per favore attendi un momento e riprova.",
+      "disabled": "Il servizio per inviare run non è disponibile al momento.",
+      "generic": "Le run non sono state inviate. Riprova più tardi."
     },
     "mine": {
-      "team": null,
-      "staffNote": null,
+      "team": "con {names}",
+      "staffNote": "Staff: {note}",
       "states": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "In revisione",
+        "APPROVED": "Approvata",
+        "REJECTED": "Rifiutata",
+        "REVOKED": "Rimossa"
       }
     }
   },
   "claimRequest": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Rivendica un Profilo",
+      "subline": "L'auto-link non funziona? Inviaci una prova e lo collegheremo per te."
     },
     "form": {
-      "intro": null,
-      "profileLabel": null,
-      "profilePlaceholder": null,
-      "changeProfile": null,
-      "profileRequired": null,
-      "proofLabel": null,
-      "proofHint": null,
-      "proofRequired": null,
-      "messageLabel": null,
-      "messageHint": null,
-      "privacyNote": null,
-      "submit": null
+      "intro": "Scegli il tuo profilo di gioco e allega screenshot per mostrare che è tuo. Un admin li controllerà ed eseguirà il collegamento al tuo account.",
+      "profileLabel": "Profilo di gioco",
+      "profilePlaceholder": "Cerca il tuo profilo",
+      "changeProfile": "Cambia",
+      "profileRequired": "Scegli il profilo che vuoi collegare.",
+      "proofLabel": "Prove",
+      "proofHint": "Screenshot del tuo profilo in gioco che mostrano il tuo nome e codice amico. Uno screenshot in più della piattaforma di gioco del tuo profilo può aiutare.",
+      "proofRequired": "Allega almeno uno screenshot.",
+      "messageLabel": "Messaggio (facoltativo)",
+      "messageHint": "Qualsiasi cosa che possa aiutarci, per es. perché il collegamento automatico non funziona.",
+      "privacyNote": "Soltanto gli admin vedono le tue prove. Teniamo le richieste e gli screenshot come prove del collegamento; vengono rimosse se il profilo di gioco viene eliminato.",
+      "submit": "Invia una richiesta di rivendicazione"
     },
     "blocked": {
-      "title": null,
-      "single": null,
-      "limit": null
+      "title": "Non puoi rivendicare un altro profilo",
+      "single": "Il tuo account è già collegato ad un profilo. È supportato solo un profilo collegato per account al momento.",
+      "limit": "Il tuo account ha già {max} profili collegati."
     },
     "success": {
-      "title": null,
-      "desc": null,
-      "requests": null,
-      "another": null
+      "title": "Richiesta di rivendicazione inviata",
+      "desc": "Un admin la revisionerà presto. Riceverai una notifica una volta che sarà gestita.",
+      "requests": "Vai alle mie richieste",
+      "another": "Rivendica un altro profilo"
     },
     "errors": {
-      "PROFILE_NOT_FOUND": null,
-      "PROFILE_ALREADY_DELETED": null,
-      "ALREADY_LINKED_TO_YOU": null,
-      "LINK_LIMIT_REACHED": null,
-      "REQUEST_ALREADY_PENDING": null,
-      "TOO_MANY_PENDING": null,
-      "INVALID_SCREENSHOT": null,
-      "rateLimited": null,
-      "generic": null
+      "PROFILE_NOT_FOUND": "Questo profilo non esiste.",
+      "PROFILE_ALREADY_DELETED": "I dati di questo profilo sono stati eliminati, perciò non può essere rivendicato.",
+      "ALREADY_LINKED_TO_YOU": "Questo profilo è già collegato al tuo account.",
+      "LINK_LIMIT_REACHED": "Il tuo account ha già {max} profili collegati.",
+      "REQUEST_ALREADY_PENDING": "Hai già inviato una richiesta di rivendicazione per questo profilo. Attendi finché non sarà gestita.",
+      "TOO_MANY_PENDING": "Hai già 3 richieste di rivendicazione in attesa di revisione. Attendi finché non saranno gestite.",
+      "INVALID_SCREENSHOT": "Uno degli screenshot non è stato processato correttamente. Rimuovilo o riprova con un'altra immagine.",
+      "rateLimited": "Troppe richieste. Per favore attendi un momento e riprova.",
+      "generic": "Le richieste di rivendicazione non sono state inviate. Riprova più tardi."
     }
   },
   "requests": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Le Mie Richieste",
+      "subline": "Tutto quello che ci hai inviato e a che punto sta."
     },
     "actions": {
-      "submitRun": null,
-      "claimProfile": null,
-      "deleteProfile": null,
-      "submitRunDesc": null,
-      "claimProfileDesc": null,
-      "deleteProfileDesc": null
+      "submitRun": "Invia una run",
+      "claimProfile": "Rivendica un profilo",
+      "deleteProfile": "Elimina un profilo",
+      "submitRunDesc": "Più veloce dei nostri record? Invia il tuo tempo con prove.",
+      "claimProfileDesc": "Non riesci a collegare un profilo di gioco? Lo colleghiamo noi manualmente.",
+      "deleteProfileDesc": "Richiedi l'eliminazione dei dati del profilo e di cessarne il tracciamento."
     },
     "sections": {
-      "new": null,
-      "mine": null
+      "new": "Nuova richiesta",
+      "mine": "Le tue richieste"
     },
-    "empty": null,
-    "signInHint": null,
-    "signIn": null,
-    "loadError": null,
+    "empty": "Non hai ancora inviato alcuna richiesta.",
+    "signInHint": "Accedi per vedere le tue run inviate e richieste di rivendicazione.",
+    "signIn": "Accedi",
+    "loadError": "Non siamo riusciti a caricare le tue richieste. Riprova più tardi.",
     "types": {
-      "run": null,
-      "claim": null,
-      "deletion": null
+      "run": "Run",
+      "claim": "Rivendicazione",
+      "deletion": "Eliminazione"
     },
     "claim": {
-      "title": null,
-      "titleUnknown": null
+      "title": "Rivendica {name}",
+      "titleUnknown": "Rivendicazione profilo"
     },
     "claimStates": {
-      "PENDING": null,
-      "APPROVED": null,
-      "REJECTED": null
+      "PENDING": "In revisione",
+      "APPROVED": "Collegato",
+      "REJECTED": "Rifiutata"
     },
     "deletion": {
-      "title": null,
-      "titleUnknown": null,
-      "sentOn": null,
-      "forget": null
+      "title": "Elimina {name}",
+      "titleUnknown": "Eliminazione profilo",
+      "sentOn": "Inviata il {date}",
+      "forget": "Rimossa da questa lista"
     },
     "states": {
-      "PENDING": null,
-      "COMPLETED": null,
-      "REJECTED": null
+      "PENDING": "In revisione",
+      "COMPLETED": "Eliminato",
+      "REJECTED": "Rifiutata"
     },
     "status": {
-      "received": null,
-      "handled": null,
-      "reason": null,
+      "received": "Ricevuta",
+      "handled": "Gestita",
+      "reason": "Ragione dallo staff",
       "descriptions": {
-        "PENDING": null,
-        "COMPLETED": null,
-        "REJECTED": null
+        "PENDING": "Lo staff sta verificando che il profilo sia tuo. Possono volerci alcuni giorni.",
+        "COMPLETED": "Tutti i dati del profilo sono stati eliminati, il profilo non viene più mostrato sul sito e non viene più tracciato.",
+        "REJECTED": "La richiesta è stata chiusa senza eliminare nulla. Se pensi che ci sia un errore, inviaci un'altra richiesta con prove migliori."
       },
-      "notFoundTitle": null,
-      "notFoundDesc": null,
-      "loadError": null,
-      "back": null,
+      "notFoundTitle": "Richiesta non trovata",
+      "notFoundDesc": "Controlla di aver aperto il link completo dalla conferma.",
+      "loadError": "Non abbiamo potito caricare lo stato. Riprova più tardi.",
+      "back": "Tutte le mie richieste",
       "titles": {
-        "run": null,
-        "claim": null,
-        "deletion": null
+        "run": "Run Inviate",
+        "claim": "Richieste di Rivendicazione",
+        "deletion": "Richieste di Eliminazione"
       },
-      "played": null,
-      "team": null,
-      "openProfile": null,
-      "notFoundAccount": null,
+      "played": "Giocato",
+      "team": "Team",
+      "openProfile": "Apri profilo",
+      "notFoundAccount": "Questa richiesta non esiste o è stata inviata da un altro account.",
       "runDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "Lo staff sta controllando le tue prove. Possono volerci alcuni giorni.",
+        "APPROVED": "Il tuo tempo si trova sulla classifica speedrun per tutti i partecipanti alla run.",
+        "REJECTED": "La run non è stata accettata. Inviaci un'altra richiesta con prove migliori.",
+        "REVOKED": "Il tempo è stato rimosso dalla classifica speedrun."
       },
       "claimDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null
+        "PENDING": "Lo staff sta verificando che il profilo sia tuo. Possono volerci alcuni giorni.",
+        "APPROVED": "Il profilo è collegato al tuo account.",
+        "REJECTED": "Il profilo non è stato collegato. Se pensi che ci sia un errore, inviaci un'altra richiesta con prove migliori."
       }
     },
     "awaiting": {
-      "REQUESTER": null,
-      "STAFF": null
+      "REQUESTER": "In attesa di una tua risposta",
+      "STAFF": "In attesa dello staff"
     },
     "thread": {
-      "title": null,
-      "empty": null,
-      "placeholder": null,
-      "send": null,
-      "you": null,
-      "staff": null,
-      "closed": null,
-      "conflict": null,
-      "failure": null,
-      "attach": null,
-      "attachThreadFull": null,
-      "attachViewerTitle": null,
-      "attachNotFound": null,
-      "attachFailure": null,
-      "attachOpenFull": null,
-      "attachClose": null,
-      "attachImage": null,
-      "attachShow": null
+      "title": "Messaggi",
+      "empty": "Ancora nessun messaggio. Se lo staff ha domande sulla tua richiesta, verranno mostrate qui e tu potrai rispondere.",
+      "placeholder": "Scrivi un messaggio allo staff",
+      "send": "Invia messaggio",
+      "you": "Tu",
+      "staff": "Staff",
+      "closed": "Questa richiesta è stata gestita, perciò non puoi mandare nuovi messaggi.",
+      "conflict": "La richiesta è stata già gestita, il tuo messaggio non è stato inviato.",
+      "failure": "Il tuo messaggio non è stato inviato. Riprova.",
+      "attach": "Allega immagini",
+      "attachThreadFull": "Questa conversazione ha raggiunto il limite di {max} immagini.",
+      "attachViewerTitle": "Immagini",
+      "attachNotFound": "Questa immagine non è più disponibile.",
+      "attachFailure": "L'immagine non può essere caricata.",
+      "attachOpenFull": "Apri a schermo intero",
+      "attachClose": "Chiudi",
+      "attachImage": "Immagine {n}",
+      "attachShow": "Mostra immagine {n}"
     }
   },
   "evaluation": {
-    "title": null,
-    "edition": null,
-    "memo": null,
-    "lead": null,
-    "report": null,
-    "start": null,
-    "continue": null,
-    "complete": null,
-    "steps": null,
-    "revise": null,
-    "stepCount": null,
-    "back": null,
-    "next": null,
-    "skipStep": null,
-    "subjects": null,
-    "loading": null,
-    "loadError": null,
+    "title": "Valutazioni Murkoff",
+    "edition": "Edizione {edition}",
+    "memo": "Murkoff Corporation · Note interne",
+    "lead": "Murkoff vuole il tuo giudizio. Spulcia {dossiers} dossier di Ex-Pop, Risorse Primarie, programmi, test, mappe, artefatti, stimolanti e modificatori. Valuta ogni soggetto da Esemplare Eccellente scendendo a Terminale nelle varie tabelle, domande e graduatorie, pareggiando i conti. Tutto ciò rimarrà confidenziale fino a che i risultati non saranno resi pubblici.",
+    "report": "I risultati finali verranno pubblicati nel nostro Report Statistiche 2026 Q4, il nostro primo report dopo tanto tempo.",
+    "start": "Inizia la valutazione",
+    "continue": "Continua ({done}/{total} compilati)",
+    "complete": "Valutazione completata. Ogni dossier può ancora essere rivisto fino al momento in cui i risultati saranno resi pubblici.",
+    "steps": "Dossier",
+    "revise": "Rivedi i tuoi dossier",
+    "stepCount": "Passo {current} di {total}",
+    "back": "Indietro",
+    "next": "Prossimo",
+    "skipStep": "Salta",
+    "subjects": "{count} soggetto | {count} soggetti",
+    "loading": "Recupero dossier…",
+    "loadError": "Valutazione non caricata. Per favore riprova più tardi.",
     "categories": {
       "EXP_POPS": {
-        "title": null
+        "title": "Ex-Pop"
       },
       "PRIME_ASSETS": {
-        "title": null
+        "title": "Risorse Primarie"
       },
       "PROGRAMS": {
-        "title": null
+        "title": "Programmi"
       },
       "TRIALS": {
-        "title": null
+        "title": "Test"
       },
       "MAPS": {
-        "title": null
+        "title": "Mappe"
       },
       "RIGS": {
-        "title": null
+        "title": "Artefatti"
       },
       "AMPS": {
-        "title": null
+        "title": "Stimolanti"
       },
       "INVASION_PERKS": {
-        "title": null
+        "title": "Gadget Invasione"
       },
       "VARIATORS": {
-        "title": null
+        "title": "Modificatori"
       }
     },
     "stepTitles": {
-      "variatorsHazards": null,
-      "variatorsRestrictions": null
+      "variatorsHazards": "Modificatori · Pericoli",
+      "variatorsRestrictions": "Modificatori · Restrizioni"
     },
     "tiers": {
-      "S": null,
-      "A": null,
-      "B": null,
-      "C": null,
-      "D": null,
-      "F": null
+      "S": "Esemplare Eccellente",
+      "A": "Lodevole",
+      "B": "Adeguato",
+      "C": "Deficente",
+      "D": "Difettoso",
+      "F": "Terminale"
     },
     "status": {
-      "filed": null,
-      "draft": null,
-      "open": null,
-      "complete": null
+      "filed": "Compilato",
+      "draft": "Non salvato",
+      "open": "Aperto",
+      "complete": "Completato"
     },
     "board": {
-      "progress": null,
-      "pool": null,
-      "poolEmpty": null,
-      "hint": null,
-      "stampAs": null,
-      "remove": null,
-      "seal": null,
-      "reset": null,
-      "saveImage": null,
-      "saveError": null,
-      "imageError": null,
-      "readonly": null
+      "progress": "{placed}/{total} valutati",
+      "pool": "Soggetti non valutati",
+      "poolEmpty": "Ogni soggetto è stato valutato.",
+      "hint": "Sposta le carte su una riga o tocca una carta per valutarla.",
+      "stampAs": "Valuta {name} come",
+      "remove": "Torna alla pila",
+      "seal": "Sigilla e continua",
+      "reset": "Pulisci",
+      "saveImage": "Salva a immagine",
+      "saveError": "Il dossier non è stato salvato. Riprova.",
+      "imageError": "L'immagine non è stata creata.",
+      "readonly": "La valutazione è conclusa. Questo è il dossier che hai compilato."
     },
     "duel": {
-      "eyebrow": null,
+      "eyebrow": "Testa a testa · {current}/{total}",
       "questions": {
-        "EXP_POPS": null,
-        "PRIME_ASSETS": null,
-        "PROGRAMS": null,
-        "TRIALS": null
+        "EXP_POPS": "Quale Ex-Pop si guadagna il grado {keyword}?",
+        "PRIME_ASSETS": "Quale Risorsa Primaria si guadagna il grado {keyword}?",
+        "PROGRAMS": "Quale programma si guadagna il grado {keyword}?",
+        "TRIALS": "Quale test si guadagna il grado {keyword}?"
       },
-      "higher": null,
-      "choose": null,
-      "tie": null,
-      "menuLabel": null,
-      "count": null,
-      "skip": null,
-      "skipRound": null,
-      "saveError": null
+      "higher": "più alto",
+      "choose": "Scegli {name}",
+      "tie": "Li hai piazzati entrambi in {tier}. Quale metteresti più in alto?",
+      "menuLabel": "Testa a testa · {category}",
+      "count": "{count} duello | {count} duelli",
+      "skip": "Non so decidere",
+      "skipRound": "Salta i duelli",
+      "saveError": "I duelli non sono stati salvati."
     },
     "modes": {
-      "board": null,
-      "stamp": null,
-      "sort": null,
-      "duel": null,
-      "favorite": null
+      "board": "Tabella graduatorie",
+      "stamp": "Vota uno ad uno",
+      "sort": "Posizionamento",
+      "duel": "Testa a testa",
+      "favorite": "Favorito e fiasco"
     },
     "stamp": {
-      "progress": null,
-      "question": null,
-      "undo": null
+      "progress": "Soggetto {current} su {total}",
+      "question": "Come valuteresti questo soggetto?",
+      "undo": "Soggetto precedente"
     },
     "sort": {
-      "eyebrow": null,
-      "question": null,
-      "hint": null,
-      "best": null,
-      "confirm": null
+      "eyebrow": "Posizionamento",
+      "question": "Mettili in ordine",
+      "hint": "Sposta le opzioni per riordinarle. Il {keyword} va in cima.",
+      "best": "migliore",
+      "confirm": "Mantieni quest'ordine"
     },
     "favorite": {
-      "eyebrow": null,
-      "favoriteQuestion": null,
-      "favoriteKeyword": null,
-      "flopQuestion": null,
-      "flopKeyword": null,
-      "tie": null,
-      "chooseFavorite": null,
-      "chooseFlop": null,
-      "skipRound": null,
-      "menuLabel": null,
-      "count": null
+      "eyebrow": "Fase {current} di {total}",
+      "favoriteQuestion": "Quale di questi è il tuo {keyword}?",
+      "favoriteKeyword": "favorito",
+      "flopQuestion": "E quale di questi invece il {keyword}?",
+      "flopKeyword": "fiasco",
+      "tie": "Hai piazzato tutti questi in {tier}.",
+      "chooseFavorite": "Scegli: {name} come favorito",
+      "chooseFlop": "Scegli: {name} come fiasco",
+      "skipRound": "Salta queste fasi",
+      "menuLabel": "Favorito e fiasco · {category}",
+      "count": "{count} fase | {count} fasi"
     },
     "login": {
-      "title": null,
-      "description": null
+      "title": "Esclusivo ai votanti",
+      "description": "Accedi con Discord per compilare i tuoi dossier. Non è necessario avere un profilo collegato."
     },
     "closed": {
-      "title": null,
-      "action": null
+      "title": "I risultati sono pubblici",
+      "action": "Vedi i risultati"
     },
     "export": {
-      "footer": null
+      "footer": "outlasttrialsstats.com/evaluation"
     },
     "menu": {
-      "label": null,
-      "description": null
+      "label": "Valutazioni Murkoff",
+      "description": "Valuta test, programmi e nemici in graduatorie e scontri testa-a-testa."
     },
     "results": {
-      "title": null,
-      "subtitle": null,
-      "back": null,
-      "participants": null,
-      "duels": null,
-      "empty": null,
+      "title": "Desecretato",
+      "subtitle": "La comunità ha votato. Valutazioni Murkoff {edition}.",
+      "back": "Torna alla valutazione",
+      "participants": "{count} votante | {count} votanti",
+      "duels": "{count} duello | {count} duelli",
+      "empty": "Nessun dossier compilato per questa categoria.",
       "view": {
-        "community": null,
-        "mine": null
+        "community": "Verdetto comunitario",
+        "mine": "Il tuo dossier"
       },
-      "yourStamp": null,
-      "howToRead": null,
-      "legend": null,
-      "scoreDetail": null,
-      "spreadDetail": null,
-      "duelDetail": null,
+      "yourStamp": "Tu: {tier}",
+      "howToRead": "Le graduatorie provengono dai voti, i testa-a-testa ne stabiliscono l'ordine al loro interno.",
+      "legend": "Il tuo posizionamento differisce di {count} soggetto. È contrassegnato sulla carta. | Il tuo posizionamento differisce di {count} soggetti. Sono contrassegnati sulle carte.",
+      "scoreDetail": "In media {score} su 5",
+      "spreadDetail": "Scarto ±{spread}",
+      "duelDetail": "Vince il {rate} dei suoi duelli",
       "awards": {
-        "favorite": null,
-        "hated": null,
-        "champion": null,
-        "divisive": null
+        "favorite": "Favoriti comunitari",
+        "hated": "I più odiati",
+        "champion": "Campione duello",
+        "divisive": "Il più dibattuto"
       },
       "yours": {
-        "title": null,
-        "agreement": null,
-        "hottestTake": null,
-        "noTake": null,
-        "notFiled": null
+        "title": "Il tuo dossier vs. la comunità",
+        "agreement": "d'accordo con la comunità",
+        "hottestTake": "La tua opinione controversa: hai piazzato {name} in {mine}, la comunità invece in {community}.",
+        "noTake": "Nessuna opinione controversa. La pensi esattamente come il resto dei reagenti.",
+        "notFiled": "Non hai compilato alcun dossier per questa categoria."
       }
     }
   }
