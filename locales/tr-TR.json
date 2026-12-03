@@ -2290,103 +2290,103 @@
   },
   "runSubmission": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Koşu Gönder",
+      "subline": "Rekorlarımızdan daha mı hızlısın? Kanıtını gönder, ekip süreni eklesin."
     },
     "entry": {
-      "eyebrow": null,
-      "title": null,
-      "desc": null,
-      "button": null
+      "eyebrow": "Speedrun sıralaması",
+      "title": "En iyi süren eksik mi?",
+      "desc": "Speedrun sıralaması için video veya ekran görüntüleriyle bir koşu gönder.",
+      "button": "Koşu gönder"
     },
     "notLinked": {
-      "title": null,
-      "desc": null,
-      "button": null
+      "title": "Önce profilini bağla",
+      "desc": "Yalnızca kendi oyun profilin için koşu gönderebilirsin. Profilini Discord hesabına bağla, sonra buraya geri dön.",
+      "button": "Profilimi bağla"
     },
     "form": {
       "steps": {
         "trial": {
-          "title": null,
-          "desc": null
+          "title": "İmtihan",
+          "desc": "Hangi imtihanı oynadın?"
         },
         "result": {
-          "title": null,
-          "desc": null
+          "title": "Sonuç",
+          "desc": "Bitiş ekranında gösterilen süren."
         },
         "team": {
-          "title": null,
-          "desc": null
+          "title": "Takım",
+          "desc": "Seninle kim oynadı?"
         },
         "proof": {
-          "title": null,
-          "desc": null
+          "title": "Kanıt",
+          "desc": "Ekip, her koşuyu sayılmadan önce elle kontrol eder."
         }
       },
-      "or": null,
-      "programLabel": null,
+      "or": "veya",
+      "programLabel": "Program",
       "programs": {
-        "core": null,
-        "chain": null,
-        "creator": null,
-        "event": null,
-        "weekly": null
+        "core": "Temel",
+        "chain": "Gerginlik",
+        "creator": "İmtihan Oluşturucu",
+        "event": "Etkinlik",
+        "weekly": "Haftalık"
       },
-      "eventLabel": null,
-      "familyLabel": null,
-      "mapLabel": null,
-      "difficultyLabel": null,
-      "timeLabel": null,
-      "timeHint": null,
-      "timeInvalid": null,
-      "dateLabel": null,
-      "dateInvalid": null,
-      "teamSizeLabel": null,
-      "teammatesLabel": null,
-      "teammatesHint": null,
-      "teammatesPlaceholder": null,
-      "removeTeammate": null,
-      "videoLabel": null,
-      "videoHint": null,
-      "videoInvalid": null,
-      "screenshotsHint": null,
-      "proofRequired": null,
-      "commentLabel": null,
-      "required": null,
-      "submit": null,
-      "next": null,
-      "back": null,
-      "privacyNote": null
+      "eventLabel": "Etkinlik",
+      "familyLabel": "Harita",
+      "mapLabel": "İmtihan",
+      "difficultyLabel": "Zorluk",
+      "timeLabel": "Süre",
+      "timeHint": "Dakika ve saniye, ör. 12:34.5",
+      "timeInvalid": "Süreyi dd:ss veya dd:ss.ms biçiminde gir.",
+      "dateLabel": "Oynanma tarihi",
+      "dateInvalid": "Tarih gelecekte olamaz.",
+      "teamSizeLabel": "Takım büyüklüğü",
+      "teammatesLabel": "Takım arkadaşları (isteğe bağlı)",
+      "teammatesHint": "Birlikte oynadığın profilleri ekle. Onaylandığında süre onlar için de sayılır.",
+      "teammatesPlaceholder": "Takım arkadaşı ara",
+      "removeTeammate": "Kaldır: {name}",
+      "videoLabel": "Video bağlantısı",
+      "videoHint": "YouTube, Twitch ya da ekibin koşunun tamamını izleyebileceği başka bir bağlantı.",
+      "videoInvalid": "https:// ile başlayan bir bağlantı gir",
+      "screenshotsHint": "Bitiş ekranının imtihanı, zorluğu ve süreyi gösteren ekran görüntüleri.",
+      "proofRequired": "Bir video bağlantısı ya da en az bir ekran görüntüsü ekle.",
+      "commentLabel": "Yorum (isteğe bağlı)",
+      "required": "Zorunlu",
+      "submit": "Koşuyu gönder",
+      "next": "Devam Et",
+      "back": "Geri",
+      "privacyNote": "Kanıtını yalnızca ekip görür. Sıralama doğrulanabilir kalsın diye onu kalıcı olarak saklarız."
     },
     "success": {
-      "title": null,
-      "desc": null,
-      "another": null,
-      "requests": null
+      "title": "Koşu gönderildi",
+      "desc": "Ekip yakında inceleyecek. İşlendiğinde bildirim alırsın.",
+      "another": "Başka bir koşu gönder",
+      "requests": "Taleplerime git"
     },
     "errors": {
-      "NO_LINKED_PROFILE": null,
-      "INVALID_TRIAL": null,
-      "INVALID_TIME": null,
-      "INVALID_DATE": null,
-      "INVALID_TEAMMATES": null,
-      "PROOF_REQUIRED": null,
-      "INVALID_VIDEO_URL": null,
-      "INVALID_SCREENSHOT": null,
-      "REQUEST_ALREADY_PENDING": null,
-      "TOO_MANY_PENDING": null,
-      "rateLimited": null,
-      "disabled": null,
-      "generic": null
+      "NO_LINKED_PROFILE": "Koşu göndermeden önce oyun profilini bağla.",
+      "INVALID_TRIAL": "Geçerli bir program, imtihan ve zorluk seç.",
+      "INVALID_TIME": "Süre geçerli değil.",
+      "INVALID_DATE": "Tarih gelecekte olamaz.",
+      "INVALID_TEAMMATES": "Takım arkadaşlarından biri eklenemiyor. Takım büyüklüğünü ve seçili profilleri kontrol et.",
+      "PROOF_REQUIRED": "Bir video bağlantısı ya da en az bir ekran görüntüsü ekle.",
+      "INVALID_VIDEO_URL": "Video bağlantısı geçerli değil.",
+      "INVALID_SCREENSHOT": "Ekran görüntülerinden biri işlenemedi. Onu kaldır ya da başka bir görsel dene.",
+      "REQUEST_ALREADY_PENDING": "Bu imtihan için gönderdiğin bir koşu zaten incelenmeyi bekliyor.",
+      "TOO_MANY_PENDING": "İncelenmeyi bekleyen 5 gönderimin zaten var. Ekip bunları işleyene kadar bekle.",
+      "rateLimited": "Çok fazla gönderim. Lütfen biraz bekleyip tekrar dene.",
+      "disabled": "Koşu gönderimi şu anda kullanılamıyor.",
+      "generic": "Koşu gönderilemedi. Lütfen daha sonra tekrar dene."
     },
     "mine": {
-      "team": null,
-      "staffNote": null,
+      "team": "{names} ile",
+      "staffNote": "Ekip: {note}",
       "states": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "İncelemede",
+        "APPROVED": "Onaylandı",
+        "REJECTED": "Reddedildi",
+        "REVOKED": "Kaldırıldı"
       }
     }
   },
@@ -2434,107 +2434,107 @@
   },
   "requests": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Taleplerim",
+      "subline": "Bize gönderdiğin her şey ve son durumları."
     },
     "actions": {
-      "submitRun": null,
-      "claimProfile": null,
-      "deleteProfile": null,
-      "submitRunDesc": null,
-      "claimProfileDesc": null,
-      "deleteProfileDesc": null
+      "submitRun": "Koşu gönder",
+      "claimProfile": "Profil sahiplen",
+      "deleteProfile": "Profil sil",
+      "submitRunDesc": "Rekorlarımızdan daha mı hızlısın? Süreni kanıtıyla gönder.",
+      "claimProfileDesc": "Bir profili oyundan bağlayamıyor musun? Biz elle bağlarız.",
+      "deleteProfileDesc": "Bir profilin tüm verilerini sildir ve takibini durdur."
     },
     "sections": {
-      "new": null,
-      "mine": null
+      "new": "Yeni talep",
+      "mine": "Taleplerin"
     },
-    "empty": null,
-    "signInHint": null,
-    "signIn": null,
-    "loadError": null,
+    "empty": "Henüz hiç talep göndermedin.",
+    "signInHint": "Koşu gönderimlerini ve sahiplenme taleplerini burada görmek için giriş yap.",
+    "signIn": "Giriş yap",
+    "loadError": "Taleplerin yüklenemedi. Lütfen daha sonra tekrar dene.",
     "types": {
-      "run": null,
-      "claim": null,
-      "deletion": null
+      "run": "Koşu",
+      "claim": "Sahiplenme",
+      "deletion": "Silme"
     },
     "claim": {
-      "title": null,
-      "titleUnknown": null
+      "title": "Sahiplenme: {name}",
+      "titleUnknown": "Profil sahiplenme"
     },
     "claimStates": {
-      "PENDING": null,
-      "APPROVED": null,
-      "REJECTED": null
+      "PENDING": "İncelemede",
+      "APPROVED": "Bağlandı",
+      "REJECTED": "Reddedildi"
     },
     "deletion": {
-      "title": null,
-      "titleUnknown": null,
-      "sentOn": null,
-      "forget": null
+      "title": "Silme: {name}",
+      "titleUnknown": "Profil silme",
+      "sentOn": "{date} tarihinde gönderildi",
+      "forget": "Bu listeden kaldır"
     },
     "states": {
-      "PENDING": null,
-      "COMPLETED": null,
-      "REJECTED": null
+      "PENDING": "İncelemede",
+      "COMPLETED": "Silindi",
+      "REJECTED": "Reddedildi"
     },
     "status": {
-      "received": null,
-      "handled": null,
-      "reason": null,
+      "received": "Alındı",
+      "handled": "İşlendi",
+      "reason": "Ekibin gerekçesi",
       "descriptions": {
-        "PENDING": null,
-        "COMPLETED": null,
-        "REJECTED": null
+        "PENDING": "Ekip, profilin sana ait olduğunu kontrol ediyor. Bu birkaç gün sürebilir.",
+        "COMPLETED": "Profilin tüm verileri silindi; profil artık sitede görünmüyor ve takip edilmiyor.",
+        "REJECTED": "Talep hiçbir şey silinmeden kapatıldı. Bunun yanlış olduğunu düşünüyorsan daha iyi bir kanıtla yeni bir talep gönder."
       },
-      "notFoundTitle": null,
-      "notFoundDesc": null,
-      "loadError": null,
-      "back": null,
+      "notFoundTitle": "Talep bulunamadı",
+      "notFoundDesc": "Onay ekranındaki bağlantının tamamını açtığından emin ol.",
+      "loadError": "Durum yüklenemedi. Lütfen daha sonra tekrar dene.",
+      "back": "Tüm taleplerim",
       "titles": {
-        "run": null,
-        "claim": null,
-        "deletion": null
+        "run": "Koşu Gönderimi",
+        "claim": "Sahiplenme Talebi",
+        "deletion": "Silme Talebi"
       },
-      "played": null,
-      "team": null,
-      "openProfile": null,
-      "notFoundAccount": null,
+      "played": "Oynanma tarihi",
+      "team": "Takım",
+      "openProfile": "Profili aç",
+      "notFoundAccount": "Bu talep mevcut değil ya da başka bir hesaptan gönderildi.",
       "runDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "Ekip kanıtını kontrol ediyor. Bu birkaç gün sürebilir.",
+        "APPROVED": "Süren, koşudaki herkes için speedrun sıralamasında sayılıyor.",
+        "REJECTED": "Koşu kabul edilmedi. Daha iyi bir kanıtla tekrar gönderebilirsin.",
+        "REVOKED": "Süre, speedrun sıralamasından kaldırıldı."
       },
       "claimDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null
+        "PENDING": "Ekip, profilin sana ait olduğunu kontrol ediyor. Bu birkaç gün sürebilir.",
+        "APPROVED": "Profil hesabına bağlı.",
+        "REJECTED": "Profil bağlanmadı. Bunun yanlış olduğunu düşünüyorsan daha iyi bir kanıtla yeni bir talep gönder."
       }
     },
     "awaiting": {
-      "REQUESTER": null,
-      "STAFF": null
+      "REQUESTER": "Yanıtın bekleniyor",
+      "STAFF": "Ekibin yanıtı bekleniyor"
     },
     "thread": {
-      "title": null,
-      "empty": null,
-      "placeholder": null,
-      "send": null,
-      "you": null,
-      "staff": null,
-      "closed": null,
-      "conflict": null,
-      "failure": null,
-      "attach": null,
-      "attachThreadFull": null,
-      "attachViewerTitle": null,
-      "attachNotFound": null,
-      "attachFailure": null,
-      "attachOpenFull": null,
-      "attachClose": null,
-      "attachImage": null,
-      "attachShow": null
+      "title": "Mesajlar",
+      "empty": "Henüz mesaj yok. Ekibin talebinle ilgili bir sorusu olursa burada görünür ve yanıtlayabilirsin.",
+      "placeholder": "Ekibe bir mesaj yaz",
+      "send": "Mesaj gönder",
+      "you": "Sen",
+      "staff": "Ekip",
+      "closed": "Bu talep işlendiği için yeni mesaj gönderilemez.",
+      "conflict": "Talep zaten işlendiği için mesajın gönderilmedi.",
+      "failure": "Mesajın gönderilemedi. Lütfen tekrar dene.",
+      "attach": "Görsel ekle",
+      "attachThreadFull": "Bu konuşma {max} görsel sınırına ulaştı.",
+      "attachViewerTitle": "Görseller",
+      "attachNotFound": "Bu görsel artık mevcut değil.",
+      "attachFailure": "Görsel yüklenemedi.",
+      "attachOpenFull": "Tam boyutta aç",
+      "attachClose": "Kapat",
+      "attachImage": "Görsel {n}",
+      "attachShow": "{n}. görseli göster"
     }
   },
   "evaluation": {
