@@ -441,7 +441,7 @@
     }
   },
   "home": {
-    "evaluationCta": null,
+    "evaluationCta": "Şimdi oy ver",
     "hero": {
       "title": "The Outlast Trials Stats",
       "subline": "İstatistikler, sıralamalar, haritalar ve kostümler. Hepsi tek bir yerde."
@@ -513,10 +513,10 @@
     "faqHint": "Takip, güncellemeler veya profilin hakkında soruların mı var?",
     "faqLink": "SSS'yi oku",
     "kofi": {
-      "eyebrow": null,
-      "title": null,
-      "description": null,
-      "action": null
+      "eyebrow": "Murkoff Yatırımcı İlişkileri",
+      "title": "Daha iyi bir yarına yatırım yap",
+      "description": "Murkoff, dünyayı her seferinde bir Ayıraçla daha iyi bir yer hâline getiriyor. Yatırımcı ol: bağışın sunucularımızı, kayıtlarımızı ve yeni deneyleri finanse eder. Her Ayıraç için ücretsiz, reklamsız.",
+      "action": "Yatırımcı ol"
     },
     "topPlayers": "En İyi Oyuncular",
     "errors": {
@@ -537,21 +537,21 @@
     "sortMostOwned": "En Çok Sahip Olunan",
     "sortRarest": "En Nadir",
     "sortMostEquipped": "En Çok Kullanılan",
-    "sortTopCollectors": null,
-    "cosmeticSearchPlaceholder": null,
-    "cosmeticRarityGroup": null,
-    "cosmeticsOwned": null,
+    "sortTopCollectors": "En büyük koleksiyoncular",
+    "cosmeticSearchPlaceholder": "Kozmetik ara",
+    "cosmeticRarityGroup": "Nadirlik",
+    "cosmeticsOwned": "Sahip olunan kozmetikler",
     "cosmeticType": "Tür",
     "cosmeticTypeAll": "Tümü",
     "cosmeticGroupCharacter": "Karakter",
     "cosmeticGroupProfile": "Profil",
     "cosmeticGroupCell": "Uyku Odası",
-    "cosmeticGroupSkins": null,
+    "cosmeticGroupSkins": "Kostümler ve İfadeler",
     "cosmeticExcludedGroup": "Kategoriler",
     "cosmeticFilterNone": "Kategori yok",
-    "cosmeticObtainGroup": null,
-    "cosmeticFlagOnly": null,
-    "cosmeticFlagHide": null,
+    "cosmeticObtainGroup": "Kaynak",
+    "cosmeticFlagOnly": "Yalnızca",
+    "cosmeticFlagHide": "Gizle",
     "subtitle": "Tüm Ayıraçlar arasında kaçıncı olduğunu gör",
     "trialsProgram": "Program",
     "trialsTrial": "İmtihan",
@@ -792,67 +792,67 @@
   },
   "profileHighlights": {
     "groups": {
-      "ADMIN": null,
-      "MODERATOR": null,
-      "RED_BARRELS_EMPLOYEE": null,
-      "WHISTLEBLOWER": null
+      "ADMIN": "Yönetici",
+      "MODERATOR": "Moderatör",
+      "RED_BARRELS_EMPLOYEE": "Red Barrels Çalışanı",
+      "WHISTLEBLOWER": "Murkoff Whistleblower"
     }
   },
   "badges": {
     "subtitle": "Başarımlarını topla ve sergile",
     "retiredTitle": "Artık Verilmiyor",
     "retired": "Oyun artık bu bilgiyi sağlamadığı için bu rozet artık verilmiyor.",
-    "rankedFirstIn": null,
-    "earnedAt": null,
-    "unknownDescription": null,
+    "rankedFirstIn": "1. sırada olduğu alanlar:",
+    "earnedAt": "Alındı: {date}",
+    "unknownDescription": "Bilinmeyen rozet",
     "definitions": {
       "RED_BARRELS_EMPLOYEE": {
-        "description": null
+        "description": "Red Barrels ekibinin hesapları"
       },
       "TOTSTATS_STAFF": {
-        "description": null
+        "description": "Outlast Trials Stats ekibinin üyeleri"
       },
       "LOG_FLAG": {
-        "description": null
+        "description": "\"LOG_FLAG\" profil işaretine sahip hesaplar"
       },
       "CONTRIBUTOR": {
-        "description": null
+        "description": "Takip edilmeleri için profil kimliği göndererek yardım eden oyuncular"
       },
       "MAP_CONTRIBUTOR": {
-        "description": null
+        "description": "Outlast Trials Stats haritalarına içerik katkısında bulunan oyuncular"
       },
       "WHISTLEBLOWER": {
-        "description": null
+        "description": "Red Barrels'ın resmî partner programı Murkoff Whistleblowers'taki içerik üreticileri"
       },
       "CLOSED_BETA_ACCOUNT": {
-        "description": null
+        "description": "Hesap, kapalı beta döneminde oluşturuldu"
       },
       "EARLY_ACCESS_ACCOUNT": {
-        "description": null
+        "description": "Hesap, erken erişim döneminde oluşturuldu"
       },
       "SPECIAL_ACCESS_ACCOUNT": {
-        "description": null
+        "description": "Bu hesaplar, oyun henüz herkese açık değilken, çıkış öncesi geliştirme döneminde oyuna erişebiliyordu"
       },
       "REAGENT_RELEASES_100": {
-        "description": null
+        "description": "100'den fazla kez Ayıraç serbest bırakmış kıdemli oyuncular"
       },
       "REAGENT_RELEASES_250": {
-        "description": null
+        "description": "250'den fazla kez Ayıraç serbest bırakmış deneyimli oyuncular"
       },
       "REAGENT_RELEASES_500": {
-        "description": null
+        "description": "500'den fazla kez Ayıraç serbest bırakmış serbest bırakma ustaları"
       },
       "ALL_ITEMS_COLLECTED": {
-        "description": null
+        "description": "Oyundaki tüm eşyaları toplamış oyuncular"
       },
       "SPEED_RUNNER": {
-        "description": null
+        "description": "En az bir imtihanda en hızlı tamamlama süresine sahip oyuncular"
       },
       "RECORD_HOLDER": {
-        "description": null
+        "description": "Genel sıralamanın en az bir kategorisinde 1. sırada olan oyuncular"
       },
       "PERFECT_SUBJECT": {
-        "description": null
+        "description": "Murkoff'un örnek Ayıracı — Psikocerrahi zorluğunda tüm imtihan haritalarında A+ Terapi Kalitesi elde etti"
       }
     }
   },
@@ -1035,7 +1035,7 @@
     },
     "visibility": {
       "hidden": "Profil sahibi tarafından gizlendi",
-      "profileHiddenEyebrow": null,
+      "profileHiddenEyebrow": "Gizli",
       "profileHiddenTitle": "Profil Gizli",
       "profileHidden": "Bu profil sahibi tarafından gizlendi.",
       "profileHiddenNoticeTitle": "Profil gizli",
@@ -1043,9 +1043,9 @@
       "visibleToYou": "Sana görünür"
     },
     "dataDeletion": {
-      "title": null,
-      "message": null,
-      "cancel": null
+      "title": "Profilin silinmesi planlandı",
+      "message": "Bu profilin tüm verileri {date} tarihinde silinecek.",
+      "cancel": "Ayarlardan iptal et"
     },
     "tabErrors": {
       "statsTitle": "İstatistikler yüklenemedi",
@@ -1340,8 +1340,8 @@
         "description": "Outlast Trials Stats'i kendi diline çevirmemize GitHub üzerinden yardım et"
       },
       "kofi": {
-        "title": null,
-        "description": null
+        "title": "Bize destek ol",
+        "description": "Sunucu masraflarını karşılamamıza ve Outlast Trials Stats'in ayakta kalmasına yardım et"
       },
       "contribute": {
         "description": "Discord Rich Presence desteğine sahip, yeni oyuncular bulmamıza da yardımcı olan yardımcı uygulama"
@@ -1377,7 +1377,7 @@
     "failed_load_connections": "Platformlar yüklenemedi",
     "no_profile_found": "Profil bulunamadı",
     "already_claimed": "Zaten sahiplenilmiş",
-    "linked_to_you": null,
+    "linked_to_you": "Hesabına bağlı",
     "profile_pending": "Aranıyor...",
     "claim_pending": "Önceden seç",
     "claim_pending_success": "Profilini arıyoruz. Bulunduğunda otomatik olarak bağlanacak.",
@@ -1393,30 +1393,30 @@
     "already_linked_title": "Zaten Bağlı",
     "already_linked_description": "Discord hesabın zaten bir oyun profiline bağlı.",
     "go_to_profile": "Profilime Git",
-    "add_profile": null,
+    "add_profile": "Oyun profili ekle",
     "continue": "Devam Et",
     "continue_to_maps": "Haritalara Devam Et",
-    "link_claim_hint": null,
-    "link_claim_action": null,
-    "no_connections_claim": null,
-    "claim_not_found_hint": null,
+    "link_claim_hint": "Profilini otomatik olarak bağlayamıyor musun?",
+    "link_claim_action": "Kanıtla elle kontrol talep et",
+    "no_connections_claim": "Discord'a bağlı oyun platformu yok. Discord ayarlarından Steam, PlayStation veya Xbox hesabını bağla ya da kanıt olarak ekran görüntüleri göndererek elle kontrol talep et.",
+    "claim_not_found_hint": "Profilin listede yok mu ya da bulunamıyor mu?",
     "page_title": "Hesap Bağla",
     "page_subtitle": "Oyun profilini Discord hesabına bağla",
     "step_1_title": "Platformu Discord'a bağla",
     "step_1_desc": "Discord Ayarları → {connections} bölümünden Steam, PlayStation, Xbox veya Epic hesabını bağla.",
     "steps": {
-      "discord_desc": null,
-      "profile_desc": null,
-      "done": null,
-      "done_desc": null
+      "discord_desc": "Discord hesabına bağlı platformları görebilmemiz için giriş yap.",
+      "profile_desc": "Oyun profilini seç ya da arkadaş kodunla doğrula.",
+      "done": "Tamamlandı",
+      "done_desc": "İstatistiklerin, rozetlerin ve ayarların hazır."
     },
     "verification": {
       "method_title": "Profilini nasıl bağlamak istersin?",
       "method_discord_title": "Discord bağlantıları",
       "method_discord_desc": "Profilini, Discord hesabına bağlı Steam, PlayStation veya Xbox hesabından seç.",
       "method_friend_code_badge": "Tüm platformlar",
-      "method_friend_request_title": null,
-      "method_friend_request_desc": null,
+      "method_friend_request_title": "Arkadaşlık isteği",
+      "method_friend_request_desc": "Oyunda botumuzun arkadaşlık isteğini kabul edip botu tekrar kaldırarak profilin sana ait olduğunu kanıtla.",
       "change_method": "Başka bir yöntem seç",
       "claim_fallback_title": "Sahiplenme çalışmıyor mu?",
       "claim_fallback_desc": "Bunun yerine profilini arkadaş kodunla doğrula. Burada bir bağlantı listelense bile her platformda çalışır.",
@@ -1453,8 +1453,8 @@
         "INVALID_FRIEND_CODE_FORMAT": "Lütfen XXXX-XXXX biçiminde geçerli bir arkadaş kodu gir.",
         "PROFILE_NOT_VERIFIABLE": "Bu profil doğrulanamıyor. Bunun bir hata olduğunu düşünüyorsan destek ekibimize ulaş.",
         "USER_ALREADY_LINKED": "Hesabın zaten bir oyun profiline bağlı.",
-        "ALREADY_LINKED_TO_YOU": null,
-        "LINK_LIMIT_REACHED": null,
+        "ALREADY_LINKED_TO_YOU": "Bu profil zaten hesabına bağlı.",
+        "LINK_LIMIT_REACHED": "Bağlı profil sınırına ulaştın.",
         "SOURCE_UNAVAILABLE": "Oyun veri kaynağımız şu anda kullanılamıyor. Lütfen daha sonra tekrar dene.",
         "SOURCE_ERROR": "Oyun sunucuları bir hata döndürdü. Lütfen daha sonra tekrar dene.",
         "STAFF_OVERRIDE": "Bir ekip üyesi bağlı profili değiştirdiği için doğrulama kapatıldı.",
@@ -1464,19 +1464,19 @@
         "GENERIC": "Bir şeyler ters gitti. Lütfen tekrar dene."
       },
       "friend_request": {
-        "intro": null,
-        "resolving_desc": null,
-        "title": null,
-        "desc": null,
-        "desc_named": null,
-        "title_remove": null,
-        "desc_remove": null,
-        "waiting": null,
-        "waiting_remove": null,
-        "instruction_1": null,
-        "instruction_2": null,
-        "instruction_3": null,
-        "removal_hint": null
+        "intro": "Profilini buluruz ve botumuz {bot} oyunda ona bir arkadaşlık isteği gönderir. İsteği kabul et, ardından botu arkadaş listenden tekrar kaldır. Bot kaldırılır kaldırılmaz profilin Discord hesabına bağlanır.",
+        "resolving_desc": "Profilini kontrol ediyoruz. Bu genellikle birkaç saniye sürer.",
+        "title": "Botumuzun arkadaşlık isteğini kabul et",
+        "desc": "Botumuz {bot} profiline bir arkadaşlık isteği gönderdi. Oyunda kabul et.",
+        "desc_named": "Botumuz {bot}, {name} profiline bir arkadaşlık isteği gönderdi. Oyunda kabul et.",
+        "title_remove": "Şimdi botumuzu tekrar kaldır",
+        "desc_remove": "İstek kabul edildi. Doğrulamayı tamamlamak için oyunda {bot} botunu arkadaş listenden kaldır.",
+        "waiting": "İsteği kabul etmen bekleniyor...",
+        "waiting_remove": "Botu kaldırman bekleniyor...",
+        "instruction_1": "The Outlast Trials'ı başlat ve arkadaşlar menüsünü aç.",
+        "instruction_2": "{bot} botundan gelen arkadaşlık isteğini kabul et.",
+        "instruction_3": "{bot} botunu arkadaş listenden tekrar kaldır ve bu sayfayı açık tut. Bot kaldırılır kaldırılmaz profilini bağlarız.",
+        "removal_hint": "Sadece kabul etmek profilini bağlamaz; profilin sana ait olduğunun kanıtı botu kaldırmandır. İsteği reddettiysen iptal et ve baştan başla."
       }
     }
   },
@@ -1490,8 +1490,8 @@
     "saving": "Kaydediliyor…",
     "saved": "Kaydedildi",
     "saveError": "Kaydedilemedi",
-    "loadError": null,
-    "loadRetry": null,
+    "loadError": "Bu profilin ayarları yüklenemedi.",
+    "loadRetry": "Tekrar dene",
     "visibleTabs": "Görünür sekmeler",
     "visibleTabsHint": "Yalnızca profilin görünürken geçerlidir.",
     "visibleTabItems": {
@@ -1507,19 +1507,19 @@
       "hint": "Profilin gizliyken kullanılabilir."
     },
     "accounts": {
-      "title": null,
-      "description": null,
-      "unknownName": null,
-      "primaryBadge": null,
-      "makePrimary": null,
-      "primarySuccess": null,
-      "primaryFailed": null,
-      "linkedOn": null,
-      "limitReached": null,
-      "unlinkConfirm": null,
-      "addChip": null,
-      "actions": null,
-      "wipeScheduled": null
+      "title": "Oyun Profilleri",
+      "description": "Bu oyun profilleri Discord hesabına bağlı. Ana profilin; Discord botu, harita katkı listesi ve menüdeki profil bağlantısı için kullanılır.",
+      "unknownName": "Bilinmeyen profil",
+      "primaryBadge": "Ana profil",
+      "makePrimary": "Ana profil yap",
+      "primarySuccess": "Ana profil güncellendi.",
+      "primaryFailed": "Ana profil değiştirilemedi",
+      "linkedOn": "{date} tarihinde bağlandı",
+      "limitReached": "{max} bağlı profil sınırına ulaştın.",
+      "unlinkConfirm": "{name} profilinin Discord hesabınla bağlantısını kaldırmak istediğine emin misin? Daha sonra tekrar bağlayabilirsin.",
+      "addChip": "Ekle",
+      "actions": "Profil işlemleri",
+      "wipeScheduled": "Veri silme planlandı"
     },
     "profileDetails": {
       "title": "Başkalarının gördükleri",
@@ -1622,7 +1622,7 @@
     "deleteProfile": {
       "sectionTitle": "Tehlikeli Bölge",
       "title": "Profil Verilerini Sil",
-      "profileTitle": null,
+      "profileTitle": "{name} profilinin verilerini sil",
       "hint": "outlasttrialsstats.com'da saklanan tüm oyun verilerini temizle. Oyununun kendisi etkilenmez; Discord girişin ve profil bağlantın olduğu gibi kalır.",
       "whatHeader": "Şunlar silinecek:",
       "whatItems": [
@@ -1636,13 +1636,13 @@
       ],
       "button": "Tüm profil verilerini sil",
       "confirmTitle": "Tüm profil verileri silinsin mi?",
-      "profileConfirmTitle": null,
+      "profileConfirmTitle": "{name} profilinin tüm verileri silinsin mi?",
       "confirmText": "Tüm istatistiklerin, kozmetiklerin, rozetlerin, İstila verilerin, imtihanların ve mağaza paketlerin kalıcı olarak kaldırılacak. Veri işlemeyi tekrar açıp profilini kendin görünür yapana kadar profilin gizlenir ve veri toplamaya kapatılır. Discord hesabın ve profil bağlantın olduğu gibi kalır.",
       "gracePeriod": "Verilerin 7 gün sonra silinir. O zamana kadar silme işlemini ayarlarından iptal edebilirsin.",
       "understand": "Profil verilerimin 7 gün sonra kalıcı olarak silineceğini anlıyorum.",
       "scheduled": "Profil verilerin {date} tarihinde silinecek.",
       "scheduledTitle": "Profil verileri {date} tarihinde silinecek",
-      "profileScheduledTitle": null,
+      "profileScheduledTitle": "{name} profilinin verileri {date} tarihinde silinecek",
       "scheduledHint": "O zamana kadar silme işlemini iptal edebilirsin.",
       "cancelButton": "Silme işlemini iptal et",
       "cancelled": "Profil verilerinin silinmesi iptal edildi.",
@@ -1680,7 +1680,7 @@
         "sections": {
           "account": "Hesap",
           "linkedProfile": "Bağlı profil",
-          "linkedProfiles": null,
+          "linkedProfiles": "Bağlı profiller",
           "profileSettings": "Profil ayarları",
           "processingBlock": "Veri işleme engeli",
           "leaderboardModeration": "Sıralama moderasyonu",
@@ -1694,7 +1694,7 @@
           "joinedEvents": "Katılınan etkinlikler",
           "verifications": "Doğrulamalar",
           "pendingClaims": "Bekleyen sahiplenme talepleri",
-          "claimRequests": null,
+          "claimRequests": "Sahiplenme talepleri",
           "auditEntries": "Etkinlik günlüğü"
         }
       },
@@ -1707,7 +1707,7 @@
         "Sakladığımız Discord erişim belirteçleri (onayladığın anda silinir, ayrıca Discord tarafında da iptal edilir)",
         "Profil bağlantın, bekleyen sahiplenme talepleri ve doğrulama geçmişin"
       ],
-      "deleteKeptHint": null,
+      "deleteKeptHint": "Gönderdiğin sahiplenme talepleri, hesabınla ilişkisi kesilerek bağlantının kanıtı olarak saklanmaya devam eder.",
       "profileChoiceTitle": "Bağlı oyun profiline ne olsun?",
       "profileKeep": "Oyun profilim sitede kalsın",
       "profileKeepHint": "Profilin, mevcut görünürlük ayarlarınla, hesabı olmayan herhangi bir oyuncunun profili gibi sitede kalır. Hakkımda metnin, ülken, favori imtihanın ve sosyal bağlantıların kaldırılır. Ayarları daha sonra değiştirmek için profili tekrar bağlaman gerekir.",
@@ -1729,8 +1729,8 @@
       "staffBlocked": "Ekip hesapları buradan silinemez. Önce bir yöneticiden ekip rolünü kaldırmasını iste."
     },
     "accountSection": {
-      "title": null,
-      "description": null
+      "title": "Hesap ve Veriler",
+      "description": "Verilerinin bir kopyasını indir ya da site hesabını sil."
     }
   },
   "profileDeletionRequest": {
@@ -1778,7 +1778,7 @@
       "confirm": "Bu profilin sahibi benim ve silme işleminin kalıcı olduğunu anlıyorum.",
       "confirmRequired": "Talebi göndermeden önce lütfen onayla.",
       "submit": "Silme talebini gönder",
-      "privacyNote": null,
+      "privacyNote": "Bilgilerini yalnızca bu talebi işlemek için kullanırız. Onları yalnızca ekip görür; iletişim bilgilerin, mesajın ve ekran görüntülerin talep işlendikten sonra silinir. Durum bağlantın çalışmaya devam etsin diye durumu ve tarihleri saklarız.",
       "privacyLink": "Gizlilik politikası"
     },
     "screenshots": {
@@ -1796,12 +1796,12 @@
     "success": {
       "title": "Talep alındı",
       "desc": "Profilin sana ait olduğunu kontrol edeceğiz ve seninle iletişime geçebiliriz. Onaylandıktan sonra istatistikler silinir ve profil gizlenir.",
-      "statusLabel": null,
-      "statusHint": null,
-      "copy": null,
-      "copied": null,
-      "copyFailed": null,
-      "openStatus": null,
+      "statusLabel": "Durum bağlantın",
+      "statusHint": "Bu bağlantıyı kaydet. Talebinin durumunu kontrol etmenin tek yolu bu. Bu tarayıcı da onu Taleplerim altında hatırlar.",
+      "copy": "Bağlantıyı kopyala",
+      "copied": "Bağlantı kopyalandı",
+      "copyFailed": "Bağlantı kopyalanamadı. Seçip elle kopyala.",
+      "openStatus": "Durumu göster",
       "another": "Başka bir talep gönder"
     }
   },
@@ -1942,7 +1942,7 @@
     "save": "Kaydet",
     "loading": "Yükleniyor...",
     "retry": "Tekrar dene",
-    "errorEyebrow": null,
+    "errorEyebrow": "Sinyal kesildi",
     "scrollToTop": "Başa dön"
   },
   "trials": {
@@ -2042,7 +2042,7 @@
       "bambino_2024": "Bambino 2024",
       "be_quiet_08_2026": "Sessiz Ol",
       "bequiet_2025": "Sessiz Ol",
-      "blood_donation": null,
+      "blood_donation": "Kan Bağışı",
       "bomb_2024": "Bomba 2024",
       "burnout_march_2026": "Tükenmişlik",
       "chemical": "Kimyasal Sızıntı",
@@ -2197,8 +2197,8 @@
         "leaders": "Şimdiye kadar en çok Kaçış İstihbaratı çıkaran oyuncular."
       },
       "blood_donation": {
-        "name": null,
-        "description": null
+        "name": "Kan Bağışı Kampanyası",
+        "description": "Topluluk, aşamalara ulaşmak için İmtihanlarda kan bağışında bulundu."
       },
       "characters_released": {
         "name": "Serbest Bırakılan Ayıraçlar"
@@ -2231,46 +2231,46 @@
     }
   },
   "notifications": {
-    "title": null,
-    "open": null,
-    "empty": null,
-    "markAllRead": null,
+    "title": "Bildirimler",
+    "open": "Bildirimleri aç",
+    "empty": "Henüz bildirim yok",
+    "markAllRead": "Tümünü okundu olarak işaretle",
     "types": {
       "BADGE_GRANTED": {
-        "title": null,
-        "body": null
+        "title": "Rozet kazanıldı",
+        "body": "Profilin {badge} rozetini aldı."
       },
       "BADGE_REVOKED": {
-        "title": null,
-        "body": null
+        "title": "Rozet kaldırıldı",
+        "body": "{badge} rozeti profilinden kaldırıldı."
       },
       "TOPLIST_EXCLUDED": {
-        "title": null,
-        "body": null
+        "title": "Sıralamalarda gizlendin",
+        "body": "Profilin artık sıralamalarda gösterilmiyor. Sebep: {reason}"
       },
       "RUN_SUBMISSION_APPROVED": {
-        "title": null,
-        "body": null
+        "title": "Koşu onaylandı",
+        "body": "{map} ({difficulty}) için gönderdiğin koşu artık speedrun sıralamasında sayılıyor."
       },
       "RUN_SUBMISSION_REJECTED": {
-        "title": null,
-        "body": null
+        "title": "Koşu gönderimi reddedildi",
+        "body": "{map} ({difficulty}) için gönderdiğin koşu kabul edilmedi. Nedenini görmek için gönderimlerini aç."
       },
       "RUN_SUBMISSION_REVOKED": {
-        "title": null,
-        "body": null
+        "title": "Koşu kaldırıldı",
+        "body": "{map} ({difficulty}) koşun artık speedrun sıralamasında sayılmıyor."
       },
       "CLAIM_REQUEST_APPROVED": {
-        "title": null,
-        "body": null
+        "title": "Profil bağlandı",
+        "body": "Sahiplenme talebin onaylandı. Profil artık hesabına bağlı."
       },
       "CLAIM_REQUEST_REJECTED": {
-        "title": null,
-        "body": null
+        "title": "Sahiplenme talebi reddedildi",
+        "body": "Sahiplenme talebin kabul edilmedi. Nedenini görmek için Taleplerim'i aç."
       },
       "REQUEST_MESSAGE_FROM_STAFF": {
-        "title": null,
-        "body": null
+        "title": "Ekipten yeni mesaj",
+        "body": "Ekip, taleplerinden biri hakkında sana yazdı. Yanıtlamak için talebi aç."
       }
     }
   },
@@ -2392,44 +2392,44 @@
   },
   "claimRequest": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Profil Sahiplen",
+      "subline": "Otomatik bağlama çalışmıyor mu? Kanıt gönder, senin için bağlayalım."
     },
     "form": {
-      "intro": null,
-      "profileLabel": null,
-      "profilePlaceholder": null,
-      "changeProfile": null,
-      "profileRequired": null,
-      "proofLabel": null,
-      "proofHint": null,
-      "proofRequired": null,
-      "messageLabel": null,
-      "messageHint": null,
-      "privacyNote": null,
-      "submit": null
+      "intro": "Oyun profilini seç ve sana ait olduğunu gösteren ekran görüntüleri ekle. Bir yönetici bunları kontrol edip profili hesabına bağlar.",
+      "profileLabel": "Oyun profili",
+      "profilePlaceholder": "Profilini ara",
+      "changeProfile": "Değiştir",
+      "profileRequired": "Bağlamak istediğin profili seç.",
+      "proofLabel": "Kanıt",
+      "proofHint": "Oyun içi profilinde adını ve arkadaş kodunu gösteren ekran görüntüleri. Platform profilinin ekran görüntüsü de işe yarar.",
+      "proofRequired": "En az bir ekran görüntüsü ekle.",
+      "messageLabel": "Mesaj (isteğe bağlı)",
+      "messageHint": "İşe yarayabilecek her şey, ör. bağlamanın neden otomatik olarak çalışmadığı.",
+      "privacyNote": "Kanıtını yalnızca yöneticiler görür. Talebi ve ekran görüntülerini bağlantının kanıtı olarak saklarız; profil verileri silinirse bunlar da silinir.",
+      "submit": "Sahiplenme talebi gönder"
     },
     "blocked": {
-      "title": null,
-      "single": null,
-      "limit": null
+      "title": "Başka bir profil sahiplenemezsin",
+      "single": "Hesabına zaten bir oyun profili bağlı. Şu anda hesap başına yalnızca bir profil destekleniyor.",
+      "limit": "Hesabına zaten {max} profil bağlı."
     },
     "success": {
-      "title": null,
-      "desc": null,
-      "requests": null,
-      "another": null
+      "title": "Sahiplenme talebi gönderildi",
+      "desc": "Bir yönetici yakında inceleyecek. Talep işlendiğinde bildirim alırsın.",
+      "requests": "Taleplerime git",
+      "another": "Başka bir profil sahiplen"
     },
     "errors": {
-      "PROFILE_NOT_FOUND": null,
-      "PROFILE_ALREADY_DELETED": null,
-      "ALREADY_LINKED_TO_YOU": null,
-      "LINK_LIMIT_REACHED": null,
-      "REQUEST_ALREADY_PENDING": null,
-      "TOO_MANY_PENDING": null,
-      "INVALID_SCREENSHOT": null,
-      "rateLimited": null,
-      "generic": null
+      "PROFILE_NOT_FOUND": "Böyle bir profil yok.",
+      "PROFILE_ALREADY_DELETED": "Bu profilin verileri silindiği için sahiplenilemez.",
+      "ALREADY_LINKED_TO_YOU": "Bu profil zaten hesabına bağlı.",
+      "LINK_LIMIT_REACHED": "Hesabına zaten {max} profil bağlı.",
+      "REQUEST_ALREADY_PENDING": "Bu profil için zaten bir sahiplenme talebi gönderdin. İşlenmesini bekle.",
+      "TOO_MANY_PENDING": "İncelenmeyi bekleyen 3 sahiplenme talebin zaten var. İşlenmelerini bekle.",
+      "INVALID_SCREENSHOT": "Ekran görüntülerinden biri işlenemedi. Onu kaldır ya da başka bir görsel dene.",
+      "rateLimited": "Çok fazla istek. Lütfen biraz bekleyip tekrar dene.",
+      "generic": "Sahiplenme talebi gönderilemedi. Lütfen daha sonra tekrar dene."
     }
   },
   "requests": {
