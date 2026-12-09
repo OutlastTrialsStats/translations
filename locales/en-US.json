@@ -37,7 +37,8 @@
     "INVASION_REAGENT_LOST_MATCHES": "Reagent Lost",
     "STAMPS": "Stamps",
     "EVENT_TOKENS": "Event-Tokens",
-    "EXTRACTED_INTEL": "Extracted pieces of Escape Intel"
+    "EXTRACTED_INTEL": "Extracted pieces of Escape Intel",
+    "LARGE_GIFTS_COLLECTED": "Large gifts collected"
   },
   "sitebar": {
     "home": "Home",
@@ -441,7 +442,6 @@
     }
   },
   "home": {
-    "evaluationCta": "Vote now",
     "hero": {
       "title": "The Outlast Trials Stats",
       "subline": "Stats, leaderboards, maps & skins. All in one place."
@@ -890,7 +890,6 @@
     "home": "Back to home",
     "back": "Go back",
     "linksLabel": "Popular pages",
-    "linksTitle": "Or continue here",
     "links": {
       "search": "Search players",
       "searchDesc": "Look up any Reagent",
@@ -947,7 +946,56 @@
       "lobbyRatings": "Lobby game ratings",
       "invasionSeason": "Invasion · Season {season}",
       "leaderboard": "Leaderboard",
-      "viewInvasion": "View invasion"
+      "viewInvasion": "View invasion",
+      "layout": {
+        "edit": "Customize layout",
+        "reset": "Reset to default",
+        "saveFailed": "The layout could not be saved. Please try again.",
+        "choose": "Choose what to show",
+        "moveUp": "Move up",
+        "moveDown": "Move down",
+        "remove": "Remove",
+        "empty": "Nothing to show yet.",
+        "search": "Search",
+        "apply": "Apply",
+        "pickerHint": "Pick up to {max}. The order here is the order on your profile.",
+        "nothingToPick": "There is nothing to pick yet.",
+        "pickKpis": "Choose key figures",
+        "completions": "{n} completions",
+        "pick": {
+          "badges": "Choose badges",
+          "cosmetics": "Choose cosmetics",
+          "trials": "Choose trials (none picked shows your most played ones)"
+        },
+        "parts": {
+          "OUTFIT": "Skin",
+          "LOADOUT": "Reagent loadout",
+          "IMPOSTER_LOADOUT": "Imposter loadout",
+          "EMOTES": "Emotes"
+        },
+        "widgets": {
+          "invasion": "Invasion season",
+          "badges": "Badge showcase",
+          "cosmetics": "Cosmetic showcase",
+          "bestTimes": "Best times",
+          "topRankings": "Top rankings",
+          "progressChart": "Progress",
+          "equippedReagent": "Equipped Reagent",
+          "collection": "Collection",
+          "reagentModel": "3D Reagent"
+        },
+        "width": "Card width",
+        "spanValue": "{span} of {total} columns",
+        "viewCollection": "View collection",
+        "viewHistory": "View history",
+        "viewReagent": "View Reagent",
+        "palette": "Elements",
+        "paletteEmpty": "Every element is on your profile. Drag a card here or use its trash can to take it off.",
+        "add": "Add {title}",
+        "collectionCount": "{owned} of {total} cosmetics",
+        "cell": "{title}, card {position} of {total}",
+        "moved": "{title} moved to position {position} of {total}"
+      }
     },
     "nav": {
       "reagent": "Reagent",
@@ -1001,7 +1049,8 @@
       "lobbyGames": "Lobby-Games",
       "currency": "Currency",
       "lastTrials": "Last Trials",
-      "inventory": "Inventory"
+      "inventory": "Inventory",
+      "history": "History"
     },
     "moreTabs": {
       "completedTrials": "Completed Trials",
@@ -1092,6 +1141,7 @@
       "escalationPlayTime": "Played Escalation",
       "escalationTrialsCompleted": "Escalation Trials Completed",
       "escalationPrevious": "Previous",
+      "escalationLegacy": "Legacy",
       "escalationV1Peak": "Escalation Peak",
       "escalationV1PlayTime": "Played Escalation",
       "escalationV1Attempts": "Escalation Attempts",
@@ -1242,6 +1292,49 @@
       "empty": "No tasks available",
       "loadErrorTitle": "Failed to Load",
       "loadErrorMessage": "We were unable to retrieve the tasks data of this player. Please try again later."
+    },
+    "history": {
+      "chartTitle": "Progress",
+      "timelineTitle": "Timeline",
+      "metricLabel": "Value",
+      "rangeLabel": "Time range",
+      "chartEmpty": "Nothing recorded for this value yet.",
+      "metrics": {
+        "trials": "Trials",
+        "reagents": "Reagents",
+        "deaths": "Deaths",
+        "playtime": "Playtime",
+        "level": "Level"
+      },
+      "ranges": {
+        "7d": "7 days",
+        "30d": "30 days",
+        "90d": "90 days",
+        "all": "All"
+      },
+      "stats": {
+        "LEVEL": "Level",
+        "PRESTIGE": "Prestige",
+        "REAGENTS_RELEASED": "Reagents released",
+        "COMPLETED_TRIALS": "Completed trials",
+        "FAILED_TRIALS": "Failed trials",
+        "DEATHS": "Deaths",
+        "TRIAL_PLAYTIME": "Playtime in trials"
+      },
+      "lines": {
+        "prestige": "Prestige {from} → {to}",
+        "level": "Level {from} → {to}",
+        "trials": "{played} trial played ({completed} completed, {failed} failed) | {played} trials played ({completed} completed, {failed} failed)",
+        "reagents": "+{count} reagent released | +{count} reagents released",
+        "deaths": "+{count} death | +{count} deaths",
+        "playtime": "+{hours} h in trials"
+      },
+      "showMore": "Show more",
+      "emptyMessage": "Progress is recorded for linked profiles from now on. The first entries appear after the next profile update.",
+      "recordingOff": "Recording is switched off. Others don't see this tab, and new progress isn't recorded.",
+      "openSettings": "Settings",
+      "loadErrorTitle": "History unavailable",
+      "loadErrorMessage": "The progress history could not be loaded. Please try again later."
     }
   },
   "profileSearch": {
@@ -1529,7 +1622,9 @@
       "badges": "Badges",
       "badgesHint": "Your collected badges below your name.",
       "lastLogin": "Last login",
-      "lastLoginHint": "The exact date, a rough period or nothing."
+      "lastLoginHint": "The exact date, a rough period or nothing.",
+      "progressHistory": "Progress history",
+      "progressHistoryHint": "The History tab with your progress chart and timeline."
     },
     "lastLoginToggle": {
       "exact": "Exact",
@@ -1559,6 +1654,10 @@
     },
     "processProfile": {
       "description": "While your profile is hidden, you can stop the scraper from updating its data. Stats will be frozen until you re-enable processing."
+    },
+    "progressHistory": {
+      "title": "Progress history",
+      "description": "Records how level, prestige, trials, reagent releases, deaths and playtime of this linked profile change over time. Switching it off stops recording and keeps what was recorded; unlinking the profile deletes it."
     },
     "appearance": {
       "description": "Customize how your profile looks to others."
@@ -1690,6 +1789,7 @@
           "tasks": "Tasks",
           "badges": "Badges",
           "ownedCosmeticItemIds": "Owned cosmetic items",
+          "progressHistory": "Progress history",
           "recentTrials": "Recent trials",
           "joinedEvents": "Joined events",
           "verifications": "Verifications",
@@ -2107,7 +2207,8 @@
     },
     "countdown": {
       "title": "Until {target}",
-      "remaining": "Escape Intel still to extract",
+      "total": "Still needed for {target}",
+      "remaining": "still to go",
       "etaLabel": "Expected",
       "progress": "{percent} done",
       "compact": "{remaining} to {target} · {eta}"
@@ -2159,6 +2260,7 @@
     "stats": {
       "updated": "Last updated",
       "ended": "Ended on",
+      "endsIn": "Event ends in",
       "phases": "Phases reached",
       "phasesValue": "{reached} of {total}"
     },
@@ -2181,7 +2283,12 @@
       "title": "Progress",
       "subtitle": "How the community total grew, with each phase marked.",
       "aria": "Community total rising from {from} to {to}",
-      "reached": "{phase} reached"
+      "reached": "{phase} reached",
+      "estimate": "Estimate",
+      "expected": "{phase} expected",
+      "fullscreen": "Full screen",
+      "exitFullscreen": "Exit full screen",
+      "resetZoom": "Show everything"
     },
     "status": {
       "live": "Live now",
@@ -2191,6 +2298,10 @@
       "endedOn": "Ended {date}"
     },
     "events": {
+      "winter_kills_2026": {
+        "name": "Winter Kills",
+        "description": "Find the present with your name in the Trials and deliver it to the box near the exit. Every delivery unlocks a surprise and pushes the community toward the next milestone."
+      },
       "extract_escape_plan": {
         "name": "Escape the Facility",
         "description": "Help Amelia. Find as much Escape Intel as possible in the Trials and leave with it in your inventory. Reach community milestones to make the escape possible.",
@@ -2228,6 +2339,109 @@
       "eta": "{amount} at the current pace",
       "steps": "Milestones reached",
       "beforeTracking": "Reached before tracking started"
+    },
+    "overlay": {
+      "link": "Stream overlay",
+      "title": "Stream overlay",
+      "subtitle": "Show the live community progress on your stream or your website. It updates on its own every few seconds.",
+      "editLink": "Edit an existing overlay link",
+      "editLinkHint": "Paste an overlay link to load its settings.",
+      "editLinkInvalid": "This isn't a stream overlay link.",
+      "editLinkLoad": "Load",
+      "editLinkLoaded": "Loaded the settings from the link",
+      "settings": "Settings",
+      "resetAll": "Reset all",
+      "endedNotice": "This event has ended, so the overlay only shows its final result.",
+      "otherNotice": "This isn't the event that is running right now.",
+      "toCurrent": "Build one for the current event",
+      "sections": {
+        "layout": "Layout & look",
+        "colors": "Colors",
+        "content": "Content",
+        "display": "Display",
+        "behavior": "Behavior"
+      },
+      "layout": "Layout",
+      "layouts": {
+        "bar": "Bar",
+        "compact": "Compact",
+        "card": "Card",
+        "alert": "Phase alert"
+      },
+      "alertHint": "Stays hidden and appears for {seconds} seconds whenever a phase is reached.",
+      "look": "Look",
+      "looks": {
+        "event": "Event art",
+        "ink": "Dark",
+        "clear": "Transparent",
+        "dossier": "Dossier"
+      },
+      "accent": "Accent color",
+      "presets": "Accent color presets",
+      "hexInvalid": "Enter a hex code such as #ef4444",
+      "reset": "Default",
+      "resetNamed": "Reset {name}",
+      "text": "Text color",
+      "bg": "Background color",
+      "opacity": "Background opacity",
+      "parts": {
+        "eta": "Time to the next phase",
+        "rate": "Progress per hour",
+        "phases": "Phases"
+      },
+      "scene": "Event background",
+      "smooth": "Count live between updates",
+      "follow": "Switch to the next event automatically",
+      "customTitle": "Custom title",
+      "target": "Tracked phase",
+      "targetNext": "Next phase",
+      "value": "Big number",
+      "values": {
+        "total": "Total",
+        "remaining": "Remaining",
+        "percent": "Percent"
+      },
+      "valueLabels": {
+        "remaining": "Still needed for {phase}",
+        "percent": "Progress to the final goal"
+      },
+      "toPhase": "to Phase {n}",
+      "meter": "Bar shows the tracked phase",
+      "countdown": "Show the time left in the status",
+      "ticker": "Rotate the facts below the bar",
+      "scale": "Size",
+      "hold": "Alert duration",
+      "seconds": "{n} s",
+      "compactNumbers": "Short numbers such as 24.6M",
+      "motion": "Animations",
+      "liveOnly": "Only while the event is live",
+      "liveOnlyHint": "Stays hidden before the start and after the end. The preview here always shows it.",
+      "language": "Language",
+      "languageHint": "Texts that aren't translated yet show in English.",
+      "endsIn": "Ends in {duration}",
+      "startsIn": "Starts in {duration}",
+      "preview": "Preview",
+      "backdrop": "Preview background",
+      "backdrops": {
+        "checker": "Checkerboard",
+        "dark": "Dark",
+        "light": "Light"
+      },
+      "playAlert": "Play alert",
+      "openTab": "Open the overlay in a new tab",
+      "obs": "OBS browser source",
+      "obsHint": "Add a Browser source in OBS, paste this link and set the width to {width} and the height to {height}.",
+      "embed": "Embed on a website",
+      "embedHint": "Paste this code into your page. Embeds only work on pages served over https.",
+      "copy": "Copy",
+      "copied": "Copied to the clipboard",
+      "copyFailed": "Couldn't copy to the clipboard",
+      "copyUrl": "Copy the OBS link",
+      "copyEmbed": "Copy the embed code",
+      "copyCss": "Copy the CSS example",
+      "css": "Your own design",
+      "cssHint": "In OBS you can restyle the overlay under Custom CSS. Every part has a class such as .tot-overlay__name or .tot-overlay__value, and colors are variables such as --tot-accent on .tot-overlay. The example hides the name and the status, makes the number bigger and changes the font. Add !important to your rules.",
+      "counter": "Stream overlays are only available for events with phases."
     }
   },
   "notifications": {
@@ -2709,6 +2923,786 @@
         "hottestTake": "Your hottest take: you stamped {name} {mine}, the community says {community}.",
         "noTake": "No hot takes. You think exactly like the rest of the reagents.",
         "notFiled": "You didn't file a dossier for this category."
+      }
+    }
+  },
+  "reporting": {
+    "q4": {
+      "shell": {
+        "title": "Annual Review 2026",
+        "fileRef": "File OTS-2026-Q4",
+        "back": "Reporting",
+        "caseFile": "Case file {number}",
+        "index": "Case files",
+        "jumpTo": "Jump to case file",
+        "fieldSample": "Field sample"
+      },
+      "chapters": {
+        "cover": {
+          "label": "Cover",
+          "summary": "The Program, reviewed from its first intake to the day this file was sealed."
+        },
+        "foreword": {
+          "label": "Memorandum",
+          "summary": "A note from the Overseer on what this file contains, where the figures come from and what was left out."
+        },
+        "chronology": {
+          "label": "Chronicle",
+          "summary": "Every season, every event and every new subject, entered into the record in the order Murkoff received them."
+        },
+        "intake": {
+          "label": "Intake",
+          "summary": "A census of the subjects on file: which platform they report from, how they came to our attention and how long they have served."
+        },
+        "output": {
+          "label": "Output",
+          "summary": "Every Trial finished, failed or bled out in is on the books; the Sponsors asked for the full ledger."
+        },
+        "advancement": {
+          "label": "Advancement",
+          "summary": "Murkoff rewards persistence with levels and prestige; this is how far the subjects climbed."
+        },
+        "trials": {
+          "label": "The Trials",
+          "summary": "Every trial on the wall, ranked by how often subjects walked out of it alive and how many of them ever did."
+        },
+        "records": {
+          "label": "Records",
+          "summary": "The subjects who pushed furthest, entered into evidence by name, and the fastest runs the Program has on file."
+        },
+        "escalation": {
+          "label": "Escalation & Invasion",
+          "summary": "Subjects who volunteered for the descent kept going until the floors stopped them, while the Invasion programme sorted the rest into hunters and hunted."
+        },
+        "behaviour": {
+          "label": "Behavioural Observations",
+          "summary": "Field staff logged every revive, brick and battery. These are the habits of the median subject, per hour on the floor."
+        },
+        "wardrobe": {
+          "label": "Wardrobe & Requisition",
+          "summary": "Requisitions has audited every locker: what subjects own, what they wear, and what they keep hoarding."
+        },
+        "fieldSample": {
+          "label": "Field Sample",
+          "summary": "A partial, non-random field sample of recent runs: when subjects report for duty, in what numbers, and which trials send them home in pieces."
+        },
+        "evaluation": {
+          "label": "Murkoff Evaluation",
+          "summary": "Sponsors were asked to stamp every subject, trial and tool in the facility. Their verdicts are filed below as received."
+        },
+        "subjectFile": {
+          "label": "Your File",
+          "summary": "Everything the Program has recorded about you, reduced to one file and a verdict."
+        },
+        "closing": {
+          "label": "End of Review",
+          "summary": "The review is complete. The file is sealed and returned to the archive until next year."
+        }
+      },
+      "you": {
+        "title": "Your file",
+        "you": "You",
+        "top": "Top {share}",
+        "median": "Median",
+        "community": "Community",
+        "profile": "Subject",
+        "pickProfile": "Choose profile",
+        "todayVsCommunity": "Your value today vs. the community on {date}"
+      },
+      "states": {
+        "guest": {
+          "title": "Authorisation required",
+          "text": "Sign in to open your own file next to the community figures.",
+          "action": "Sign in"
+        },
+        "noProfile": {
+          "title": "No subject on file",
+          "text": "Link your game profile so Murkoff can match your records.",
+          "action": "Link profile"
+        },
+        "noData": {
+          "title": "Nothing on record",
+          "text": "Murkoff has no observations for this subject in this file yet."
+        },
+        "loading": {
+          "title": "Retrieving your file"
+        }
+      },
+      "archetypes": {
+        "survivor": {
+          "title": "Durable Specimen",
+          "text": "Rarely dies, avoids damage and knows every locker. The Program finds this subject frustratingly intact."
+        },
+        "teamPlayer": {
+          "title": "Field Medic",
+          "text": "Revives, lifts and kicks for others. Group survival improves wherever this subject is assigned."
+        },
+        "combatant": {
+          "title": "Disruptive Element",
+          "text": "Headshots, thrown bricks and loud distractions. Ex-pop injury reports keep naming this subject."
+        },
+        "explorer": {
+          "title": "Compulsive Scavenger",
+          "text": "Opens every container, files every piece of evidence and always takes the long way round."
+        },
+        "veteran": {
+          "title": "Long-Term Resident",
+          "text": "High prestige and deep escalation runs. This subject has been here longer than most of the staff."
+        }
+      },
+      "behaviour": {
+        "empty": "No group reached ten subjects.",
+        "sheet": {
+          "title": "Observation sheet",
+          "subtitle": "Community median per hour played, subjects with at least {hours} h on file",
+          "perHour": "{value} / h",
+          "total": "{value} in total",
+          "scale": "Bar lengths use a log scale within each column, so small and large rates stay readable side by side."
+        },
+        "columns": {
+          "coop": "Co-op",
+          "combat": "Combat & stealth",
+          "consumption": "Consumption"
+        },
+        "states": {
+          "title": "Hours in altered states",
+          "hours": "{value} h",
+          "note": "States overlap: a subject can crouch in night vision while the psychosis sets in, so these hours do not add up."
+        },
+        "recreation": {
+          "title": "Recreation hall",
+          "text": "Supervised leisure between trials, as logged by the lobby terminals.",
+          "wins": "wins",
+          "losses": "losses",
+          "winRate": "{rate} recorded win rate",
+          "chessNote": "Chess losses are not recorded."
+        },
+        "oddities": {
+          "title": "Margin notes",
+          "collectEvidence": "{total} pieces of evidence filed by {profiles} subjects.",
+          "unlockContainer": "{total} containers pried open by {profiles} subjects.",
+          "collectItem": "{total} items picked up by {profiles} subjects.",
+          "extractedIntel": "{total} pieces of Escape Intel smuggled out by {profiles} subjects.",
+          "doors": "For every door trap disarmed, {ratio} locked doors were simply broken.",
+          "crouch": "{crouched} h spent crouching, {sliding} h spent sliding.",
+          "revives": "Revives with a death on record: {withDeath}. Without one: {withoutDeath}."
+        },
+        "actions": {
+          "revivedWithDeath": "revives with a death",
+          "revivedWithoutDeath": "revives without a death",
+          "revivedOrHelpFriend": "reviving or helping teammates",
+          "performCoopMoves": "co-op moves",
+          "helpTeammatesByKickingEnemies": "kicking enemies off teammates",
+          "headshotsEnemie": "headshots",
+          "hitEnemiesByThrowable": "hitting enemies with throwables",
+          "distractEnemiesByThrowable": "distracting enemies with throwables",
+          "hideInSpot": "hiding",
+          "disarmDoorTrap": "disarming door traps",
+          "breakLockedDoors": "breaking locked doors",
+          "knockedDown": "being knocked down",
+          "lostHealthPoints": "health loss",
+          "useAdrenaline": "adrenaline use",
+          "useBatteryBooster": "battery booster use",
+          "useLargeBattery": "large battery use",
+          "useSmallBattery": "small battery use",
+          "useLargeMedicine": "large medicine use",
+          "useSmallMedicine": "small medicine use",
+          "useAntidote": "antidote use",
+          "useRig": "rig use",
+          "useRigRecharges": "rig recharges"
+        },
+        "archetype": {
+          "title": "Behavioural profile",
+          "legend": "Murkoff files every subject under one of five profiles, scored from their habits per trial.",
+          "scores": "Profile scores"
+        },
+        "you": {
+          "notEnoughHours": "Rates need at least {min} h on file. This subject has {hours} h so far.",
+          "noteTitle": "Clinical note",
+          "allRates": "All other rates ({count})",
+          "notes": {
+            "more": "Subject shows {factor}× the median rate of {action}.",
+            "less": "Subject shows only {share} of the median rate of {action}.",
+            "never": "No instance of {action} on record for this subject.",
+            "typical": "No marked deviation. Subject stays close to the median on every rate."
+          }
+        }
+      },
+      "wardrobe": {
+        "empty": "No entry reached ten subjects.",
+        "unknown": "Unclassified",
+        "unidentified": "Unidentified item",
+        "shelf": {
+          "title": "Most owned",
+          "text": "The items found in the most lockers.",
+          "ownerShare": "{share} own it"
+        },
+        "mix": {
+          "title": "Holdings by rarity",
+          "obtain": "Holdings by origin",
+          "note": "Every owned item counts once per owner."
+        },
+        "equipped": {
+          "title": "Most worn",
+          "type": "Slot",
+          "count": "{count} wearing",
+          "empty": "No item in this slot is worn by ten or more subjects."
+        },
+        "rarest": {
+          "title": "Rarest specimens",
+          "text": "The scarcest items that at least {min} subjects still own.",
+          "owners": "{count} · {share}"
+        },
+        "board": {
+          "title": "Rig and amp selection",
+          "current": "Current selection",
+          "q1": "Q1 report, {date}",
+          "rigs": "Rigs",
+          "amps": "Amps",
+          "then": "Q1: {share}",
+          "thenRank": "Q1: #{rank}, {share}",
+          "newEntry": "Not in the Q1 top 10",
+          "ampsNote": "Amp shares are measured against all equipped amps in selected reagent loadouts."
+        },
+        "packs": {
+          "title": "Shop packs",
+          "holders": "{count} holders"
+        },
+        "treasury": {
+          "title": "Treasury",
+          "text": "Currency currently held by subjects who do not hide it, against the Q1 totals.",
+          "murkoffCoins": "Murkoff Coins",
+          "stamps": "Stamps",
+          "vouchers": "Vouchers",
+          "releaseTokens": "Release Tokens",
+          "eventToken": "Event Tokens",
+          "q1": "Q1: {value}"
+        },
+        "you": {
+          "owned": "Items owned",
+          "rarest": "Your rarest items",
+          "rarestEmpty": "None of your items is on the rarity list yet.",
+          "share": "{share} own it",
+          "rig": "Your rig",
+          "rigShare": "{share} of subjects carry the same rig.",
+          "rigNone": "No reagent loadout on file."
+        }
+      },
+      "chronology": {
+        "chart": {
+          "title": "Subjects first seen per month",
+          "trackingSince": "Records begin {date}",
+          "empty": "No month reached the reporting minimum.",
+          "firstSeen": "Subjects first seen",
+          "websiteUsers": "Website accounts created",
+          "suppressed": "under the minimum",
+          "q1Marker": "Q1 report",
+          "caveatFirstSeen": "First seen is when Outlast Trials Stats first observed a profile, not when the player started. Profiles re-created after a platform migration count again.",
+          "caveatAccounts": "Website accounts that were deleted are no longer counted.",
+          "caveatSmall": "Months with fewer than {min} entries are left out."
+        },
+        "you": {
+          "stamp": "Linked",
+          "linked": "You linked {name} on {date}.",
+          "era": "Linked during",
+          "onFile": "On file for",
+          "days": "{count} day | {count} days",
+          "recordsBegin": "Our records begin",
+          "note": "This is the day the profile was linked to your account on Outlast Trials Stats. When we first saw a profile is not shown per subject."
+        }
+      },
+      "intake": {
+        "ofProfiles": "{share} of tracked subjects",
+        "empty": "No group reached the reporting minimum.",
+        "unknown": "Unknown",
+        "ledger": {
+          "profiles": "Tracked subjects",
+          "withStats": "With stats on file",
+          "afterQ1": "First seen after the Q1 report"
+        },
+        "platforms": {
+          "title": "Platform",
+          "caption": "Platform as reported by the game. Each square is one percent of the subjects shown."
+        },
+        "veterans": {
+          "title": "Veteran clearance",
+          "closedBeta": "Closed beta",
+          "earlyAccess": "Early access",
+          "caption": "Share of the subjects who show their badges and hold the account badge. Profiles that hide their badges are left out of both counts."
+        },
+        "you": {
+          "title": "Intake slip",
+          "subject": "Subject",
+          "platform": "Platform",
+          "platformShare": "Shared with {share} of tracked subjects",
+          "linked": "Linked profiles",
+          "linkedCount": "{count} of {max} on your account",
+          "clearance": "Veteran clearance",
+          "noClearance": "No early clearance on record"
+        }
+      },
+      "escalation": {
+        "ladderTitle": "The descent",
+        "ladderNote": "Highest floor reached per subject, n = {n}",
+        "fewer": "under 10",
+        "emptyLadder": "No floor was reached by 10 or more subjects.",
+        "hours": "hours spent descending",
+        "completedTitle": "Completed runs per subject",
+        "completedAxis": "Completed escalation runs, subjects per count",
+        "completedTooltip": "{runs} runs: {count} subjects",
+        "previousTitle": "Previous protocol",
+        "previousText": "Peak floor under the retired escalation format, n = {n}.",
+        "superseded": "Superseded",
+        "v1Tooltip": "Floor {floor}: {count} subjects",
+        "invasionTitle": "Invasion",
+        "reagents": "Reagents",
+        "imposters": "Imposters",
+        "matches": "{count} matches",
+        "won": "Won",
+        "lost": "Lost",
+        "winRate": "won",
+        "seasonTitle": "Season {season} standings",
+        "seasonNote": "{profiles} subjects ranked during the season",
+        "gradeXpMedian": "Median grade XP",
+        "you": {
+          "floor": "Your highest floor",
+          "floorValue": "Floor {floor}",
+          "noFloor": "No floor on record",
+          "floorStrip": "Highest floor",
+          "role": "Your role split",
+          "roleValue": "{reagent} Reagent, {imposter} Imposter",
+          "noMatches": "No invasion matches on record",
+          "winRateStrip": "Invasion win rate",
+          "fewMatches": "Fewer than 10 invasion matches on record, so there is no win-rate comparison yet.",
+          "rank": "Your season {season} rank",
+          "noRank": "Not ranked"
+        }
+      },
+      "fieldSample": {
+        "stamp": "FIELD SAMPLE · n = {profiles} profiles · {runs} runs · since {since}",
+        "empty": "Too few observations for this figure.",
+        "heatmapTitle": "When subjects report for duty",
+        "heatmapNote": "Runs per weekday and hour, in UTC.",
+        "heatmapTooltip": "{day} {hour}:00 UTC: {runs} runs",
+        "fewer": "Fewer runs",
+        "more": "More runs",
+        "teamTitle": "Team size",
+        "teamNote": "Share of runs, and how many of them succeeded.",
+        "solo": "Solo",
+        "squad": "{size} subjects",
+        "succeeded": "{rate} succeeded",
+        "variatorsTitle": "Variators on record",
+        "variatorsNote": "Share of sampled runs that carried each variator.",
+        "variatorRuns": "{runs} runs",
+        "showAll": "Show all {count}",
+        "showLess": "Show fewer",
+        "deadliestTitle": "The deadliest trials",
+        "deadliestNote": "Highest average deaths per run, at least 10 runs each.",
+        "rank": "No. {rank}",
+        "meanDeaths": "{deaths} deaths per run",
+        "runs": "{runs} runs",
+        "you": {
+          "team": "Your usual team size",
+          "success": "Your success rate",
+          "communityAtSize": "Community, {size}: {rate}",
+          "variator": "Your most frequent variator",
+          "noVariator": "No variators on record",
+          "variatorRuns": "In {count} of {total} runs",
+          "basis": "Based on your last {count} recorded runs.",
+          "exclusionNote": "Succeeded runs without a score are left out, like in the sample. Runs excluded by staff are not visible here and still count."
+        }
+      },
+      "evaluation": {
+        "provisional": "Evaluation still open, results are provisional",
+        "retry": "Try again",
+        "tabs": "Evaluation categories",
+        "envelope": "Your dossier is sealed",
+        "ledger": {
+          "votersLabel": "evaluators",
+          "shareLabel": "of site accounts",
+          "duelsLabel": "duels",
+          "sentence": "{voters} filed, {share} of all site accounts, with {duels} on record.",
+          "ballotsTitle": "Ballots filed per category",
+          "dropOff": "Each category is counted on its own. How many evaluators stopped between categories is not recorded."
+        },
+        "extremes": {
+          "title": "Across the facility",
+          "favourite": "Most loved in the facility",
+          "disposal": "Most hated in the facility"
+        },
+        "folder": {
+          "ballots": "{count} ballot filed | {count} ballots filed",
+          "duels": "{count} duel fought | {count} duels fought"
+        },
+        "view": {
+          "label": "Board view",
+          "difference": "Difference"
+        },
+        "board": {
+          "open": "Open the file on {name}",
+          "differenceHint": "Arrows count the tiers between your stamp and the community verdict.",
+          "unplaced": "{count} subject you did not stamp is left off this board. | {count} subjects you did not stamp are left off this board."
+        },
+        "card": {
+          "votes": "n = {count}",
+          "record": "{wins}–{losses}",
+          "noDuels": "No duels",
+          "community": "Community {tier}",
+          "fewVotes": "Too few votes",
+          "higher": "▲ {steps}",
+          "lower": "▼ {steps}",
+          "same": "Agreed",
+          "notStamped": "Not stamped",
+          "differenceTip": "You stamped {mine}, the community says {community}."
+        },
+        "trays": {
+          "fewVotes": {
+            "title": "Too few votes to rank",
+            "text": "Fewer than {min} stamps each. Murkoff withholds the verdict until more sponsors weigh in."
+          }
+        },
+        "findings": {
+          "title": "Observations",
+          "disposal": "Marked for disposal",
+          "polarised": "Polarised",
+          "polarisedDetail": "{share} stamped it S or F",
+          "unanimous": "Unanimous",
+          "unanimousDetail": "{share} stamped it {tier}",
+          "duelDetail": "Wins {rate} of its duels ({wins}–{losses})",
+          "footnote": "Duel win rates pool every duel an item fought, across all tiers. They only break ties inside a tier."
+        },
+        "dialog": {
+          "close": "Close",
+          "score": "Average {score} of 5, spread ±{spread}",
+          "votes": "{count} stamp | {count} stamps",
+          "coverage": "Stamped by {share} of this category's evaluators",
+          "distribution": "Distribution",
+          "duels": "Duels",
+          "record": "{wins} won, {losses} lost",
+          "noDuels": "Never drawn into a duel"
+        },
+        "dossier": {
+          "coverage": "Filed {filed} of {total} categories",
+          "filed": "Filed {date}",
+          "notFiled": "Not filed",
+          "agreement": "{value}%",
+          "compare": "you {mine}, community {community}",
+          "noDifferences": "No differences on file.",
+          "fewVotes": "Too few votes to compare",
+          "detailTitle": "{category}: your file",
+          "above": {
+            "title": "You rate higher than the community"
+          },
+          "below": {
+            "title": "You rate lower than the community"
+          },
+          "company": {
+            "title": "Your S tier in company",
+            "entry": "{share} of evaluators also stamped it S",
+            "none": "You stamped nothing S in this category."
+          },
+          "duels": {
+            "title": "Your duels",
+            "entry": "You picked {winner} over {loser}. The community favours {winner} in {rate} of its duels.",
+            "fewVotes": "You picked {winner} over {loser}. Too few votes to compare.",
+            "none": "You fought no duels in this category.",
+            "more": "Show all {count} duels",
+            "less": "Show fewer"
+          },
+          "empty": {
+            "title": "No dossier on file",
+            "text": "You filed no ballots for the {edition} evaluation.",
+            "closed": "The evaluation is closed. You filed no ballots, so there is nothing to compare.",
+            "action": "Open the evaluation"
+          }
+        }
+      },
+      "cover": {
+        "eyebrow": "Murkoff Psychiatric Research · Reagent Program · {file}",
+        "period": "Since release → {date}",
+        "byline": "Stats Reporting 2026 Q4, a community report by Outlast Trials Stats.",
+        "openFile": "Open the file",
+        "viewerLabel": "Live render of the Murkoff main menu scene"
+      },
+      "foreword": {
+        "memo": {
+          "kind": "Memorandum from the Overseer",
+          "toLabel": "To",
+          "fromLabel": "From",
+          "reLabel": "Re",
+          "dateLabel": "Date",
+          "to": "Sponsors of the Reagent Program",
+          "from": "Office of the Overseer",
+          "re": "Annual Review 2026, {file}",
+          "declassified": "Declassified",
+          "salutation": "Sponsors,",
+          "intro": "This is the annual review of the Reagent Program: what our subjects achieved, endured and wore since the Program opened its doors, and what you, the evaluators, made of it. The file closes on {date}.",
+          "notOfficial": "It is not an official Red Barrels record. It was compiled by Outlast Trials Stats, a community project, from the public profiles it tracks.",
+          "population": "This review covers {profiles} subjects, {withStats} of them with full lifetime records.",
+          "lifetime": "Lifetime figures are the game's own counters for each profile, so they reach back to release even for subjects we first observed later.",
+          "trackingSince": "The first subject entered our files on {date}.",
+          "queries": "The queries were run once, read-only, on {date}. They are published in the repository under {path}, so every figure can be checked.",
+          "liveTag": "Live",
+          "live": "The Murkoff Evaluation and every panel marked \"Your file\" are not part of the snapshot. They show today's data.",
+          "sign": "Office of the Overseer, Murkoff Psychiatric Research"
+        },
+        "method": {
+          "title": "Methodology",
+          "tracked": "Only profiles tracked by Outlast Trials Stats are counted. Tracked subjects lean towards active and leaderboard players.",
+          "excluded": "Hidden, wiped and blocked profiles are left out everywhere. Records also follow the leaderboard exclusions. A profile that hides one section is left out of that chapter only.",
+          "refresh": "Lifetime values are as of each profile's last refresh before the review date.",
+          "firstSeen": "\"First seen\" is the day we first observed a profile, not the day the player started.",
+          "sample": "Figures marked Field sample come from a partial, non-random sample of recent trials.",
+          "privacy": "Groups under {min} subjects are suppressed. Rates only count profiles with at least {hours} hours in trials. Percentiles stop at the 1st and 99th."
+        },
+        "ledger": {
+          "title": "The Program in four figures",
+          "profiles": "Subjects on file",
+          "hours": "Hours in trials",
+          "completed": "Trials completed",
+          "releases": "Reagents released"
+        },
+        "you": {
+          "attached": "Your file is attached at Case File {number}.",
+          "redacted": "Your own file waits, still redacted, at Case File {number}.",
+          "open": "Go to your file"
+        }
+      },
+      "closing": {
+        "stamp": "End of review",
+        "closedOn": "File sealed",
+        "querySet": "Query set",
+        "atCommit": "at commit",
+        "thanksTitle": "Acknowledgements",
+        "thanksTranslators": "To the translators who carry every page of this site into their own language: thank you.",
+        "thanksContributors": "To everyone who submits runs, reports bugs, shares ideas and runs the Monitor: this file exists because of you.",
+        "thanksSubjects": "And to every Reagent in these pages: the Program is grateful for your continued participation.",
+        "nextReview": "Next review: {year}",
+        "allReports": "All reports",
+        "backToCover": "Back to the cover"
+      },
+      "output": {
+        "ledgerTitle": "Lifetime ledger",
+        "totals": {
+          "completedTrials": "Trials completed",
+          "failedTrials": "Trials failed",
+          "deaths": "Deaths",
+          "reagentReleases": "Reagents released",
+          "trialsInHours": "Hours inside the Trials",
+          "distanceTraveled": "Distance travelled"
+        },
+        "distanceNote": "in the game's own units",
+        "ratios": {
+          "failureRatio": "Failure ratio",
+          "failureRatioHint": "Failed Trials out of all completed and failed ones.",
+          "deathsPerCompletion": "Deaths per completion",
+          "deathsPerCompletionHint": "Deaths for every completed Trial.",
+          "noDamageShare": "Untouched runs",
+          "noDamageShareHint": "Trials finished without taking damage, out of all completed and failed ones."
+        },
+        "strips": {
+          "title": "Where the subjects stand",
+          "caption": "Light band p10 to p90, dark band p25 to p75, the bold tick is the median. Profiles with no values are part of the count.",
+          "trialsInHours": "Hours inside the Trials",
+          "completedTrials": "Trials completed",
+          "reagentReleases": "Reagents released",
+          "deathsPerTrial": "Deaths per Trial",
+          "failureRatio": "Failure ratio"
+        },
+        "you": {
+          "intro": "Your lifetime counters and your place on today's leaderboards. Your pins sit on the strips above.",
+          "rank": "#{rank} today",
+          "unranked": "Not ranked"
+        }
+      },
+      "advancement": {
+        "ring": {
+          "label": "Above prestige {prestige}",
+          "guest": "Share of the community above prestige 1. Sign in to measure from your own prestige."
+        },
+        "prestigeMean": "Mean prestige",
+        "prestigeZero": "Never prestiged",
+        "mean": "Mean {value}",
+        "empty": "No group in this file reached 10 subjects.",
+        "readoutHint": "Point at a bar, or focus the chart and use the arrow keys.",
+        "histogramHint": "{name}: use the arrow keys to read each bar",
+        "suppressed": "fewer than 10",
+        "you": {
+          "prestige": "Your prestige: {prestige}",
+          "rank": "#{rank} on today's prestige leaderboard"
+        },
+        "totalLevel": {
+          "title": "Total level",
+          "axis": "total level = prestige × 100 + level, in steps of 10",
+          "readout": "Total level {from} to {to}: {count} subjects ({share})",
+          "tailReadout": "Total level {from} and above: {count} subjects ({share})",
+          "tick": "P{prestige}",
+          "tail": "P{prestige}+"
+        }
+      },
+      "subjectFile": {
+        "unnamed": "Unnamed subject",
+        "none": "Nothing completed on record",
+        "polaroid": {
+          "withheld": "Subject withheld"
+        },
+        "stamp": {
+          "approved": "Approved for continuation",
+          "required": "Authorisation required"
+        },
+        "id": {
+          "subject": "Subject",
+          "platform": "Platform",
+          "level": "Level",
+          "fileNo": "File no."
+        },
+        "ledger": {
+          "signature": "Signature trait",
+          "archetype": "Classification",
+          "trials": "Trials on file",
+          "record": "Closest record",
+          "invasion": "Invasion rank",
+          "evaluation": "Murkoff Evaluation"
+        },
+        "signature": {
+          "detail": "Top {share} of subjects, at {value}",
+          "perHour": "{stat} per hour"
+        },
+        "trials": {
+          "value": "{n} of {total} trials completed"
+        },
+        "record": {
+          "gap": "{share} short of the record on {date}",
+          "holder": "Rank {rank} on this record board",
+          "passed": "Past the record filed on {date}"
+        },
+        "invasion": {
+          "season": "Season {season}"
+        },
+        "evaluation": {
+          "filed": "Filed {n} of {total} categories",
+          "agreement": "Agreement with the community: {share}",
+          "hottest": "Hottest take: {item}, you said {mine}, the community said {community}",
+          "link": "Open your evaluation dossier"
+        },
+        "seals": {
+          "label": "Your seals against the community"
+        },
+        "stats": {
+          "trialsInHours": "Hours in trials",
+          "completedTrials": "Completed trials",
+          "reagentReleases": "Reagent releases",
+          "level": "Level",
+          "prestigeLevel": "Prestige",
+          "badges": "Badges",
+          "ownedItems": "Owned items",
+          "escalationTrialsHighestTrialReached": "Highest Escalation trial",
+          "invasionMatches": "Invasion matches",
+          "invasionWinRate": "Invasion win rate",
+          "revivedWithDeath": "Revived with death",
+          "revivedWithoutDeath": "Revived without death",
+          "revivedOrHelpFriend": "Revives and assists",
+          "performCoopMoves": "Co-op moves",
+          "helpTeammatesByKickingEnemies": "Kicks to free teammates",
+          "headshotsEnemie": "Headshots",
+          "hitEnemiesByThrowable": "Throwable hits",
+          "distractEnemiesByThrowable": "Throwable distractions",
+          "hideInSpot": "Times hidden",
+          "disarmDoorTrap": "Door traps disarmed",
+          "breakLockedDoors": "Locked doors broken",
+          "knockedDown": "Times knocked down",
+          "lostHealthPoints": "Health lost",
+          "useAdrenaline": "Adrenaline used",
+          "useBatteryBooster": "Battery boosters used",
+          "useLargeBattery": "Large batteries used",
+          "useSmallBattery": "Small batteries used",
+          "useLargeMedicine": "Large medicine used",
+          "useSmallMedicine": "Small medicine used",
+          "useAntidote": "Antidotes used",
+          "useRig": "Rig uses",
+          "useRigRecharges": "Rig recharges",
+          "distanceTraveled": "Distance travelled",
+          "chessWins": "Chess wins",
+          "noDamageDuringTrial": "Trials without damage",
+          "deaths": "Deaths",
+          "armWrestlingWins": "Arm wrestling wins"
+        }
+      },
+      "trials": {
+        "profilesWithTrials": "{count} subjects have completed at least one trial. Reach is the share of them who completed a given trial.",
+        "sortLabel": "Sort posters",
+        "sort": {
+          "completions": "Completions",
+          "reach": "Reach"
+        },
+        "rank": "No. {rank}",
+        "more": "{count} more trials on file",
+        "noData": "Too few subjects on file",
+        "notYet": "Not yet on file",
+        "openFile": "Open the best-time file for {name}",
+        "empty": "No trial figures in this snapshot.",
+        "dialog": {
+          "close": "Close file",
+          "mix": "Completions by difficulty",
+          "bestTimes": "Best times by difficulty",
+          "faster": "Faster",
+          "slower": "Slower",
+          "n": "n = {n}",
+          "empty": "Fewer than 10 subjects logged a best time on this trial.",
+          "asOf": "Community best times as of {date}",
+          "mine": {
+            "title": "Your game-reported best",
+            "note": "Taken from the game's own record, which also counts runs the leaderboard leaves out, so it is not placed on the community scale."
+          }
+        },
+        "you": {
+          "onFile": "{count} of {total}",
+          "onFileLabel": "trials completed at least once",
+          "mostPlayed": "Most played",
+          "completions": "{count} completion | {count} completions",
+          "posterBest": "Game-reported best {time}",
+          "hint": "Grey posters are trials you have not completed yet. Open a poster for the community's best times and your game-reported best."
+        }
+      },
+      "records": {
+        "lifetimeTitle": "Lifetime records",
+        "lifetimeNote": "The top three per discipline with a public leaderboard. Names and pictures only show while the subject is listed on that leaderboard; everyone else stays withheld.",
+        "empty": "No lifetime records in this snapshot.",
+        "openProfile": "Open the profile of {name}",
+        "hours": "{value} h",
+        "stats": {
+          "reagentReleases": "Reagent releases",
+          "trialsInHours": "Hours in trials",
+          "completedTrials": "Completed trials",
+          "chessWins": "Chess wins",
+          "deaths": "Deaths",
+          "escalationTrialsHighestTrialReached": "Highest Escalation trial",
+          "armWrestlingWins": "Arm wrestling wins"
+        },
+        "speedrunTitle": "Speedrun ledger",
+        "speedrunNote": "The fastest recorded run per trial and difficulty, from tracked runs and approved run submissions. Open a row to see the holders who are still on the live leaderboard.",
+        "speedrunEmpty": "No speedrun records in this selection.",
+        "program": "Program",
+        "difficulty": "Difficulty",
+        "allDifficulties": "All difficulties",
+        "trial": "Trial",
+        "time": "Time",
+        "holders": "Holders",
+        "holdersMore": "+{count}",
+        "holdersCount": "{count} subjects share this time",
+        "withheld": "Subject withheld",
+        "showAll": "Show all {count} entries",
+        "showLess": "Show fewer entries",
+        "submissions": "{count} approved run submissions entered into evidence",
+        "you": {
+          "closest": "Your closest record",
+          "gap": "{gap} short of the record, {share} of the way there.",
+          "beaten": "You have matched or passed the record from the snapshot.",
+          "ofRecord": "{share} of the record",
+          "rankToday": "#{rank} today"
+        },
+        "showHolders": "Show {count} holder | Show {count} holders",
+        "holdersFailed": "Could not load, try again"
       }
     }
   }
