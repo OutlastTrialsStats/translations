@@ -608,15 +608,15 @@
       "IGNORE": "Bu eşya normal sıralamalarda bilerek gizleniyor."
     },
     "excludedLabel": {
-      "DATAMINE": null,
-      "WIP_ITEM": null,
-      "DEFAULT_ITEM": null,
-      "IGNORE": null
+      "DATAMINE": "Hatayla edinilmiş",
+      "WIP_ITEM": "Geliştirme aşamasında",
+      "DEFAULT_ITEM": "Varsayılan eşya",
+      "IGNORE": "Gizli"
     },
     "legacyHint": "Eski eşya — bu kozmetik oyundan kaldırıldı ve artık elde edilemiyor.",
-    "legacyLabel": null,
-    "dlcHint": null,
-    "dlcLabel": null,
+    "legacyLabel": "Eski",
+    "dlcHint": "DLC eşyası — bu kozmetik ücretli bir DLC paketiyle gelir.",
+    "dlcLabel": "DLC",
     "loadingDetails": "Kozmetik ayrıntıları yükleniyor...",
     "errorTitle": "Kozmetik Yüklenemedi",
     "errorMessage": "Kozmetik ayrıntıları yüklenemedi. Lütfen daha sonra tekrar dene.",
@@ -638,101 +638,101 @@
       "rarity": "Nadirlik",
       "thumbnailAlt": "{name} küçük resmi",
       "loadError": "Kozmetik ayrıntıları yüklenirken hata oluştu",
-      "descriptionTitle": null,
-      "obtainTitle": null,
-      "availabilityTitle": null,
-      "glitchedLegacyHint": null,
-      "variantsTitle": null,
-      "partsTitle": null,
-      "partOfTitle": null,
-      "currentVariant": null,
-      "event": null,
-      "unreleasedHint": null,
-      "unreleasedLabel": null,
-      "noCatalogHint": null,
-      "rarityRank": null,
-      "rarityRankType": null,
+      "descriptionTitle": "Açıklama",
+      "obtainTitle": "Nasıl elde edilir",
+      "availabilityTitle": "Bulunabilirlik",
+      "glitchedLegacyHint": "Oyundan kaldırıldı. Yalnızca bir hata sayesinde elde edilebiliyordu ve artık elde edilemiyor.",
+      "variantsTitle": "Renk varyantları",
+      "partsTitle": "Kıyafet parçaları",
+      "partOfTitle": "Ait olduğu kıyafet",
+      "currentVariant": "Şu anki",
+      "event": "Etkinlik",
+      "unreleasedHint": "Bu eşya henüz çıkmadı. Oyun dosyalarında bulundu ve elde edilemez.",
+      "unreleasedLabel": "Çıkmamış",
+      "noCatalogHint": "Bu eşya için henüz oyun verisi yok, bu yüzden açıklama, nadirlik ve kaynaklar eksik.",
+      "rarityRank": "{total} içinde nadirlikte #{rank}",
+      "rarityRankType": "{total} {type} içinde nadirlikte #{rank}",
       "stats": {
-        "title": null,
-        "owners": null,
-        "ownerShare": null,
-        "equipped": null,
-        "equipRate": null,
-        "belowPercent": null
+        "title": "Sahiplik",
+        "owners": "Sahip olanlar",
+        "ownerShare": "Takip edilen oyuncular arasında",
+        "equipped": "Kuşananlar",
+        "equipRate": "Sahiplerinin kuşanma oranı",
+        "belowPercent": "<{percent}"
       },
       "facts": {
-        "title": null,
-        "slot": null,
-        "featureSwitch": null,
-        "defaultItem": null,
-        "sourceNote": null,
-        "yes": null,
+        "title": "Bilgiler",
+        "slot": "Yuva",
+        "featureSwitch": "İçerik",
+        "defaultItem": "Herkes için açık",
+        "sourceNote": "Oyun verisi notu",
+        "yes": "Evet",
         "slots": {
-          "PropSmall": null,
-          "PropMedium": null,
-          "Hacking": null,
-          "Chem": null,
-          "Pharma": null,
-          "Amp": null,
-          "Spec": null,
-          "DoorBlocker": null
+          "PropSmall": "Küçük obje",
+          "PropMedium": "Orta boy obje",
+          "Hacking": "Sinyal Bozucu teçhizatı",
+          "Chem": "Körlük teçhizatı",
+          "Pharma": "İyileştirme teçhizatı",
+          "Amp": "Sersemletme teçhizatı",
+          "Spec": "Röntgen teçhizatı",
+          "DoorBlocker": "Barikat teçhizatı"
         },
         "featureSwitches": {
-          "dlc1": null,
-          "dlc2": null,
-          "dlc3": null,
-          "preorder": null,
-          "prestige": null
+          "dlc1": "DLC 1",
+          "dlc2": "DLC 2",
+          "dlc3": "DLC 3",
+          "preorder": "Ön sipariş bonusu",
+          "prestige": "Prestij ödülü"
         }
       },
       "sources": {
-        "BATTLE_PASS": null,
-        "BATTLE_PASS_UNNAMED": null,
-        "SHOP": null,
-        "TASK": null,
-        "TASK_UNNAMED": null,
-        "REWARD_BOX": null,
-        "LEVEL": null,
-        "RELEASE": null,
-        "TRIAL_REWARD": null,
-        "COMMUNITY_EVENT": null,
-        "INVASION": null,
-        "PROGRESSION": null,
-        "BADGE": null,
-        "position": null,
-        "cost": null,
-        "premiumUnlock": null,
-        "timeLimited": null,
-        "released": null,
-        "milestone": null,
-        "rewardTier": null,
+        "BATTLE_PASS": "Katalog: {name}",
+        "BATTLE_PASS_UNNAMED": "Katalog",
+        "SHOP": "Mağaza",
+        "TASK": "Vazife: {name}",
+        "TASK_UNNAMED": "Vazife",
+        "REWARD_BOX": "Ödül kutusu",
+        "LEVEL": "{level}. seviyeye ulaş",
+        "RELEASE": "{count}. serbest bırakmaya ulaş",
+        "TRIAL_REWARD": "İmtihan ödülü",
+        "COMMUNITY_EVENT": "Topluluk etkinliği: {name}",
+        "INVASION": "İstila derecesi: {name}",
+        "PROGRESSION": "İlerleme ödülü",
+        "BADGE": "Rozet ödülü: {name}",
+        "position": "Sayfa {page}, yuva {slot}",
+        "cost": "{cost} {currency}",
+        "premiumUnlock": "Premium kilit açma: {cost}",
+        "timeLimited": "Süreli",
+        "released": "Çıkış: {date}",
+        "milestone": "Aşama {amount}",
+        "rewardTier": "Kademe {amount}",
         "currencies": {
-          "BATTLE_PASS_TOKEN": null,
-          "EVENT_TOKEN": null,
-          "PREMIUM_TOKEN": null
+          "BATTLE_PASS_TOKEN": "Damga",
+          "EVENT_TOKEN": "Etkinlik Jetonu",
+          "PREMIUM_TOKEN": "Premium Jetonu"
         },
         "pools": {
-          "RewardBox": null,
-          "RewardBox_RareEpic": null,
-          "RewardBox_Legendary": null
+          "RewardBox": "Standart havuz",
+          "RewardBox_RareEpic": "Nadir havuz",
+          "RewardBox_Legendary": "Efsanevi havuz"
         }
       }
     },
     "rarities": {
-      "BASIC": null,
-      "ADVANCED": null,
-      "EVENT": null,
-      "CLASSIFIED": null,
-      "DELUXE": null
+      "BASIC": "Temel",
+      "ADVANCED": "Gelişmiş",
+      "EVENT": "Etkinlik",
+      "CLASSIFIED": "Gizli",
+      "DELUXE": "Lüks"
     },
     "obtainCategories": {
-      "DLC": null,
-      "STARTER": null,
-      "CATALOG": null,
-      "TRIALS": null,
-      "INVASION": null,
-      "TWITCH": null,
-      "OTHER": null
+      "DLC": "DLC",
+      "STARTER": "Başlangıç",
+      "CATALOG": "Katalog",
+      "TRIALS": "İmtihanlar",
+      "INVASION": "İstila",
+      "TWITCH": "Twitch Drops",
+      "OTHER": "Diğer"
     }
   },
   "siteFooter": {
@@ -2290,103 +2290,103 @@
   },
   "runSubmission": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Koşu Gönder",
+      "subline": "Rekorlarımızdan daha mı hızlısın? Kanıtını gönder, ekip süreni eklesin."
     },
     "entry": {
-      "eyebrow": null,
-      "title": null,
-      "desc": null,
-      "button": null
+      "eyebrow": "Speedrun sıralaması",
+      "title": "En iyi süren eksik mi?",
+      "desc": "Speedrun sıralaması için video veya ekran görüntüleriyle bir koşu gönder.",
+      "button": "Koşu gönder"
     },
     "notLinked": {
-      "title": null,
-      "desc": null,
-      "button": null
+      "title": "Önce profilini bağla",
+      "desc": "Yalnızca kendi oyun profilin için koşu gönderebilirsin. Profilini Discord hesabına bağla, sonra buraya geri dön.",
+      "button": "Profilimi bağla"
     },
     "form": {
       "steps": {
         "trial": {
-          "title": null,
-          "desc": null
+          "title": "İmtihan",
+          "desc": "Hangi imtihanı oynadın?"
         },
         "result": {
-          "title": null,
-          "desc": null
+          "title": "Sonuç",
+          "desc": "Bitiş ekranında gösterilen süren."
         },
         "team": {
-          "title": null,
-          "desc": null
+          "title": "Takım",
+          "desc": "Seninle kim oynadı?"
         },
         "proof": {
-          "title": null,
-          "desc": null
+          "title": "Kanıt",
+          "desc": "Ekip, her koşuyu sayılmadan önce elle kontrol eder."
         }
       },
-      "or": null,
-      "programLabel": null,
+      "or": "veya",
+      "programLabel": "Program",
       "programs": {
-        "core": null,
-        "chain": null,
-        "creator": null,
-        "event": null,
-        "weekly": null
+        "core": "Temel",
+        "chain": "Gerginlik",
+        "creator": "İmtihan Oluşturucu",
+        "event": "Etkinlik",
+        "weekly": "Haftalık"
       },
-      "eventLabel": null,
-      "familyLabel": null,
-      "mapLabel": null,
-      "difficultyLabel": null,
-      "timeLabel": null,
-      "timeHint": null,
-      "timeInvalid": null,
-      "dateLabel": null,
-      "dateInvalid": null,
-      "teamSizeLabel": null,
-      "teammatesLabel": null,
-      "teammatesHint": null,
-      "teammatesPlaceholder": null,
-      "removeTeammate": null,
-      "videoLabel": null,
-      "videoHint": null,
-      "videoInvalid": null,
-      "screenshotsHint": null,
-      "proofRequired": null,
-      "commentLabel": null,
-      "required": null,
-      "submit": null,
-      "next": null,
-      "back": null,
-      "privacyNote": null
+      "eventLabel": "Etkinlik",
+      "familyLabel": "Harita",
+      "mapLabel": "İmtihan",
+      "difficultyLabel": "Zorluk",
+      "timeLabel": "Süre",
+      "timeHint": "Dakika ve saniye, ör. 12:34.5",
+      "timeInvalid": "Süreyi dd:ss veya dd:ss.ms biçiminde gir.",
+      "dateLabel": "Oynanma tarihi",
+      "dateInvalid": "Tarih gelecekte olamaz.",
+      "teamSizeLabel": "Takım büyüklüğü",
+      "teammatesLabel": "Takım arkadaşları (isteğe bağlı)",
+      "teammatesHint": "Birlikte oynadığın profilleri ekle. Onaylandığında süre onlar için de sayılır.",
+      "teammatesPlaceholder": "Takım arkadaşı ara",
+      "removeTeammate": "Kaldır: {name}",
+      "videoLabel": "Video bağlantısı",
+      "videoHint": "YouTube, Twitch ya da ekibin koşunun tamamını izleyebileceği başka bir bağlantı.",
+      "videoInvalid": "https:// ile başlayan bir bağlantı gir",
+      "screenshotsHint": "Bitiş ekranının imtihanı, zorluğu ve süreyi gösteren ekran görüntüleri.",
+      "proofRequired": "Bir video bağlantısı ya da en az bir ekran görüntüsü ekle.",
+      "commentLabel": "Yorum (isteğe bağlı)",
+      "required": "Zorunlu",
+      "submit": "Koşuyu gönder",
+      "next": "Devam Et",
+      "back": "Geri",
+      "privacyNote": "Kanıtını yalnızca ekip görür. Sıralama doğrulanabilir kalsın diye onu kalıcı olarak saklarız."
     },
     "success": {
-      "title": null,
-      "desc": null,
-      "another": null,
-      "requests": null
+      "title": "Koşu gönderildi",
+      "desc": "Ekip yakında inceleyecek. İşlendiğinde bildirim alırsın.",
+      "another": "Başka bir koşu gönder",
+      "requests": "Taleplerime git"
     },
     "errors": {
-      "NO_LINKED_PROFILE": null,
-      "INVALID_TRIAL": null,
-      "INVALID_TIME": null,
-      "INVALID_DATE": null,
-      "INVALID_TEAMMATES": null,
-      "PROOF_REQUIRED": null,
-      "INVALID_VIDEO_URL": null,
-      "INVALID_SCREENSHOT": null,
-      "REQUEST_ALREADY_PENDING": null,
-      "TOO_MANY_PENDING": null,
-      "rateLimited": null,
-      "disabled": null,
-      "generic": null
+      "NO_LINKED_PROFILE": "Koşu göndermeden önce oyun profilini bağla.",
+      "INVALID_TRIAL": "Geçerli bir program, imtihan ve zorluk seç.",
+      "INVALID_TIME": "Süre geçerli değil.",
+      "INVALID_DATE": "Tarih gelecekte olamaz.",
+      "INVALID_TEAMMATES": "Takım arkadaşlarından biri eklenemiyor. Takım büyüklüğünü ve seçili profilleri kontrol et.",
+      "PROOF_REQUIRED": "Bir video bağlantısı ya da en az bir ekran görüntüsü ekle.",
+      "INVALID_VIDEO_URL": "Video bağlantısı geçerli değil.",
+      "INVALID_SCREENSHOT": "Ekran görüntülerinden biri işlenemedi. Onu kaldır ya da başka bir görsel dene.",
+      "REQUEST_ALREADY_PENDING": "Bu imtihan için gönderdiğin bir koşu zaten incelenmeyi bekliyor.",
+      "TOO_MANY_PENDING": "İncelenmeyi bekleyen 5 gönderimin zaten var. Ekip bunları işleyene kadar bekle.",
+      "rateLimited": "Çok fazla gönderim. Lütfen biraz bekleyip tekrar dene.",
+      "disabled": "Koşu gönderimi şu anda kullanılamıyor.",
+      "generic": "Koşu gönderilemedi. Lütfen daha sonra tekrar dene."
     },
     "mine": {
-      "team": null,
-      "staffNote": null,
+      "team": "{names} ile",
+      "staffNote": "Ekip: {note}",
       "states": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "İncelemede",
+        "APPROVED": "Onaylandı",
+        "REJECTED": "Reddedildi",
+        "REVOKED": "Kaldırıldı"
       }
     }
   },
@@ -2434,281 +2434,281 @@
   },
   "requests": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "Taleplerim",
+      "subline": "Bize gönderdiğin her şey ve son durumları."
     },
     "actions": {
-      "submitRun": null,
-      "claimProfile": null,
-      "deleteProfile": null,
-      "submitRunDesc": null,
-      "claimProfileDesc": null,
-      "deleteProfileDesc": null
+      "submitRun": "Koşu gönder",
+      "claimProfile": "Profil sahiplen",
+      "deleteProfile": "Profil sil",
+      "submitRunDesc": "Rekorlarımızdan daha mı hızlısın? Süreni kanıtıyla gönder.",
+      "claimProfileDesc": "Bir profili oyundan bağlayamıyor musun? Biz elle bağlarız.",
+      "deleteProfileDesc": "Bir profilin tüm verilerini sildir ve takibini durdur."
     },
     "sections": {
-      "new": null,
-      "mine": null
+      "new": "Yeni talep",
+      "mine": "Taleplerin"
     },
-    "empty": null,
-    "signInHint": null,
-    "signIn": null,
-    "loadError": null,
+    "empty": "Henüz hiç talep göndermedin.",
+    "signInHint": "Koşu gönderimlerini ve sahiplenme taleplerini burada görmek için giriş yap.",
+    "signIn": "Giriş yap",
+    "loadError": "Taleplerin yüklenemedi. Lütfen daha sonra tekrar dene.",
     "types": {
-      "run": null,
-      "claim": null,
-      "deletion": null
+      "run": "Koşu",
+      "claim": "Sahiplenme",
+      "deletion": "Silme"
     },
     "claim": {
-      "title": null,
-      "titleUnknown": null
+      "title": "Sahiplenme: {name}",
+      "titleUnknown": "Profil sahiplenme"
     },
     "claimStates": {
-      "PENDING": null,
-      "APPROVED": null,
-      "REJECTED": null
+      "PENDING": "İncelemede",
+      "APPROVED": "Bağlandı",
+      "REJECTED": "Reddedildi"
     },
     "deletion": {
-      "title": null,
-      "titleUnknown": null,
-      "sentOn": null,
-      "forget": null
+      "title": "Silme: {name}",
+      "titleUnknown": "Profil silme",
+      "sentOn": "{date} tarihinde gönderildi",
+      "forget": "Bu listeden kaldır"
     },
     "states": {
-      "PENDING": null,
-      "COMPLETED": null,
-      "REJECTED": null
+      "PENDING": "İncelemede",
+      "COMPLETED": "Silindi",
+      "REJECTED": "Reddedildi"
     },
     "status": {
-      "received": null,
-      "handled": null,
-      "reason": null,
+      "received": "Alındı",
+      "handled": "İşlendi",
+      "reason": "Ekibin gerekçesi",
       "descriptions": {
-        "PENDING": null,
-        "COMPLETED": null,
-        "REJECTED": null
+        "PENDING": "Ekip, profilin sana ait olduğunu kontrol ediyor. Bu birkaç gün sürebilir.",
+        "COMPLETED": "Profilin tüm verileri silindi; profil artık sitede görünmüyor ve takip edilmiyor.",
+        "REJECTED": "Talep hiçbir şey silinmeden kapatıldı. Bunun yanlış olduğunu düşünüyorsan daha iyi bir kanıtla yeni bir talep gönder."
       },
-      "notFoundTitle": null,
-      "notFoundDesc": null,
-      "loadError": null,
-      "back": null,
+      "notFoundTitle": "Talep bulunamadı",
+      "notFoundDesc": "Onay ekranındaki bağlantının tamamını açtığından emin ol.",
+      "loadError": "Durum yüklenemedi. Lütfen daha sonra tekrar dene.",
+      "back": "Tüm taleplerim",
       "titles": {
-        "run": null,
-        "claim": null,
-        "deletion": null
+        "run": "Koşu Gönderimi",
+        "claim": "Sahiplenme Talebi",
+        "deletion": "Silme Talebi"
       },
-      "played": null,
-      "team": null,
-      "openProfile": null,
-      "notFoundAccount": null,
+      "played": "Oynanma tarihi",
+      "team": "Takım",
+      "openProfile": "Profili aç",
+      "notFoundAccount": "Bu talep mevcut değil ya da başka bir hesaptan gönderildi.",
       "runDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "Ekip kanıtını kontrol ediyor. Bu birkaç gün sürebilir.",
+        "APPROVED": "Süren, koşudaki herkes için speedrun sıralamasında sayılıyor.",
+        "REJECTED": "Koşu kabul edilmedi. Daha iyi bir kanıtla tekrar gönderebilirsin.",
+        "REVOKED": "Süre, speedrun sıralamasından kaldırıldı."
       },
       "claimDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null
+        "PENDING": "Ekip, profilin sana ait olduğunu kontrol ediyor. Bu birkaç gün sürebilir.",
+        "APPROVED": "Profil hesabına bağlı.",
+        "REJECTED": "Profil bağlanmadı. Bunun yanlış olduğunu düşünüyorsan daha iyi bir kanıtla yeni bir talep gönder."
       }
     },
     "awaiting": {
-      "REQUESTER": null,
-      "STAFF": null
+      "REQUESTER": "Yanıtın bekleniyor",
+      "STAFF": "Ekibin yanıtı bekleniyor"
     },
     "thread": {
-      "title": null,
-      "empty": null,
-      "placeholder": null,
-      "send": null,
-      "you": null,
-      "staff": null,
-      "closed": null,
-      "conflict": null,
-      "failure": null,
-      "attach": null,
-      "attachThreadFull": null,
-      "attachViewerTitle": null,
-      "attachNotFound": null,
-      "attachFailure": null,
-      "attachOpenFull": null,
-      "attachClose": null,
-      "attachImage": null,
-      "attachShow": null
+      "title": "Mesajlar",
+      "empty": "Henüz mesaj yok. Ekibin talebinle ilgili bir sorusu olursa burada görünür ve yanıtlayabilirsin.",
+      "placeholder": "Ekibe bir mesaj yaz",
+      "send": "Mesaj gönder",
+      "you": "Sen",
+      "staff": "Ekip",
+      "closed": "Bu talep işlendiği için yeni mesaj gönderilemez.",
+      "conflict": "Talep zaten işlendiği için mesajın gönderilmedi.",
+      "failure": "Mesajın gönderilemedi. Lütfen tekrar dene.",
+      "attach": "Görsel ekle",
+      "attachThreadFull": "Bu konuşma {max} görsel sınırına ulaştı.",
+      "attachViewerTitle": "Görseller",
+      "attachNotFound": "Bu görsel artık mevcut değil.",
+      "attachFailure": "Görsel yüklenemedi.",
+      "attachOpenFull": "Tam boyutta aç",
+      "attachClose": "Kapat",
+      "attachImage": "Görsel {n}",
+      "attachShow": "{n}. görseli göster"
     }
   },
   "evaluation": {
-    "title": null,
-    "edition": null,
-    "memo": null,
-    "lead": null,
-    "report": null,
-    "start": null,
-    "continue": null,
-    "complete": null,
-    "steps": null,
-    "revise": null,
-    "stepCount": null,
-    "back": null,
-    "next": null,
-    "skipStep": null,
-    "subjects": null,
-    "loading": null,
-    "loadError": null,
+    "title": "Murkoff Değerlendirmesi",
+    "edition": "Sayı {edition}",
+    "memo": "Murkoff Corporation · Şirket içi not",
+    "lead": "Murkoff senin değerlendirmeni istiyor. Deneysel Nüfus, Birincil Varlıklar, programlar, imtihanlar, haritalar, teçhizatlar, amplifikatörler ve değişkenlerden oluşan {dossiers} dosyayı incele; her deneğe seviye tablolarında, tek tek damgalarla ve sıralamalarla Seçkin Numune'den İmha'ya kadar not ver ve aradaki eşitlikleri çöz. Sonuçların gizliliği kaldırılana kadar her şey mühürlü kalır.",
+    "report": "Gizliliği kaldırılan sonuçlar, uzun zamandır ilk raporumuz olan Stats Reporting 2026 Q4'te yayımlanacak.",
+    "start": "Değerlendirmeye başla",
+    "continue": "Devam et ({done}/{total} teslim edildi)",
+    "complete": "Değerlendirme tamamlandı. Sonuçların gizliliği kaldırılana kadar her dosyayı yine de düzenleyebilirsin.",
+    "steps": "Dosyalar",
+    "revise": "Dosyalarını düzenle",
+    "stepCount": "Adım {current}/{total}",
+    "back": "Geri",
+    "next": "İleri",
+    "skipStep": "Atla",
+    "subjects": "{count} denek | {count} denek",
+    "loading": "Dosyalar getiriliyor…",
+    "loadError": "Değerlendirme yüklenemedi. Lütfen daha sonra tekrar dene.",
     "categories": {
       "EXP_POPS": {
-        "title": null
+        "title": "Deneysel Nüfus"
       },
       "PRIME_ASSETS": {
-        "title": null
+        "title": "Birincil Varlıklar"
       },
       "PROGRAMS": {
-        "title": null
+        "title": "Programlar"
       },
       "TRIALS": {
-        "title": null
+        "title": "İmtihanlar"
       },
       "MAPS": {
-        "title": null
+        "title": "Haritalar"
       },
       "RIGS": {
-        "title": null
+        "title": "Teçhizatlar"
       },
       "AMPS": {
-        "title": null
+        "title": "Amplifikatörler"
       },
       "INVASION_PERKS": {
-        "title": null
+        "title": "İstila Avantajları"
       },
       "VARIATORS": {
-        "title": null
+        "title": "Değişkenler"
       }
     },
     "stepTitles": {
-      "variatorsHazards": null,
-      "variatorsRestrictions": null
+      "variatorsHazards": "Değişkenler · Tehlikeler",
+      "variatorsRestrictions": "Değişkenler · Kısıtlamalar"
     },
     "tiers": {
-      "S": null,
-      "A": null,
-      "B": null,
-      "C": null,
-      "D": null,
-      "F": null
+      "S": "Seçkin Numune",
+      "A": "Takdire Değer",
+      "B": "Yeterli",
+      "C": "Yetersiz",
+      "D": "Kusurlu",
+      "F": "İmha"
     },
     "status": {
-      "filed": null,
-      "draft": null,
-      "open": null,
-      "complete": null
+      "filed": "Teslim edildi",
+      "draft": "Kaydedilmedi",
+      "open": "Açık",
+      "complete": "Tamamlandı"
     },
     "board": {
-      "progress": null,
-      "pool": null,
-      "poolEmpty": null,
-      "hint": null,
-      "stampAs": null,
-      "remove": null,
-      "seal": null,
-      "reset": null,
-      "saveImage": null,
-      "saveError": null,
-      "imageError": null,
-      "readonly": null
+      "progress": "{placed}/{total} değerlendirildi",
+      "pool": "Değerlendirilmemiş denekler",
+      "poolEmpty": "Tüm denekler değerlendirildi.",
+      "hint": "Kartları bir satıra sürükle ya da damgalamak için bir karta dokun.",
+      "stampAs": "{name} için damga seç",
+      "remove": "Yığına geri koy",
+      "seal": "Mühürle ve devam et",
+      "reset": "Temizle",
+      "saveImage": "Görsel olarak kaydet",
+      "saveError": "Dosya kaydedilemedi. Lütfen tekrar dene.",
+      "imageError": "Görsel oluşturulamadı.",
+      "readonly": "Değerlendirme kapandı. Bu, teslim ettiğin dosya."
     },
     "duel": {
-      "eyebrow": null,
+      "eyebrow": "Kafa kafaya · {current}/{total}",
       "questions": {
-        "EXP_POPS": null,
-        "PRIME_ASSETS": null,
-        "PROGRAMS": null,
-        "TRIALS": null
+        "EXP_POPS": "Hangi Deneysel Nüfus üyesi {keyword} notu hak ediyor?",
+        "PRIME_ASSETS": "Hangi Birincil Varlık {keyword} notu hak ediyor?",
+        "PROGRAMS": "Hangi program {keyword} notu hak ediyor?",
+        "TRIALS": "Hangi imtihan {keyword} notu hak ediyor?"
       },
-      "higher": null,
-      "choose": null,
-      "tie": null,
-      "menuLabel": null,
-      "count": null,
-      "skip": null,
-      "skipRound": null,
-      "saveError": null
+      "higher": "daha yüksek",
+      "choose": "Seç: {name}",
+      "tie": "İkisini de {tier} olarak damgaladın. Hangisi daha üstte?",
+      "menuLabel": "Kafa kafaya · {category}",
+      "count": "{count} düello | {count} düello",
+      "skip": "Karar veremiyorum",
+      "skipRound": "Düelloları atla",
+      "saveError": "Düello kaydedilemedi."
     },
     "modes": {
-      "board": null,
-      "stamp": null,
-      "sort": null,
-      "duel": null,
-      "favorite": null
+      "board": "Seviye tablosu",
+      "stamp": "Tek tek damgala",
+      "sort": "Sıralama",
+      "duel": "Kafa kafaya",
+      "favorite": "Favori ve fiyasko"
     },
     "stamp": {
-      "progress": null,
-      "question": null,
-      "undo": null
+      "progress": "Denek {current}/{total}",
+      "question": "Bu deneği nasıl değerlendiriyorsun?",
+      "undo": "Önceki denek"
     },
     "sort": {
-      "eyebrow": null,
-      "question": null,
-      "hint": null,
-      "best": null,
-      "confirm": null
+      "eyebrow": "Sıralama",
+      "question": "Bunları sıraya koy",
+      "hint": "Denekleri kendi sıralamana göre sürükle. {keyword} olan en üste.",
+      "best": "En iyi",
+      "confirm": "Bu sıralama kalsın"
     },
     "favorite": {
-      "eyebrow": null,
-      "favoriteQuestion": null,
-      "favoriteKeyword": null,
-      "flopQuestion": null,
-      "flopKeyword": null,
-      "tie": null,
-      "chooseFavorite": null,
-      "chooseFlop": null,
-      "skipRound": null,
-      "menuLabel": null,
-      "count": null
+      "eyebrow": "Tur {current}/{total}",
+      "favoriteQuestion": "Hangisi senin {keyword}?",
+      "favoriteKeyword": "favorin",
+      "flopQuestion": "Peki hangisi {keyword}?",
+      "flopKeyword": "fiyasko",
+      "tie": "Bunların hepsini {tier} olarak damgaladın.",
+      "chooseFavorite": "Favori olarak seç: {name}",
+      "chooseFlop": "Fiyasko olarak seç: {name}",
+      "skipRound": "Bu turları atla",
+      "menuLabel": "Favori ve fiyasko · {category}",
+      "count": "{count} tur | {count} tur"
     },
     "login": {
-      "title": null,
-      "description": null
+      "title": "Yalnızca değerlendiriciler",
+      "description": "Dosyalarını teslim etmek için Discord ile giriş yap. Bağlı bir oyun profili gerekmez."
     },
     "closed": {
-      "title": null,
-      "action": null
+      "title": "Sonuçların gizliliği kaldırıldı",
+      "action": "Sonuçları gör"
     },
     "export": {
-      "footer": null
+      "footer": "outlasttrialsstats.com/evaluation"
     },
     "menu": {
-      "label": null,
-      "description": null
+      "label": "Murkoff Değerlendirmesi",
+      "description": "İmtihanları, programları ve düşmanları seviye listelerinde ve kafa kafaya düellolarda puanla."
     },
     "results": {
-      "title": null,
-      "subtitle": null,
-      "back": null,
-      "participants": null,
-      "duels": null,
-      "empty": null,
+      "title": "Gizliliği Kaldırıldı",
+      "subtitle": "Topluluk kararını verdi. Murkoff Değerlendirmesi {edition}.",
+      "back": "Değerlendirmeye dön",
+      "participants": "{count} değerlendirici | {count} değerlendirici",
+      "duels": "{count} düello | {count} düello",
+      "empty": "Bu kategori için hiç dosya teslim edilmedi.",
       "view": {
-        "community": null,
-        "mine": null
+        "community": "Topluluğun kararı",
+        "mine": "Senin dosyan"
       },
-      "yourStamp": null,
-      "howToRead": null,
-      "legend": null,
-      "scoreDetail": null,
-      "spreadDetail": null,
-      "duelDetail": null,
+      "yourStamp": "Sen: {tier}",
+      "howToRead": "Seviyeler oylardan gelir; bir seviye içindeki sırayı kafa kafaya düellolar belirler.",
+      "legend": "{count} denekte damgan farklı. Kartta işaretlendi. | {count} denekte damgan farklı. Kartlarda işaretlendi.",
+      "scoreDetail": "5 üzerinden ortalama {score}",
+      "spreadDetail": "Dağılım ±{spread}",
+      "duelDetail": "Düellolarının {rate} kadarını kazanıyor",
       "awards": {
-        "favorite": null,
-        "hated": null,
-        "champion": null,
-        "divisive": null
+        "favorite": "Topluluğun favorisi",
+        "hated": "En nefret edilen",
+        "champion": "Düello şampiyonu",
+        "divisive": "En tartışmalı"
       },
       "yours": {
-        "title": null,
-        "agreement": null,
-        "hottestTake": null,
-        "noTake": null,
-        "notFiled": null
+        "title": "Senin dosyan ve topluluk",
+        "agreement": "toplulukla uyum",
+        "hottestTake": "En aykırı görüşün: {name} için {mine} damgasını vurdun, topluluk {community} diyor.",
+        "noTake": "Aykırı görüş yok. Diğer Ayıraçlarla tamamen aynı düşünüyorsun.",
+        "notFiled": "Bu kategori için dosya teslim etmedin."
       }
     }
   }
