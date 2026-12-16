@@ -13,9 +13,9 @@ account on a translation platform needed and no developer skills required.
 | Locale | Language | Translated | Complete |
 | ------ | -------- | ---------- | -------- |
 | `en-US` | English (source) | 1885 / 1885 | 100% |
-| `it-IT` | Italian — Italiano | 1387 / 1885 | 73.5% |
-| `tr-TR` | Turkish — Türkçe | 1384 / 1885 | 73.4% |
-| `zh-CN` | Chinese (Simplified) — 中文 | 1377 / 1885 | 73% |
+| `it-IT` | Italian — Italiano | 1885 / 1885 | 100% |
+| `tr-TR` | Turkish — Türkçe | 1885 / 1885 | 100% |
+| `zh-CN` | Chinese (Simplified) — 中文 | 1885 / 1885 | 100% |
 | `ru-RU` | Russian — Русский | 753 / 1885 | 39.9% |
 | `fr-FR` | French — Français | 738 / 1885 | 39.1% |
 | `de-DE` | German — Deutsch | 726 / 1885 | 38.5% |
