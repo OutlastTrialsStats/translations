@@ -441,7 +441,7 @@
     }
   },
   "home": {
-    "evaluationCta": null,
+    "evaluationCta": "立即投票",
     "hero": {
       "title": "The Outlast Trials 统计",
       "subline": "数据、排行榜、地图与皮肤，一站式尽享。"
@@ -513,10 +513,10 @@
     "faqHint": "对追踪、更新或个人资料有疑问？",
     "faqLink": "阅读常见问题",
     "kofi": {
-      "eyebrow": null,
-      "title": null,
-      "description": null,
-      "action": null
+      "eyebrow": "Murkoff 投资者",
+      "title": "投资更美好的明天",
+      "description": "Murkoff 让世界变得更美好，一次一名试剂。成为投资者：你的捐款将资助我们的服务器、档案和新的实验。对所有试剂免费，无广告。",
+      "action": "成为投资者"
     },
     "topPlayers": "顶尖玩家",
     "errors": {
@@ -537,29 +537,29 @@
     "sortMostOwned": "最多拥有",
     "sortRarest": "最稀有",
     "sortMostEquipped": "最常装备",
-    "sortTopCollectors": null,
-    "cosmeticSearchPlaceholder": null,
-    "cosmeticRarityGroup": null,
-    "cosmeticsOwned": null,
+    "sortTopCollectors": "收藏最多",
+    "cosmeticSearchPlaceholder": "搜索外观",
+    "cosmeticRarityGroup": "稀有度",
+    "cosmeticsOwned": "拥有外观数",
     "cosmeticType": "类型",
     "cosmeticTypeAll": "全部",
     "cosmeticGroupCharacter": "角色",
     "cosmeticGroupProfile": "资料",
     "cosmeticGroupCell": "牢房",
-    "cosmeticGroupSkins": null,
+    "cosmeticGroupSkins": "皮肤与表情动作",
     "cosmeticExcludedGroup": "类目",
     "cosmeticFilterNone": "无类目",
-    "cosmeticObtainGroup": null,
-    "cosmeticFlagOnly": null,
-    "cosmeticFlagHide": null,
+    "cosmeticObtainGroup": "来源",
+    "cosmeticFlagOnly": "仅",
+    "cosmeticFlagHide": "隐藏",
     "subtitle": "查看你在所有试剂中的排名方式",
     "trialsProgram": "项目",
     "trialsTrial": "试炼",
     "trialsDifficulty": "难度",
     "trialsBestTime": "最佳时间",
     "trialsCompletions": "完成次数",
-    "trialsGroupedShowAll": null,
-    "trialsGroupedIgnored": null,
+    "trialsGroupedShowAll": "此地图的所有结果",
+    "trialsGroupedIgnored": "分组模式下不使用",
     "hidden": {
       "show": "{count} 项已隐藏 · 显示",
       "hide": "正在显示隐藏项 · 隐藏",
@@ -608,15 +608,15 @@
       "IGNORE": "这件物品在榜单中被有意隐藏。"
     },
     "excludedLabel": {
-      "DATAMINE": null,
-      "WIP_ITEM": null,
-      "DEFAULT_ITEM": null,
-      "IGNORE": null
+      "DATAMINE": "漏洞获取",
+      "WIP_ITEM": "制作中",
+      "DEFAULT_ITEM": "默认物品",
+      "IGNORE": "已隐藏"
     },
     "legacyHint": "旧版饰品——这个装饰品已经从游戏中移除，已经无法获得。",
-    "legacyLabel": null,
-    "dlcHint": null,
-    "dlcLabel": null,
+    "legacyLabel": "旧版",
+    "dlcHint": "DLC 物品——此外观包含在付费 DLC 中。",
+    "dlcLabel": "DLC",
     "loadingDetails": "正在加载装饰详情……",
     "errorTitle": "加载装饰时出错",
     "errorMessage": "无法加载装饰详情。请稍后再试。",
@@ -638,101 +638,101 @@
       "rarity": "稀有度",
       "thumbnailAlt": "{name} 的缩略图",
       "loadError": "加载外观详情时出错",
-      "descriptionTitle": null,
-      "obtainTitle": null,
-      "availabilityTitle": null,
-      "glitchedLegacyHint": null,
-      "variantsTitle": null,
-      "partsTitle": null,
-      "partOfTitle": null,
-      "currentVariant": null,
-      "event": null,
-      "unreleasedHint": null,
-      "unreleasedLabel": null,
-      "noCatalogHint": null,
-      "rarityRank": null,
-      "rarityRankType": null,
+      "descriptionTitle": "描述",
+      "obtainTitle": "如何获得",
+      "availabilityTitle": "获取途径",
+      "glitchedLegacyHint": "已从游戏中移除。只能通过漏洞获得，现已无法获取。",
+      "variantsTitle": "颜色变体",
+      "partsTitle": "套装部件",
+      "partOfTitle": "属于",
+      "currentVariant": "当前",
+      "event": "活动",
+      "unreleasedHint": "此物品尚未发布。它是在游戏文件中发现的，目前无法获得。",
+      "unreleasedLabel": "未发布",
+      "noCatalogHint": "此物品尚无游戏数据，因此缺少描述、稀有度和来源。",
+      "rarityRank": "共 {total} 件中稀有度第 {rank} 位",
+      "rarityRankType": "{type}中稀有度第 {rank} 位（共 {total} 件）",
       "stats": {
-        "title": null,
-        "owners": null,
-        "ownerShare": null,
-        "equipped": null,
-        "equipRate": null,
-        "belowPercent": null
+        "title": "拥有情况",
+        "owners": "拥有者",
+        "ownerShare": "占已追踪玩家",
+        "equipped": "已装备",
+        "equipRate": "占拥有者",
+        "belowPercent": "<{percent}"
       },
       "facts": {
-        "title": null,
-        "slot": null,
-        "featureSwitch": null,
-        "defaultItem": null,
-        "sourceNote": null,
-        "yes": null,
+        "title": "物品信息",
+        "slot": "槽位",
+        "featureSwitch": "内容",
+        "defaultItem": "所有人都已解锁",
+        "sourceNote": "游戏数据备注",
+        "yes": "是",
         "slots": {
-          "PropSmall": null,
-          "PropMedium": null,
-          "Hacking": null,
-          "Chem": null,
-          "Pharma": null,
-          "Amp": null,
-          "Spec": null,
-          "DoorBlocker": null
+          "PropSmall": "小型道具",
+          "PropMedium": "中型道具",
+          "Hacking": "干扰器",
+          "Chem": "致盲",
+          "Pharma": "治疗",
+          "Amp": "眩晕",
+          "Spec": "X射线",
+          "DoorBlocker": "路障"
         },
         "featureSwitches": {
-          "dlc1": null,
-          "dlc2": null,
-          "dlc3": null,
-          "preorder": null,
-          "prestige": null
+          "dlc1": "DLC 1",
+          "dlc2": "DLC 2",
+          "dlc3": "DLC 3",
+          "preorder": "预购奖励",
+          "prestige": "声望奖励"
         }
       },
       "sources": {
-        "BATTLE_PASS": null,
-        "BATTLE_PASS_UNNAMED": null,
-        "SHOP": null,
-        "TASK": null,
-        "TASK_UNNAMED": null,
-        "REWARD_BOX": null,
-        "LEVEL": null,
-        "RELEASE": null,
-        "TRIAL_REWARD": null,
-        "COMMUNITY_EVENT": null,
-        "INVASION": null,
-        "PROGRESSION": null,
-        "BADGE": null,
-        "position": null,
-        "cost": null,
-        "premiumUnlock": null,
-        "timeLimited": null,
-        "released": null,
-        "milestone": null,
-        "rewardTier": null,
+        "BATTLE_PASS": "目录 {name}",
+        "BATTLE_PASS_UNNAMED": "目录",
+        "SHOP": "商店",
+        "TASK": "任务：{name}",
+        "TASK_UNNAMED": "任务",
+        "REWARD_BOX": "奖励箱",
+        "LEVEL": "达到等级 {level}",
+        "RELEASE": "达到第 {count} 次释放",
+        "TRIAL_REWARD": "试炼奖励",
+        "COMMUNITY_EVENT": "社区活动 {name}",
+        "INVASION": "入侵评级 {name}",
+        "PROGRESSION": "进度奖励",
+        "BADGE": "徽章奖励：{name}",
+        "position": "第 {page} 页，槽位 {slot}",
+        "cost": "{cost} {currency}",
+        "premiumUnlock": "高级解锁：{cost}",
+        "timeLimited": "限时",
+        "released": "发布于 {date}",
+        "milestone": "里程碑 {amount}",
+        "rewardTier": "等级 {amount}",
         "currencies": {
-          "BATTLE_PASS_TOKEN": null,
-          "EVENT_TOKEN": null,
-          "PREMIUM_TOKEN": null
+          "BATTLE_PASS_TOKEN": "邮票",
+          "EVENT_TOKEN": "活动代币",
+          "PREMIUM_TOKEN": "高级代币"
         },
         "pools": {
-          "RewardBox": null,
-          "RewardBox_RareEpic": null,
-          "RewardBox_Legendary": null
+          "RewardBox": "标准奖池",
+          "RewardBox_RareEpic": "稀有奖池",
+          "RewardBox_Legendary": "传说奖池"
         }
       }
     },
     "rarities": {
-      "BASIC": null,
-      "ADVANCED": null,
-      "EVENT": null,
-      "CLASSIFIED": null,
-      "DELUXE": null
+      "BASIC": "基础",
+      "ADVANCED": "强化",
+      "EVENT": "活动",
+      "CLASSIFIED": "机密",
+      "DELUXE": "豪华"
     },
     "obtainCategories": {
-      "DLC": null,
-      "STARTER": null,
-      "CATALOG": null,
-      "TRIALS": null,
-      "INVASION": null,
-      "TWITCH": null,
-      "OTHER": null
+      "DLC": "DLC",
+      "STARTER": "初始",
+      "CATALOG": "目录",
+      "TRIALS": "试炼",
+      "INVASION": "入侵",
+      "TWITCH": "Twitch 掉宝",
+      "OTHER": "其他"
     }
   },
   "siteFooter": {
@@ -792,67 +792,67 @@
   },
   "profileHighlights": {
     "groups": {
-      "ADMIN": null,
-      "MODERATOR": null,
-      "RED_BARRELS_EMPLOYEE": null,
-      "WHISTLEBLOWER": null
+      "ADMIN": "管理员",
+      "MODERATOR": "版主",
+      "RED_BARRELS_EMPLOYEE": "Red Barrels 员工",
+      "WHISTLEBLOWER": "穆科夫告密者"
     }
   },
   "badges": {
     "subtitle": "收集和展示您的成就",
     "retiredTitle": "不再颁发",
     "retired": "由于游戏不再提供此信息，此徽章已不再颁发。",
-    "rankedFirstIn": null,
-    "earnedAt": null,
-    "unknownDescription": null,
+    "rankedFirstIn": "排名第 1 的项目：",
+    "earnedAt": "获得时间：{date}",
+    "unknownDescription": "未知徽章",
     "definitions": {
       "RED_BARRELS_EMPLOYEE": {
-        "description": null
+        "description": "Red Barrels 团队成员的账号"
       },
       "TOTSTATS_STAFF": {
-        "description": null
+        "description": "Outlast Trials Stats 团队成员"
       },
       "LOG_FLAG": {
-        "description": null
+        "description": "带有“LOG_FLAG”档案标记的账号"
       },
       "CONTRIBUTOR": {
-        "description": null
+        "description": "通过提交档案 ID 帮助追踪的玩家"
       },
       "MAP_CONTRIBUTOR": {
-        "description": null
+        "description": "为 Outlast Trials Stats 地图贡献内容的玩家"
       },
       "WHISTLEBLOWER": {
-        "description": null
+        "description": "Murkoff Whistleblowers（Red Barrels 官方合作伙伴计划）中的内容创作者"
       },
       "CLOSED_BETA_ACCOUNT": {
-        "description": null
+        "description": "在封闭测试阶段创建的账号"
       },
       "EARLY_ACCESS_ACCOUNT": {
-        "description": null
+        "description": "在抢先体验阶段创建的账号"
       },
       "SPECIAL_ACCESS_ACCOUNT": {
-        "description": null
+        "description": "这些账号在游戏尚未公开可玩的预发布开发阶段获得了访问权限"
       },
       "REAGENT_RELEASES_100": {
-        "description": null
+        "description": "完成超过 100 次试剂释放的资深玩家"
       },
       "REAGENT_RELEASES_250": {
-        "description": null
+        "description": "完成超过 250 次试剂释放的经验玩家"
       },
       "REAGENT_RELEASES_500": {
-        "description": null
+        "description": "完成超过 500 次试剂释放的释放大师"
       },
       "ALL_ITEMS_COLLECTED": {
-        "description": null
+        "description": "收集了游戏中所有物品的玩家"
       },
       "SPEED_RUNNER": {
-        "description": null
+        "description": "在至少一个试炼中保持最快完成时间的玩家"
       },
       "RECORD_HOLDER": {
-        "description": null
+        "description": "在综合排行榜至少一个类别中排名第 1 的玩家"
       },
       "PERFECT_SUBJECT": {
-        "description": null
+        "description": "Murkoff 的模范试剂——在精神外科难度下于每张试炼地图均达成 A+ 治疗质量"
       }
     }
   },
@@ -1035,7 +1035,7 @@
     },
     "visibility": {
       "hidden": "已被资料所有者隐藏",
-      "profileHiddenEyebrow": null,
+      "profileHiddenEyebrow": "机密",
       "profileHiddenTitle": "个人资料已隐藏",
       "profileHidden": "此个人资料已被其所有者隐藏。",
       "profileHiddenNoticeTitle": "个人资料已隐藏",
@@ -1043,9 +1043,9 @@
       "visibleToYou": "对您可见"
     },
     "dataDeletion": {
-      "title": null,
-      "message": null,
-      "cancel": null
+      "title": "个人资料已安排删除",
+      "message": "此个人资料的所有数据将于 {date} 删除。",
+      "cancel": "在设置中取消"
     },
     "tabErrors": {
       "statsTitle": "无法加载统计数据",
@@ -1340,8 +1340,8 @@
         "description": "在 GitHub 上帮助我们将 OutlastTrialsStats 翻译成您的语言"
       },
       "kofi": {
-        "title": null,
-        "description": null
+        "title": "支持我们",
+        "description": "帮助支付服务器费用，让 Outlast Trials Stats 继续运行"
       },
       "contribute": {
         "description": "通过向项目贡献数据帮助我们成长"
@@ -1377,7 +1377,7 @@
     "failed_load_connections": "加载平台失败",
     "no_profile_found": "未找到资料",
     "already_claimed": "已被认领",
-    "linked_to_you": null,
+    "linked_to_you": "已关联到你的账号",
     "profile_pending": "搜索中……",
     "claim_pending": "预先选择",
     "claim_pending_success": "我们正在搜索您的资料。一旦找到将自动关联。",
@@ -1393,30 +1393,30 @@
     "already_linked_title": "已关联",
     "already_linked_description": "您的Discord账户已关联到游戏资料。",
     "go_to_profile": "前往我的档案",
-    "add_profile": null,
+    "add_profile": "添加游戏档案",
     "continue": "继续",
     "continue_to_maps": "继续前往地图",
-    "link_claim_hint": null,
-    "link_claim_action": null,
-    "no_connections_claim": null,
-    "claim_not_found_hint": null,
+    "link_claim_hint": "无法自动关联你的个人资料？",
+    "link_claim_action": "提交证明材料申请人工审核",
+    "no_connections_claim": "Discord 未关联任何游戏平台。请在 Discord 设置中关联 Steam、PlayStation 或 Xbox，或提交截图作为证明申请人工审核。",
+    "claim_not_found_hint": "你的个人资料未列出或找不到？",
     "page_title": "关联账户",
     "page_subtitle": "将您的游戏资料与Discord账户连接",
     "step_1_title": "将平台关联到Discord",
     "step_1_desc": "在 Discord 设置 → {connections} 中，关联您的 Steam、PlayStation、Xbox 或 Epic 账户。",
     "steps": {
-      "discord_desc": null,
-      "profile_desc": null,
-      "done": null,
-      "done_desc": null
+      "discord_desc": "登录，以便我们查看你的 Discord 已关联的平台。",
+      "profile_desc": "选择你的游戏档案，或通过好友代码验证。",
+      "done": "完成",
+      "done_desc": "你的统计数据、徽章和设置已就绪。"
     },
     "verification": {
       "method_title": "你想如何关联你的个人资料？",
       "method_discord_title": "Discord 连接",
       "method_discord_desc": "从已关联到你的 Discord 账号的 Steam、PlayStation 或 Xbox 账号中选择你的个人资料。",
       "method_friend_code_badge": "所有平台",
-      "method_friend_request_title": null,
-      "method_friend_request_desc": null,
+      "method_friend_request_title": "好友请求",
+      "method_friend_request_desc": "在游戏中接受我们机器人发送的好友请求，然后再次移除该机器人，以证明此档案属于你。",
       "change_method": "选择其他方法",
       "claim_fallback_title": "领取不起作用？",
       "claim_fallback_desc": "请改用好友代码验证你的个人资料。它适用于所有平台，即使这里列出了某个关联账号。",
@@ -1453,8 +1453,8 @@
         "INVALID_FRIEND_CODE_FORMAT": "请输入格式为 XXXX-XXXX 的有效好友代码。",
         "PROFILE_NOT_VERIFIABLE": "无法验证此个人资料。如果您认为这是误判，请联系我们的支持团队。",
         "USER_ALREADY_LINKED": "你的账号已关联游戏档案。",
-        "ALREADY_LINKED_TO_YOU": null,
-        "LINK_LIMIT_REACHED": null,
+        "ALREADY_LINKED_TO_YOU": "此个人资料已关联到你的账号。",
+        "LINK_LIMIT_REACHED": "你已达到可关联个人资料的数量上限。",
         "SOURCE_UNAVAILABLE": "我们的游戏数据源当前不可用。请稍后重试。",
         "SOURCE_ERROR": "游戏服务器返回了一个错误。请稍后重试。",
         "STAFF_OVERRIDE": "验证已关闭，因为工作人员更改了关联的个人资料。",
@@ -1464,19 +1464,19 @@
         "GENERIC": "出了点问题，请重试。"
       },
       "friend_request": {
-        "intro": null,
-        "resolving_desc": null,
-        "title": null,
-        "desc": null,
-        "desc_named": null,
-        "title_remove": null,
-        "desc_remove": null,
-        "waiting": null,
-        "waiting_remove": null,
-        "instruction_1": null,
-        "instruction_2": null,
-        "instruction_3": null,
-        "removal_hint": null
+        "intro": "我们会查找你的个人资料，我们的机器人 {bot} 会在游戏中向其发送好友请求。接受请求后，再从好友列表中移除该机器人。机器人一旦被移除，你的个人资料就会关联到你的 Discord 账号。",
+        "resolving_desc": "我们正在检查你的个人资料。这通常需要几秒钟。",
+        "title": "接受我们机器人的好友请求",
+        "desc": "我们的机器人 {bot} 已向你的个人资料发送好友请求。请在游戏中接受。",
+        "desc_named": "我们的机器人 {bot} 已向 {name} 发送好友请求。请在游戏中接受。",
+        "title_remove": "现在再次移除我们的机器人",
+        "desc_remove": "请求已被接受。请在游戏中的好友列表里移除 {bot}，以完成验证。",
+        "waiting": "等待你接受请求……",
+        "waiting_remove": "等待你移除机器人……",
+        "instruction_1": "启动《逃生：试炼》并打开好友菜单。",
+        "instruction_2": "接受来自 {bot} 的好友请求。",
+        "instruction_3": "再次从好友列表中移除 {bot}，并保持此页面打开。机器人被移除后，我们会立即关联你的个人资料。",
+        "removal_hint": "仅接受请求并不会关联个人资料，移除机器人才是证明档案属于你的方式。如果你拒绝了该请求，请取消并重新开始。"
       }
     }
   },
@@ -1490,8 +1490,8 @@
     "saving": "保存中…",
     "saved": "已保存",
     "saveError": "保存失败",
-    "loadError": null,
-    "loadRetry": null,
+    "loadError": "无法加载此个人资料的设置。",
+    "loadRetry": "重试",
     "visibleTabs": "可见标签页",
     "visibleTabsHint": "仅在您的个人资料可见时可用。",
     "visibleTabItems": {
@@ -1507,19 +1507,19 @@
       "hint": "当您隐藏个人资料时可用。"
     },
     "accounts": {
-      "title": null,
-      "description": null,
-      "unknownName": null,
-      "primaryBadge": null,
-      "makePrimary": null,
-      "primarySuccess": null,
-      "primaryFailed": null,
-      "linkedOn": null,
-      "limitReached": null,
-      "unlinkConfirm": null,
-      "addChip": null,
-      "actions": null,
-      "wipeScheduled": null
+      "title": "游戏档案",
+      "description": "这些游戏档案已关联到你的 Discord 账号。主档案用于 Discord 机器人、地图署名以及菜单中的个人资料链接。",
+      "unknownName": "未知档案",
+      "primaryBadge": "主档案",
+      "makePrimary": "设为主档案",
+      "primarySuccess": "主档案已更新。",
+      "primaryFailed": "无法更改主档案",
+      "linkedOn": "关联于 {date}",
+      "limitReached": "你已达到 {max} 个关联档案的上限。",
+      "unlinkConfirm": "确定要将 {name} 从你的 Discord 账号取消关联吗？你可以稍后重新关联。",
+      "addChip": "添加",
+      "actions": "档案操作",
+      "wipeScheduled": "已安排删除数据"
     },
     "profileDetails": {
       "title": "他人看到的内容",
@@ -1622,7 +1622,7 @@
     "deleteProfile": {
       "sectionTitle": "危险操作区",
       "title": "删除个人资料数据",
-      "profileTitle": null,
+      "profileTitle": "删除 {name} 的数据",
       "hint": "清除存储在 outlasttrialsstats.com 上的所有游戏数据。你的游戏本身不会受到影响，你的 Discord 登录信息和个人资料链接将保持不变。",
       "whatHeader": "以下内容将被删除：",
       "whatItems": [
@@ -1636,13 +1636,13 @@
       ],
       "button": "删除所有个人资料数据",
       "confirmTitle": "删除所有个人资料数据？",
-      "profileConfirmTitle": null,
+      "profileConfirmTitle": "删除 {name} 的所有数据？",
       "confirmText": "你的所有统计数据、外观、徽章、入侵数据、试炼和商店礼包都将被永久移除。你的个人资料将被隐藏，并在你自行重新启用处理并再次将其设为可见之前，被阻止进行任何进一步收集。你的 Discord 账号和个人资料链接保持不变。",
       "gracePeriod": "您的数据将在 7 天后删除。在此之前，您可以在设置中取消删除。",
       "understand": "我了解我的个人资料数据将在 7 天后被永久删除。",
       "scheduled": "您的个人资料数据将于 {date} 删除。",
       "scheduledTitle": "个人资料数据将于 {date} 删除",
-      "profileScheduledTitle": null,
+      "profileScheduledTitle": "{name} 的数据将于 {date} 删除",
       "scheduledHint": "在此之前，你都可以取消删除。",
       "cancelButton": "取消删除",
       "cancelled": "已取消删除您的个人资料数据。",
@@ -1680,7 +1680,7 @@
         "sections": {
           "account": "账户",
           "linkedProfile": "已关联的个人资料",
-          "linkedProfiles": null,
+          "linkedProfiles": "已关联档案",
           "profileSettings": "个人资料设置",
           "processingBlock": "正在处理区块",
           "leaderboardModeration": "排行榜审核",
@@ -1694,7 +1694,7 @@
           "joinedEvents": "已加入的活动",
           "verifications": "验证记录",
           "pendingClaims": "待处理领取",
-          "claimRequests": null,
+          "claimRequests": "认领请求",
           "auditEntries": "活动日志"
         }
       },
@@ -1707,7 +1707,7 @@
         "我们存储的 Discord 访问令牌（你确认后立即存储；我们也会在 Discord 端撤销它们）",
         "你的个人资料链接、待处理的声明和验证历史记录"
       ],
-      "deleteKeptHint": null,
+      "deleteKeptHint": "你发送的认领请求会作为关联证明保留，但不包含你的账号。",
       "profileChoiceTitle": "关联的游戏资料应该如何处理？",
       "profileKeep": "在网站上保留我的游戏资料",
       "profileKeepHint": "你的个人资料会像任何没有账号的玩家一样保留在网站上，并沿用你当前的可见性设置。你的“关于我”、国家、最喜欢的试炼和社交链接会被移除。之后若要更改设置，你需要重新关联该个人资料。",
@@ -1729,8 +1729,8 @@
       "staffBlocked": "员工账号无法在此删除。请先让管理员移除你的员工角色。"
     },
     "accountSection": {
-      "title": null,
-      "description": null
+      "title": "账号与数据",
+      "description": "下载你的数据副本，或删除你的网站账号。"
     }
   },
   "profileDeletionRequest": {
@@ -1778,7 +1778,7 @@
       "confirm": "我拥有此个人资料，并理解删除是永久性的。",
       "confirmRequired": "发送请求前请先确认。",
       "submit": "发送删除请求",
-      "privacyNote": null,
+      "privacyNote": "我们仅使用你的信息来处理此请求。只有工作人员能看到这些信息；请求处理完毕后，你的联系方式、留言和截图将被删除。我们会保留状态和日期，以便你的状态链接继续有效。",
       "privacyLink": "隐私政策"
     },
     "screenshots": {
@@ -1796,12 +1796,12 @@
     "success": {
       "title": "已收到请求",
       "desc": "我们会核实该个人资料是否属于你，并可能联系你。确认后，统计信息将被清除，个人资料将被隐藏。",
-      "statusLabel": null,
-      "statusHint": null,
-      "copy": null,
-      "copied": null,
-      "copyFailed": null,
-      "openStatus": null,
+      "statusLabel": "你的状态链接",
+      "statusHint": "请保存此链接。这是查询请求状态的唯一方式。此浏览器也会在“我的请求”中记住它。",
+      "copy": "复制链接",
+      "copied": "链接已复制",
+      "copyFailed": "无法复制链接。请选择并手动复制。",
+      "openStatus": "查看状态",
       "another": "再发送一个请求"
     }
   },
@@ -1942,7 +1942,7 @@
     "save": "保存",
     "loading": "加载中...",
     "retry": "重试",
-    "errorEyebrow": null,
+    "errorEyebrow": "信号丢失",
     "scrollToTop": "回到顶部"
   },
   "trials": {
@@ -2106,11 +2106,11 @@
       "next": "距阶段 {phase} 还有 {remaining}"
     },
     "countdown": {
-      "title": null,
-      "remaining": null,
-      "etaLabel": null,
-      "progress": null,
-      "compact": null
+      "title": "距离 {target}",
+      "remaining": "还需提取的逃脱情报",
+      "etaLabel": "预计",
+      "progress": "已完成 {percent}",
+      "compact": "还差 {remaining} 到 {target} · {eta}"
     },
     "allReached": "已达成全部阶段",
     "phase": "阶段 {n}",
@@ -2126,11 +2126,11 @@
       "reached": "达成于 {when}"
     },
     "eta": {
-      "imminent": null,
-      "minutes": null,
+      "imminent": "随时",
+      "minutes": "约 {n} 分钟",
       "withProgress": "{eta}（已完成 {percent}）",
       "hours": "约 {n} 小时",
-      "hoursMinutes": null,
+      "hoursMinutes": "约 {h} 小时 {m} 分钟",
       "days": "约 {n} 天 | 约 {n} 天",
       "afterEnd": "可能无法在结束前达成",
       "distant": "还有一周以上"
@@ -2231,46 +2231,46 @@
     }
   },
   "notifications": {
-    "title": null,
-    "open": null,
-    "empty": null,
-    "markAllRead": null,
+    "title": "通知",
+    "open": "打开通知",
+    "empty": "暂无通知",
+    "markAllRead": "全部标为已读",
     "types": {
       "BADGE_GRANTED": {
-        "title": null,
-        "body": null
+        "title": "获得徽章",
+        "body": "你的个人资料获得了 {badge} 徽章。"
       },
       "BADGE_REVOKED": {
-        "title": null,
-        "body": null
+        "title": "徽章已移除",
+        "body": "{badge} 徽章已从你的个人资料中移除。"
       },
       "TOPLIST_EXCLUDED": {
-        "title": null,
-        "body": null
+        "title": "已从排行榜隐藏",
+        "body": "你的个人资料不再显示在排行榜中。原因：{reason}"
       },
       "RUN_SUBMISSION_APPROVED": {
-        "title": null,
-        "body": null
+        "title": "速通记录已通过",
+        "body": "你提交的 {map}（{difficulty}）速通记录现已在速通排行榜中生效。"
       },
       "RUN_SUBMISSION_REJECTED": {
-        "title": null,
-        "body": null
+        "title": "速通记录提交被拒",
+        "body": "你提交的 {map}（{difficulty}）速通记录未被接受。请打开你的提交查看原因。"
       },
       "RUN_SUBMISSION_REVOKED": {
-        "title": null,
-        "body": null
+        "title": "速通记录已移除",
+        "body": "你在 {map}（{difficulty}）的速通记录已不再计入速通排行榜。"
       },
       "CLAIM_REQUEST_APPROVED": {
-        "title": null,
-        "body": null
+        "title": "个人资料已关联",
+        "body": "你的认领请求已通过。该个人资料现已关联到你的账号。"
       },
       "CLAIM_REQUEST_REJECTED": {
-        "title": null,
-        "body": null
+        "title": "认领请求被拒",
+        "body": "你的认领请求未被接受。请打开“我的请求”查看原因。"
       },
       "REQUEST_MESSAGE_FROM_STAFF": {
-        "title": null,
-        "body": null
+        "title": "工作人员发来新消息",
+        "body": "工作人员就你的某个请求给你留言。请打开查看并回复。"
       }
     }
   },
@@ -2290,425 +2290,425 @@
   },
   "runSubmission": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "提交速通记录",
+      "subline": "比我们的记录更快？提交证明，工作人员会为你添加时间。"
     },
     "entry": {
-      "eyebrow": null,
-      "title": null,
-      "desc": null,
-      "button": null
+      "eyebrow": "速通排行榜",
+      "title": "缺少最佳时间？",
+      "desc": "提交带有视频或截图的速通记录，以计入速通排行榜。",
+      "button": "提交记录"
     },
     "notLinked": {
-      "title": null,
-      "desc": null,
-      "button": null
+      "title": "请先关联你的个人资料",
+      "desc": "你只能为自己的游戏档案提交记录。请将其关联到你的 Discord 账号，然后回到这里。",
+      "button": "关联我的个人资料"
     },
     "form": {
       "steps": {
         "trial": {
-          "title": null,
-          "desc": null
+          "title": "试炼",
+          "desc": "你跑的是哪个试炼？"
         },
         "result": {
-          "title": null,
-          "desc": null
+          "title": "成绩",
+          "desc": "结算画面显示的时间。"
         },
         "team": {
-          "title": null,
-          "desc": null
+          "title": "队伍",
+          "desc": "谁和你一起游玩？"
         },
         "proof": {
-          "title": null,
-          "desc": null
+          "title": "证明",
+          "desc": "工作人员会逐条人工检查后才会生效。"
         }
       },
-      "or": null,
-      "programLabel": null,
+      "or": "或",
+      "programLabel": "计划",
       "programs": {
-        "core": null,
-        "chain": null,
-        "creator": null,
-        "event": null,
-        "weekly": null
+        "core": "创世计划",
+        "chain": "升级治疗",
+        "creator": "试炼创造者",
+        "event": "活动",
+        "weekly": "常规治疗"
       },
-      "eventLabel": null,
-      "familyLabel": null,
-      "mapLabel": null,
-      "difficultyLabel": null,
-      "timeLabel": null,
-      "timeHint": null,
-      "timeInvalid": null,
-      "dateLabel": null,
-      "dateInvalid": null,
-      "teamSizeLabel": null,
-      "teammatesLabel": null,
-      "teammatesHint": null,
-      "teammatesPlaceholder": null,
-      "removeTeammate": null,
-      "videoLabel": null,
-      "videoHint": null,
-      "videoInvalid": null,
-      "screenshotsHint": null,
-      "proofRequired": null,
-      "commentLabel": null,
-      "required": null,
-      "submit": null,
-      "next": null,
-      "back": null,
-      "privacyNote": null
+      "eventLabel": "活动",
+      "familyLabel": "地图",
+      "mapLabel": "试炼",
+      "difficultyLabel": "难度",
+      "timeLabel": "时间",
+      "timeHint": "分和秒，例如 12:34.5",
+      "timeInvalid": "请按 mm:ss 或 mm:ss.ms 格式输入时间。",
+      "dateLabel": "游玩日期",
+      "dateInvalid": "日期不能晚于今天。",
+      "teamSizeLabel": "队伍人数",
+      "teammatesLabel": "队友（可选）",
+      "teammatesHint": "添加与你一起游玩的档案。审核通过后，该时间也会计入他们。",
+      "teammatesPlaceholder": "搜索队友",
+      "removeTeammate": "移除 {name}",
+      "videoLabel": "视频链接",
+      "videoHint": "YouTube、Twitch 或任何工作人员可以观看完整记录的链接。",
+      "videoInvalid": "请输入以 https:// 开头的链接",
+      "screenshotsHint": "结束画面的截图，需显示试炼、难度和时间。",
+      "proofRequired": "添加视频链接或至少一张截图。",
+      "commentLabel": "备注（可选）",
+      "required": "必填",
+      "submit": "提交记录",
+      "next": "继续",
+      "back": "返回",
+      "privacyNote": "只有工作人员能查看你的证明。我们会永久保留，以便排行榜保持可验证。"
     },
     "success": {
-      "title": null,
-      "desc": null,
-      "another": null,
-      "requests": null
+      "title": "记录已提交",
+      "desc": "工作人员会尽快审核。处理完成后你会收到通知。",
+      "another": "再提交一条记录",
+      "requests": "前往我的请求"
     },
     "errors": {
-      "NO_LINKED_PROFILE": null,
-      "INVALID_TRIAL": null,
-      "INVALID_TIME": null,
-      "INVALID_DATE": null,
-      "INVALID_TEAMMATES": null,
-      "PROOF_REQUIRED": null,
-      "INVALID_VIDEO_URL": null,
-      "INVALID_SCREENSHOT": null,
-      "REQUEST_ALREADY_PENDING": null,
-      "TOO_MANY_PENDING": null,
-      "rateLimited": null,
-      "disabled": null,
-      "generic": null
+      "NO_LINKED_PROFILE": "提交记录前请先关联你的游戏档案。",
+      "INVALID_TRIAL": "请选择有效的计划、试炼和难度。",
+      "INVALID_TIME": "时间无效。",
+      "INVALID_DATE": "日期不能晚于今天。",
+      "INVALID_TEAMMATES": "有队友无法添加。请检查队伍人数和所选的档案。",
+      "PROOF_REQUIRED": "添加视频链接或至少一张截图。",
+      "INVALID_VIDEO_URL": "视频链接无效。",
+      "INVALID_SCREENSHOT": "有一张截图无法处理。请移除它或换一张图片。",
+      "REQUEST_ALREADY_PENDING": "此试炼已有一条提交正在等待审核。",
+      "TOO_MANY_PENDING": "你已有 5 条提交正在等待审核。请等待工作人员处理。",
+      "rateLimited": "提交过于频繁。请稍等片刻后重试。",
+      "disabled": "速通记录提交目前不可用。",
+      "generic": "无法提交记录。请稍后再试。"
     },
     "mine": {
-      "team": null,
-      "staffNote": null,
+      "team": "与 {names}",
+      "staffNote": "工作人员：{note}",
       "states": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "审核中",
+        "APPROVED": "已通过",
+        "REJECTED": "已拒绝",
+        "REVOKED": "已移除"
       }
     }
   },
   "claimRequest": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "认领个人资料",
+      "subline": "自动关联不奏效？提交证明，我们会为你手动关联。"
     },
     "form": {
-      "intro": null,
-      "profileLabel": null,
-      "profilePlaceholder": null,
-      "changeProfile": null,
-      "profileRequired": null,
-      "proofLabel": null,
-      "proofHint": null,
-      "proofRequired": null,
-      "messageLabel": null,
-      "messageHint": null,
-      "privacyNote": null,
-      "submit": null
+      "intro": "选择你的游戏档案，并添加能证明它属于你的截图。管理员会审核并将该档案关联到你的账号。",
+      "profileLabel": "游戏档案",
+      "profilePlaceholder": "搜索你的个人资料",
+      "changeProfile": "更改",
+      "profileRequired": "请选择你想关联的个人资料。",
+      "proofLabel": "证明",
+      "proofHint": "显示你的名字和好友代码的游戏内个人资料截图。平台个人资料的截图也会有帮助。",
+      "proofRequired": "请至少添加一张截图。",
+      "messageLabel": "留言（可选）",
+      "messageHint": "任何有帮助的信息，例如为什么无法自动关联。",
+      "privacyNote": "只有管理员能查看你的证明。我们会将请求和截图作为关联证明保留；如果该档案数据被删除，它们也会被删除。",
+      "submit": "发送认领请求"
     },
     "blocked": {
-      "title": null,
-      "single": null,
-      "limit": null
+      "title": "你无法认领其他个人资料",
+      "single": "你的账号已关联一个游戏档案。目前每个账号仅支持一个档案。",
+      "limit": "你的账号已关联 {max} 个档案。"
     },
     "success": {
-      "title": null,
-      "desc": null,
-      "requests": null,
-      "another": null
+      "title": "认领请求已发送",
+      "desc": "管理员会尽快审核。处理完成后你会收到通知。",
+      "requests": "前往我的请求",
+      "another": "认领其他个人资料"
     },
     "errors": {
-      "PROFILE_NOT_FOUND": null,
-      "PROFILE_ALREADY_DELETED": null,
-      "ALREADY_LINKED_TO_YOU": null,
-      "LINK_LIMIT_REACHED": null,
-      "REQUEST_ALREADY_PENDING": null,
-      "TOO_MANY_PENDING": null,
-      "INVALID_SCREENSHOT": null,
-      "rateLimited": null,
-      "generic": null
+      "PROFILE_NOT_FOUND": "此个人资料不存在。",
+      "PROFILE_ALREADY_DELETED": "此个人资料的数据已被删除，因此无法认领。",
+      "ALREADY_LINKED_TO_YOU": "此个人资料已关联到你的账号。",
+      "LINK_LIMIT_REACHED": "你的账号已关联 {max} 个档案。",
+      "REQUEST_ALREADY_PENDING": "你已为此个人资料发送过认领请求。请等待处理。",
+      "TOO_MANY_PENDING": "你已有 3 条认领请求正在等待审核。请等待处理。",
+      "INVALID_SCREENSHOT": "有一张截图无法处理。请移除它或换一张图片。",
+      "rateLimited": "请求过于频繁。请稍等片刻后重试。",
+      "generic": "无法发送认领请求。请稍后再试。"
     }
   },
   "requests": {
     "hero": {
-      "title": null,
-      "subline": null
+      "title": "我的请求",
+      "subline": "你发送给我们的所有内容及其当前状态。"
     },
     "actions": {
-      "submitRun": null,
-      "claimProfile": null,
-      "deleteProfile": null,
-      "submitRunDesc": null,
-      "claimProfileDesc": null,
-      "deleteProfileDesc": null
+      "submitRun": "提交速通记录",
+      "claimProfile": "认领个人资料",
+      "deleteProfile": "删除个人资料",
+      "submitRunDesc": "比我们的记录更快？提交你的时间和证明。",
+      "claimProfileDesc": "无法在游戏中关联个人资料？我们可手动关联。",
+      "deleteProfileDesc": "删除某个个人资料的所有数据并停止追踪。"
     },
     "sections": {
-      "new": null,
-      "mine": null
+      "new": "新建请求",
+      "mine": "你的请求"
     },
-    "empty": null,
-    "signInHint": null,
-    "signIn": null,
-    "loadError": null,
+    "empty": "你还没有发送任何请求。",
+    "signInHint": "登录后可在此查看你的速通提交和认领请求。",
+    "signIn": "登录",
+    "loadError": "无法加载你的请求。请稍后再试。",
     "types": {
-      "run": null,
-      "claim": null,
-      "deletion": null
+      "run": "速通记录",
+      "claim": "认领",
+      "deletion": "删除"
     },
     "claim": {
-      "title": null,
-      "titleUnknown": null
+      "title": "认领 {name}",
+      "titleUnknown": "个人资料认领"
     },
     "claimStates": {
-      "PENDING": null,
-      "APPROVED": null,
-      "REJECTED": null
+      "PENDING": "审核中",
+      "APPROVED": "已关联",
+      "REJECTED": "已拒绝"
     },
     "deletion": {
-      "title": null,
-      "titleUnknown": null,
-      "sentOn": null,
-      "forget": null
+      "title": "删除 {name}",
+      "titleUnknown": "个人资料删除",
+      "sentOn": "发送于 {date}",
+      "forget": "从此列表移除"
     },
     "states": {
-      "PENDING": null,
-      "COMPLETED": null,
-      "REJECTED": null
+      "PENDING": "审核中",
+      "COMPLETED": "已删除",
+      "REJECTED": "已拒绝"
     },
     "status": {
-      "received": null,
-      "handled": null,
-      "reason": null,
+      "received": "已收到",
+      "handled": "已处理",
+      "reason": "工作人员给出的原因",
       "descriptions": {
-        "PENDING": null,
-        "COMPLETED": null,
-        "REJECTED": null
+        "PENDING": "工作人员正在确认该个人资料属于你。这可能需要几天时间。",
+        "COMPLETED": "该个人资料的所有数据已被删除，档案不再出现在网站上，也不再被追踪。",
+        "REJECTED": "该请求已被关闭，未删除任何内容。如果你认为有误，请提交带有更好证明的新请求。"
       },
-      "notFoundTitle": null,
-      "notFoundDesc": null,
-      "loadError": null,
-      "back": null,
+      "notFoundTitle": "未找到请求",
+      "notFoundDesc": "请确认你打开的是确认信息中的完整链接。",
+      "loadError": "无法加载状态。请稍后再试。",
+      "back": "我的所有请求",
       "titles": {
-        "run": null,
-        "claim": null,
-        "deletion": null
+        "run": "速通记录提交",
+        "claim": "认领请求",
+        "deletion": "删除请求"
       },
-      "played": null,
-      "team": null,
-      "openProfile": null,
-      "notFoundAccount": null,
+      "played": "游玩时间",
+      "team": "队伍",
+      "openProfile": "打开个人资料",
+      "notFoundAccount": "此请求不存在，或是由其他账号发送的。",
       "runDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null,
-        "REVOKED": null
+        "PENDING": "工作人员正在检查你的证明。这可能需要几天时间。",
+        "APPROVED": "你在速通排行榜上的时间将对记录中的所有人生效。",
+        "REJECTED": "该记录未被接受。你可以提交带有更好证明的新记录。",
+        "REVOKED": "该时间已再次从速通排行榜移除。"
       },
       "claimDescriptions": {
-        "PENDING": null,
-        "APPROVED": null,
-        "REJECTED": null
+        "PENDING": "工作人员正在确认该个人资料属于你。这可能需要几天时间。",
+        "APPROVED": "该个人资料已关联到你的账号。",
+        "REJECTED": "该个人资料未被关联。如果你认为有误，请提交带有更好证明的新请求。"
       }
     },
     "awaiting": {
-      "REQUESTER": null,
-      "STAFF": null
+      "REQUESTER": "等待你的回复",
+      "STAFF": "等待工作人员"
     },
     "thread": {
-      "title": null,
-      "empty": null,
-      "placeholder": null,
-      "send": null,
-      "you": null,
-      "staff": null,
-      "closed": null,
-      "conflict": null,
-      "failure": null,
-      "attach": null,
-      "attachThreadFull": null,
-      "attachViewerTitle": null,
-      "attachNotFound": null,
-      "attachFailure": null,
-      "attachOpenFull": null,
-      "attachClose": null,
-      "attachImage": null,
-      "attachShow": null
+      "title": "消息",
+      "empty": "暂无消息。如果工作人员对你的请求有疑问，会显示在这里，你可以回复。",
+      "placeholder": "给工作人员写消息",
+      "send": "发送消息",
+      "you": "你",
+      "staff": "工作人员",
+      "closed": "此请求已处理完毕，无法再发送新消息。",
+      "conflict": "该请求已被处理，因此你的消息未发送。",
+      "failure": "无法发送你的消息。请重试。",
+      "attach": "添加图片",
+      "attachThreadFull": "此对话已达到 {max} 张图片的上限。",
+      "attachViewerTitle": "图片",
+      "attachNotFound": "此图片已不可用。",
+      "attachFailure": "无法加载图片。",
+      "attachOpenFull": "查看原图",
+      "attachClose": "关闭",
+      "attachImage": "图片 {n}",
+      "attachShow": "显示图片 {n}"
     }
   },
   "evaluation": {
-    "title": null,
-    "edition": null,
-    "memo": null,
-    "lead": null,
-    "report": null,
-    "start": null,
-    "continue": null,
-    "complete": null,
-    "steps": null,
-    "revise": null,
-    "stepCount": null,
-    "back": null,
-    "next": null,
-    "skipStep": null,
-    "subjects": null,
-    "loading": null,
-    "loadError": null,
+    "title": "Murkoff 评估",
+    "edition": "第 {edition} 期",
+    "memo": "Murkoff 公司 · 内部备忘录",
+    "lead": "Murkoff 需要你的评估。完成 {dossiers} 份档案，涵盖实验人群、特等资产、计划、试炼、地图、装具、强化剂和变体；在等级看板、逐个评级和排名中，将每个对象从“特级样本”到“终级”逐一评级，并解决其中的平局。所有内容都会封存，直到结果解密。",
+    "report": "解密结果将在我们的《2026 年第四季度统计报告》中发布，这是我们很久以来的第一份报告。",
+    "start": "开始评估",
+    "continue": "继续（已提交 {done}/{total}）",
+    "complete": "评估已完成。在结果解密之前，每份档案仍可修改。",
+    "steps": "档案",
+    "revise": "修改你的档案",
+    "stepCount": "第 {current} 步，共 {total} 步",
+    "back": "返回",
+    "next": "下一步",
+    "skipStep": "跳过",
+    "subjects": "共 {count} 个对象 | 共 {count} 个对象",
+    "loading": "正在获取档案……",
+    "loadError": "无法加载评估。请稍后再试。",
     "categories": {
       "EXP_POPS": {
-        "title": null
+        "title": "实验人群"
       },
       "PRIME_ASSETS": {
-        "title": null
+        "title": "特等资产"
       },
       "PROGRAMS": {
-        "title": null
+        "title": "计划"
       },
       "TRIALS": {
-        "title": null
+        "title": "试炼"
       },
       "MAPS": {
-        "title": null
+        "title": "地图"
       },
       "RIGS": {
-        "title": null
+        "title": "装具"
       },
       "AMPS": {
-        "title": null
+        "title": "强化剂"
       },
       "INVASION_PERKS": {
-        "title": null
+        "title": "入侵强化"
       },
       "VARIATORS": {
-        "title": null
+        "title": "变体"
       }
     },
     "stepTitles": {
-      "variatorsHazards": null,
-      "variatorsRestrictions": null
+      "variatorsHazards": "变体 · 危险",
+      "variatorsRestrictions": "变体 · 限制"
     },
     "tiers": {
-      "S": null,
-      "A": null,
-      "B": null,
-      "C": null,
-      "D": null,
-      "F": null
+      "S": "特级样本",
+      "A": "值得称赞",
+      "B": "合格",
+      "C": "不足",
+      "D": "缺陷",
+      "F": "终止"
     },
     "status": {
-      "filed": null,
-      "draft": null,
-      "open": null,
-      "complete": null
+      "filed": "已提交",
+      "draft": "未保存",
+      "open": "进行中",
+      "complete": "已完成"
     },
     "board": {
-      "progress": null,
-      "pool": null,
-      "poolEmpty": null,
-      "hint": null,
-      "stampAs": null,
-      "remove": null,
-      "seal": null,
-      "reset": null,
-      "saveImage": null,
-      "saveError": null,
-      "imageError": null,
-      "readonly": null
+      "progress": "已评估 {placed}/{total}",
+      "pool": "未评估对象",
+      "poolEmpty": "所有对象都已评估。",
+      "hint": "将卡片拖入某一行，或点按卡片进行评级。",
+      "stampAs": "将 {name} 评为",
+      "remove": "放回待评堆",
+      "seal": "封存并继续",
+      "reset": "清空",
+      "saveImage": "保存为图片",
+      "saveError": "无法保存档案。请重试。",
+      "imageError": "无法创建图片。",
+      "readonly": "评估已结束。这是你提交的档案。"
     },
     "duel": {
-      "eyebrow": null,
+      "eyebrow": "两两对决 · {current}/{total}",
       "questions": {
-        "EXP_POPS": null,
-        "PRIME_ASSETS": null,
-        "PROGRAMS": null,
-        "TRIALS": null
+        "EXP_POPS": "哪个实验人群获得{keyword}评级？",
+        "PRIME_ASSETS": "哪个特等资产获得{keyword}评级？",
+        "PROGRAMS": "哪个计划获得{keyword}评级？",
+        "TRIALS": "哪个试炼获得{keyword}评级？"
       },
-      "higher": null,
-      "choose": null,
-      "tie": null,
-      "menuLabel": null,
-      "count": null,
-      "skip": null,
-      "skipRound": null,
-      "saveError": null
+      "higher": "更高",
+      "choose": "选择 {name}",
+      "tie": "你把两者都评为 {tier}。哪一个排名更高？",
+      "menuLabel": "两两对决 · {category}",
+      "count": "共 {count} 场对决 | 共 {count} 场对决",
+      "skip": "无法决定",
+      "skipRound": "跳过对决",
+      "saveError": "无法保存对决。"
     },
     "modes": {
-      "board": null,
-      "stamp": null,
-      "sort": null,
-      "duel": null,
-      "favorite": null
+      "board": "等级看板",
+      "stamp": "逐个评级",
+      "sort": "排名",
+      "duel": "两两对决",
+      "favorite": "最爱与最差"
     },
     "stamp": {
-      "progress": null,
-      "question": null,
-      "undo": null
+      "progress": "对象 {current}/{total}",
+      "question": "你如何评价这个对象？",
+      "undo": "上一个对象"
     },
     "sort": {
-      "eyebrow": null,
-      "question": null,
-      "hint": null,
-      "best": null,
-      "confirm": null
+      "eyebrow": "排名",
+      "question": "将它们排序",
+      "hint": "将对象拖入你设定的顺序。{keyword}的放在最上面。",
+      "best": "最好",
+      "confirm": "保留此顺序"
     },
     "favorite": {
-      "eyebrow": null,
-      "favoriteQuestion": null,
-      "favoriteKeyword": null,
-      "flopQuestion": null,
-      "flopKeyword": null,
-      "tie": null,
-      "chooseFavorite": null,
-      "chooseFlop": null,
-      "skipRound": null,
-      "menuLabel": null,
-      "count": null
+      "eyebrow": "第 {current} 轮，共 {total} 轮",
+      "favoriteQuestion": "哪一个是你的{keyword}？",
+      "favoriteKeyword": "最爱",
+      "flopQuestion": "那么哪一个是{keyword}？",
+      "flopKeyword": "最差",
+      "tie": "你把所有这些都评为 {tier}。",
+      "chooseFavorite": "选择 {name} 为最爱",
+      "chooseFlop": "选择 {name} 为最差",
+      "skipRound": "跳过这些轮次",
+      "menuLabel": "最爱与最差 · {category}",
+      "count": "共 {count} 轮 | 共 {count} 轮"
     },
     "login": {
-      "title": null,
-      "description": null
+      "title": "仅限评估员",
+      "description": "使用 Discord 登录以提交你的档案。无需关联游戏档案。"
     },
     "closed": {
-      "title": null,
-      "action": null
+      "title": "结果已解密",
+      "action": "查看结果"
     },
     "export": {
-      "footer": null
+      "footer": "outlasttrialsstats.com/evaluation"
     },
     "menu": {
-      "label": null,
-      "description": null
+      "label": "Murkoff 评估",
+      "description": "在等级榜单和两两对决中评估试炼、计划和敌人。"
     },
     "results": {
-      "title": null,
-      "subtitle": null,
-      "back": null,
-      "participants": null,
-      "duels": null,
-      "empty": null,
+      "title": "已解密",
+      "subtitle": "社区已经发声。Murkoff 评估 {edition}。",
+      "back": "返回评估",
+      "participants": "共 {count} 位评估员 | 共 {count} 位评估员",
+      "duels": "共 {count} 场对决 | 共 {count} 场对决",
+      "empty": "此类别没有提交任何档案。",
       "view": {
-        "community": null,
-        "mine": null
+        "community": "社区裁决",
+        "mine": "你的档案"
       },
-      "yourStamp": null,
-      "howToRead": null,
-      "legend": null,
-      "scoreDetail": null,
-      "spreadDetail": null,
-      "duelDetail": null,
+      "yourStamp": "你：{tier}",
+      "howToRead": "等级来自投票，两两对决决定同一等级内的顺序。",
+      "legend": "你的评级与社区在 {count} 个对象上不同，已在卡片上标出。 | 你的评级与社区在 {count} 个对象上不同，已在卡片上标出。",
+      "scoreDetail": "平均 {score}，满分 5",
+      "spreadDetail": "分差 ±{spread}",
+      "duelDetail": "对决胜率 {rate}",
       "awards": {
-        "favorite": null,
-        "hated": null,
-        "champion": null,
-        "divisive": null
+        "favorite": "社区最爱",
+        "hated": "最令人讨厌",
+        "champion": "对决冠军",
+        "divisive": "最具争议"
       },
       "yours": {
-        "title": null,
-        "agreement": null,
-        "hottestTake": null,
-        "noTake": null,
-        "notFiled": null
+        "title": "你的档案与社区对比",
+        "agreement": "与社区的一致度",
+        "hottestTake": "你最独到的观点：你把 {name} 评为 {mine}，而社区认为是 {community}。",
+        "noTake": "没有独到观点。你的想法与其他试剂完全一致。",
+        "notFiled": "你没有为此类别提交档案。"
       }
     }
   }
