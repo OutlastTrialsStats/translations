@@ -37,7 +37,9 @@
     "INVASION_REAGENT_LOST_MATCHES": "试剂败场",
     "STAMPS": "邮票",
     "EVENT_TOKENS": "活动代币",
-    "EXTRACTED_INTEL": "提取的逃离情报数"
+    "EXTRACTED_INTEL": "提取的逃离情报数",
+    "LARGE_GIFTS_COLLECTED": null,
+    "RECRUITS": null
   },
   "sitebar": {
     "home": "主页",
@@ -59,6 +61,8 @@
       "newOn": "网站新功能",
       "mapsDescription": "每个试炼的的交互地图，包含物品和怪的刷点信息。",
       "studioDescription": "在3D中放置最多五个试剂，并导出高达4K的壁纸。",
+      "replay": null,
+      "replayDescription": null,
       "events": "活动",
       "eventsDescription": "社区活动进程、阶段与历史活动"
     }
@@ -437,11 +441,19 @@
           "两个配套项目：{maps} 展示了每个试炼的房间、敌人刷新点、钥匙和目标，任何人都可以用浏览器编辑器协助绘制地图。{skinStudio} 以实时 3D 渲染你的 Reagent，涵盖所有服装和装饰品、表情、姿势和手型，在工作室、游戏房间或菜单背景中，每个场景最多可容纳五个 Reagent，并可导出最高 4K 的壁纸、GIF 和分享链接。"
         ],
         "keywords": "地图 地图 皮肤 试剂 工作室 服装 编辑 表情动作 姿势 房间 壁纸 map maps skin reagent studio 3d outfits editor emotes poses rooms gif wallpaper 4k ditu pifu shiji bianji fuzhuang zishi"
+      },
+      "email-login": {
+        "q": "可以不用 Discord 登录吗？",
+        "a": [
+          "可以。在 {linkPage} 页面上，你也可以使用邮箱地址加密码或通行密钥登录。邮箱地址需要确认一次。使用身份验证器应用、恢复代码或安全密钥的双重验证是可选的。",
+          "不使用 Discord 时，你需要在游戏中通过好友请求绑定游戏个人资料。在 {settings} 的“账户”中，你可以将 Discord 和邮箱登录连接到同一个账号，移除其中之一，并管理密码、通行密钥和双重验证。",
+          "邮箱地址、密码和第二因素只保存在我们自己的登录服务中，与游戏数据分开。账号无法合并，所以请在设置中连接第二种登录方式，而不是创建第二个账号。"
+        ],
+        "keywords": "邮箱 电子邮件 密码 通行密钥 passkey 双重验证 2fa 不用 discord 中国 登录 注册"
       }
     }
   },
   "home": {
-    "evaluationCta": "立即投票",
     "hero": {
       "title": "The Outlast Trials 统计",
       "subline": "数据、排行榜、地图与皮肤，一站式尽享。"
@@ -890,7 +902,6 @@
     "home": "返回首页",
     "back": "返回",
     "linksLabel": "热门页面",
-    "linksTitle": "或从这里继续",
     "links": {
       "search": "搜索玩家",
       "searchDesc": "查找任意试剂",
@@ -931,6 +942,16 @@
       "sectionsNav": "个人资料分区",
       "profileId": "配置文件 ID"
     },
+    "referrals": {
+      "recruitedBy": null,
+      "notRecruited": null,
+      "recruits": null,
+      "recruitCount": null,
+      "noRecruits": null,
+      "hiddenRecruits": null,
+      "onlyKnown": null,
+      "viewLeaderboard": null
+    },
     "overview": {
       "aboutMe": "关于我",
       "copyDiscord": "复制 Discord 名称",
@@ -947,12 +968,64 @@
       "lobbyRatings": "大厅游戏评分",
       "invasionSeason": "入侵 · 第 {season} 赛季",
       "leaderboard": "排行榜",
-      "viewInvasion": "查看入侵"
+      "viewInvasion": "查看入侵",
+      "layout": {
+        "edit": null,
+        "reset": null,
+        "saveFailed": null,
+        "choose": null,
+        "moveUp": null,
+        "moveDown": null,
+        "remove": null,
+        "empty": null,
+        "search": null,
+        "apply": null,
+        "pickerHint": null,
+        "nothingToPick": null,
+        "pickKpis": null,
+        "completions": null,
+        "pick": {
+          "badges": null,
+          "cosmetics": null,
+          "trials": null
+        },
+        "parts": {
+          "OUTFIT": null,
+          "LOADOUT": null,
+          "IMPOSTER_LOADOUT": null,
+          "EMOTES": null
+        },
+        "widgets": {
+          "invasion": null,
+          "badges": null,
+          "cosmetics": null,
+          "bestTimes": null,
+          "topRankings": null,
+          "progressChart": null,
+          "equippedReagent": null,
+          "collection": null,
+          "reagentModel": null,
+          "referrals": null
+        },
+        "width": null,
+        "spanValue": null,
+        "viewCollection": null,
+        "viewHistory": null,
+        "viewReagent": null,
+        "viewReferrals": null,
+        "palette": null,
+        "paletteEmpty": null,
+        "add": null,
+        "collectionCount": null,
+        "cell": null,
+        "moved": null
+      }
     },
     "nav": {
       "reagent": "试剂",
       "collection": "收藏",
-      "owned": "已拥有"
+      "owned": "已拥有",
+      "referrals": null
     },
     "sections": {
       "statsGeneral": "通用"
@@ -997,11 +1070,13 @@
       "overview": "总览",
       "stats": "统计",
       "invasion": "入侵",
+      "versus": null,
       "trials": "试验",
       "lobbyGames": "大厅游戏",
       "currency": "货币",
       "lastTrials": "最近试验",
-      "inventory": "物品"
+      "inventory": "物品",
+      "history": null
     },
     "moreTabs": {
       "completedTrials": "完成的试炼",
@@ -1092,6 +1167,7 @@
       "escalationPlayTime": "升级游戏时间",
       "escalationTrialsCompleted": "完成的升级试验",
       "escalationPrevious": "上一个",
+      "escalationLegacy": null,
       "escalationV1Peak": "升级峰值",
       "escalationV1PlayTime": "已游玩升级",
       "escalationV1Attempts": "升级尝试",
@@ -1230,9 +1306,14 @@
       "seasonReagentMatches": "试剂比赛场次",
       "seasonReagentWonMatches": "试剂胜场",
       "seasonReagentLostMatches": "试剂败场",
+      "huntMatches": null,
       "seasonRank": "赛季 {season} 段位",
       "totalPoints": "总点数",
       "noSeasonData": "无第{season}赛季的数据"
+    },
+    "hunt": {
+      "title": null,
+      "matchesPlayed": null
     },
     "tasks": {
       "title": "任务",
@@ -1242,6 +1323,50 @@
       "empty": "暂无任务可用",
       "loadErrorTitle": "加载失败",
       "loadErrorMessage": "无法获取此玩家的任务数据。请稍后再试。"
+    },
+    "history": {
+      "chartTitle": null,
+      "timelineTitle": null,
+      "metricLabel": null,
+      "rangeLabel": null,
+      "chartEmpty": null,
+      "metrics": {
+        "trials": null,
+        "reagents": null,
+        "deaths": null,
+        "playtime": null,
+        "level": null
+      },
+      "ranges": {
+        "7d": null,
+        "30d": null,
+        "90d": null,
+        "all": null
+      },
+      "stats": {
+        "LEVEL": null,
+        "PRESTIGE": null,
+        "REAGENTS_RELEASED": null,
+        "COMPLETED_TRIALS": null,
+        "FAILED_TRIALS": null,
+        "DEATHS": null,
+        "TRIAL_PLAYTIME": null
+      },
+      "lines": {
+        "prestige": null,
+        "level": null,
+        "trials": null,
+        "reagents": null,
+        "deaths": null,
+        "playtime": null
+      },
+      "showMore": null,
+      "emptyMessage": null,
+      "notRecorded": null,
+      "recordingOff": null,
+      "openSettings": null,
+      "loadErrorTitle": null,
+      "loadErrorMessage": null
     }
   },
   "profileSearch": {
@@ -1408,7 +1533,9 @@
       "discord_desc": "登录，以便我们查看你的 Discord 已关联的平台。",
       "profile_desc": "选择你的游戏档案，或通过好友代码验证。",
       "done": "完成",
-      "done_desc": "你的统计数据、徽章和设置已就绪。"
+      "done_desc": "你的统计数据、徽章和设置已就绪。",
+      "login_title": "登录",
+      "login_desc": "使用 Discord、邮箱地址或通行密钥登录。"
     },
     "verification": {
       "method_title": "你想如何关联你的个人资料？",
@@ -1478,7 +1605,14 @@
         "instruction_3": "再次从好友列表中移除 {bot}，并保持此页面打开。机器人被移除后，我们会立即关联你的个人资料。",
         "removal_hint": "仅接受请求并不会关联个人资料，移除机器人才是证明档案属于你的方式。如果你拒绝了该请求，请取消并重新开始。"
       }
-    }
+    },
+    "email": {
+      "login": "使用邮箱或通行密钥登录",
+      "account": "邮箱账号",
+      "error_getting_url": "无法获取登录链接",
+      "denied": "登录已取消"
+    },
+    "step_1_email_hint": "使用邮箱登录？那么你需要在游戏中通过好友请求来验证你的个人资料。"
   },
   "settings": {
     "title": "设置",
@@ -1529,7 +1663,9 @@
       "badges": "徽章",
       "badgesHint": "你收集的徽章显示在名字下方。",
       "lastLogin": "上次登录",
-      "lastLoginHint": "确切日期、大致时间段或留空。"
+      "lastLoginHint": "确切日期、大致时间段或留空。",
+      "progressHistory": null,
+      "progressHistoryHint": null
     },
     "lastLoginToggle": {
       "exact": "精确",
@@ -1559,6 +1695,10 @@
     },
     "processProfile": {
       "description": "当您的个人资料被隐藏时，您可以阻止爬虫更新数据。您的统计资料将被冻结直到您重新开启。"
+    },
+    "progressHistory": {
+      "title": null,
+      "description": null
     },
     "appearance": {
       "description": "自定义他人看到的个人资料外观。"
@@ -1651,11 +1791,17 @@
       "reauthMismatch": "你使用了其他 Discord 账号登录。你的个人资料数据未被删除。请使用与此个人资料关联的 Discord 账号登录。",
       "reauthCancelled": "Discord 登录已取消。你的个人资料数据未被删除。",
       "noProfile": "您的账号已不再关联任何游戏档案，因此没有可删除的档案数据。",
-      "error": "删除个人资料数据失败"
+      "error": "删除个人资料数据失败",
+      "emailReauthFailed": "无法确认你的登录。你的个人资料数据未被删除，请重试。",
+      "emailReauthMismatch": "你使用了其他邮箱登录。你的个人资料数据未被删除。请使用此账号的邮箱登录。",
+      "emailReauthCancelled": "登录已取消。你的个人资料数据未被删除。"
     },
     "reauth": {
       "hint": "为确认，请再次使用您的 Discord 账号登录。",
-      "continueWithDiscord": "使用 Discord 继续"
+      "continueWithDiscord": "使用 Discord 继续",
+      "hintEmail": "为确认，请再次使用你的邮箱登录。",
+      "hintAny": "为确认，请再次通过 Discord 或邮箱登录。",
+      "continueWithEmail": "使用邮箱继续"
     },
     "accountData": {
       "sectionTitle": "您的数据",
@@ -1690,6 +1836,7 @@
           "tasks": "任务",
           "badges": "徽章",
           "ownedCosmeticItemIds": "已拥有的外观物品",
+          "progressHistory": null,
           "recentTrials": "近期试验",
           "joinedEvents": "已加入的活动",
           "verifications": "验证记录",
@@ -1726,11 +1873,45 @@
       "reauthCancelled": "Discord 登录已取消。你的个人资料数据未被删除。",
       "error": "无法删除你的账户",
       "loadError": "无法加载你的账户。请重试。",
-      "staffBlocked": "员工账号无法在此删除。请先让管理员移除你的员工角色。"
+      "staffBlocked": "员工账号无法在此删除。请先让管理员移除你的员工角色。",
+      "deleteEmailLoginItem": "你的邮箱登录，包括邮箱地址、密码、通行密钥和双重验证设置",
+      "emailReauthFailed": "无法确认你的登录。你的账号未被删除，请重试。",
+      "emailReauthMismatch": "你使用了其他邮箱登录。你的账号未被删除。请使用此账号的邮箱登录。",
+      "emailReauthCancelled": "登录已取消。你的账号未被删除。"
     },
     "accountSection": {
       "title": "账号与数据",
       "description": "下载你的数据副本，或删除你的网站账号。"
+    },
+    "loginMethods": {
+      "title": "登录方式",
+      "description": "可以通过 Discord、邮箱和通行密钥登录，也可以两者都用。至少需要保留一种已连接的登录方式。",
+      "discord": "Discord",
+      "email": "邮箱和通行密钥",
+      "emailHint": "无需 Discord，使用邮箱地址加密码或通行密钥登录。",
+      "emailLinked": "已连接。密码、通行密钥和双重验证在我们的登录页面上管理。",
+      "notLinked": "未连接",
+      "connect": "连接",
+      "remove": "移除",
+      "manage": "管理密码、双重验证和通行密钥",
+      "signedIn": "你已登录此账号。",
+      "removed": "登录方式已移除。",
+      "cancelled": "登录已取消，未做任何更改。",
+      "linkedDiscord": "Discord 已连接到你的账号。",
+      "linkedEmail": "邮箱登录已连接到你的账号。",
+      "removeDiscordTitle": "移除 Discord 登录？",
+      "removeDiscordText": "你将无法再通过 Discord 登录，也无法再通过 Discord 连接绑定个人资料。你可以随时重新连接 Discord。",
+      "removeEmailTitle": "移除邮箱登录？",
+      "removeEmailText": "你的邮箱登录及其密码、通行密钥和双重验证设置将被删除。你将无法再使用它登录。",
+      "errors": {
+        "INVALID_REDIRECT_URI": "出了点问题，请重试。",
+        "AUTH_FAILED": "无法确认登录，请重试。",
+        "LOGIN_NOT_FRESH": "为了你的安全，请先重新登录，然后在 10 分钟内连接新的登录方式。",
+        "IDENTITY_ALREADY_LINKED": "此登录方式已属于另一个 Outlast Trials Stats 账号。账号无法合并：请用它登录并在那里移除它或删除该账号，或者使用其他登录方式。",
+        "LAST_LOGIN_METHOD": "无法移除你唯一的登录方式。",
+        "IDP_UNAVAILABLE": "我们的登录服务暂时不可用，请稍后再试。",
+        "generic": "出了点问题，请重试。"
+      }
     }
   },
   "profileDeletionRequest": {
@@ -1755,6 +1936,11 @@
         "title": "在设置中删除你的个人资料",
         "desc": "你的个人资料已关联，你可以自行删除。在“设置”→“账户”中，选择“删除所有个人资料数据”。",
         "button": "打开账户设置"
+      },
+      "signedOutAny": {
+        "title": "自行删除",
+        "desc": "登录并通过好友代码验证你的个人资料。之后你可以在设置中自行删除。删除将在 7 天后执行，在此之前可以取消。",
+        "button": "登录"
       }
     },
     "form": {
@@ -2050,6 +2236,7 @@
       "deadlock_march_2026": "死锁",
       "deadly_prime_2026": "致命特等资产",
       "deepburn": "深度灼烧",
+      "escape2": null,
       "exitrush_may2025": "急速退出",
       "flashback_2024": "闪回 2024",
       "flashback_2025": "闪回 2025",
@@ -2107,6 +2294,7 @@
     },
     "countdown": {
       "title": "距离 {target}",
+      "total": null,
       "remaining": "还需提取的逃脱情报",
       "etaLabel": "预计",
       "progress": "已完成 {percent}",
@@ -2159,6 +2347,7 @@
     "stats": {
       "updated": "最后更新",
       "ended": "结束于",
+      "endsIn": null,
       "phases": "已达成的阶段",
       "phasesValue": "{reached} / {total}"
     },
@@ -2181,7 +2370,12 @@
       "title": "进度",
       "subtitle": "社区总量的增长情况，并标注了每个阶段。",
       "aria": "社区总量从 {from} 上升到 {to}",
-      "reached": "已达成 {phase}"
+      "reached": "已达成 {phase}",
+      "estimate": null,
+      "expected": null,
+      "fullscreen": null,
+      "exitFullscreen": null,
+      "resetZoom": null
     },
     "status": {
       "live": "正在进行",
@@ -2191,6 +2385,10 @@
       "endedOn": "已于 {date} 结束"
     },
     "events": {
+      "winter_kills_2026": {
+        "name": null,
+        "description": null
+      },
       "extract_escape_plan": {
         "name": "逃离设施",
         "description": "帮助阿米莉亚。在试炼中尽可能多地寻找逃脱情报，并将其带出、留在物品栏中。达成社区里程碑，让逃脱成为可能。",
@@ -2228,6 +2426,109 @@
       "eta": "按当前速度 {amount}",
       "steps": "已达成里程碑",
       "beforeTracking": "在开始追踪前已达成"
+    },
+    "overlay": {
+      "link": null,
+      "title": null,
+      "subtitle": null,
+      "editLink": null,
+      "editLinkHint": null,
+      "editLinkInvalid": null,
+      "editLinkLoad": null,
+      "editLinkLoaded": null,
+      "settings": null,
+      "resetAll": null,
+      "endedNotice": null,
+      "otherNotice": null,
+      "toCurrent": null,
+      "sections": {
+        "layout": null,
+        "colors": null,
+        "content": null,
+        "display": null,
+        "behavior": null
+      },
+      "layout": null,
+      "layouts": {
+        "bar": null,
+        "compact": null,
+        "card": null,
+        "alert": null
+      },
+      "alertHint": null,
+      "look": null,
+      "looks": {
+        "event": null,
+        "ink": null,
+        "clear": null,
+        "dossier": null
+      },
+      "accent": null,
+      "presets": null,
+      "hexInvalid": null,
+      "reset": null,
+      "resetNamed": null,
+      "text": null,
+      "bg": null,
+      "opacity": null,
+      "parts": {
+        "eta": null,
+        "rate": null,
+        "phases": null
+      },
+      "scene": null,
+      "smooth": null,
+      "follow": null,
+      "customTitle": null,
+      "target": null,
+      "targetNext": null,
+      "value": null,
+      "values": {
+        "total": null,
+        "remaining": null,
+        "percent": null
+      },
+      "valueLabels": {
+        "remaining": null,
+        "percent": null
+      },
+      "toPhase": null,
+      "meter": null,
+      "countdown": null,
+      "ticker": null,
+      "scale": null,
+      "hold": null,
+      "seconds": null,
+      "compactNumbers": null,
+      "motion": null,
+      "liveOnly": null,
+      "liveOnlyHint": null,
+      "language": null,
+      "languageHint": null,
+      "endsIn": null,
+      "startsIn": null,
+      "preview": null,
+      "backdrop": null,
+      "backdrops": {
+        "checker": null,
+        "dark": null,
+        "light": null
+      },
+      "playAlert": null,
+      "openTab": null,
+      "obs": null,
+      "obsHint": null,
+      "embed": null,
+      "embedHint": null,
+      "copy": null,
+      "copied": null,
+      "copyFailed": null,
+      "copyUrl": null,
+      "copyEmbed": null,
+      "copyCss": null,
+      "css": null,
+      "cssHint": null,
+      "counter": null
     }
   },
   "notifications": {
@@ -2709,6 +3010,786 @@
         "hottestTake": "你最独到的观点：你把 {name} 评为 {mine}，而社区认为是 {community}。",
         "noTake": "没有独到观点。你的想法与其他试剂完全一致。",
         "notFiled": "你没有为此类别提交档案。"
+      }
+    }
+  },
+  "reporting": {
+    "q4": {
+      "shell": {
+        "title": null,
+        "fileRef": null,
+        "back": null,
+        "caseFile": null,
+        "index": null,
+        "jumpTo": null,
+        "fieldSample": null
+      },
+      "chapters": {
+        "cover": {
+          "label": null,
+          "summary": null
+        },
+        "foreword": {
+          "label": null,
+          "summary": null
+        },
+        "chronology": {
+          "label": null,
+          "summary": null
+        },
+        "intake": {
+          "label": null,
+          "summary": null
+        },
+        "output": {
+          "label": null,
+          "summary": null
+        },
+        "advancement": {
+          "label": null,
+          "summary": null
+        },
+        "trials": {
+          "label": null,
+          "summary": null
+        },
+        "records": {
+          "label": null,
+          "summary": null
+        },
+        "escalation": {
+          "label": null,
+          "summary": null
+        },
+        "behaviour": {
+          "label": null,
+          "summary": null
+        },
+        "wardrobe": {
+          "label": null,
+          "summary": null
+        },
+        "fieldSample": {
+          "label": null,
+          "summary": null
+        },
+        "evaluation": {
+          "label": null,
+          "summary": null
+        },
+        "subjectFile": {
+          "label": null,
+          "summary": null
+        },
+        "closing": {
+          "label": null,
+          "summary": null
+        }
+      },
+      "you": {
+        "title": null,
+        "you": null,
+        "top": null,
+        "median": null,
+        "community": null,
+        "profile": null,
+        "pickProfile": null,
+        "todayVsCommunity": null
+      },
+      "states": {
+        "guest": {
+          "title": null,
+          "text": null,
+          "action": null
+        },
+        "noProfile": {
+          "title": null,
+          "text": null,
+          "action": null
+        },
+        "noData": {
+          "title": null,
+          "text": null
+        },
+        "loading": {
+          "title": null
+        }
+      },
+      "archetypes": {
+        "survivor": {
+          "title": null,
+          "text": null
+        },
+        "teamPlayer": {
+          "title": null,
+          "text": null
+        },
+        "combatant": {
+          "title": null,
+          "text": null
+        },
+        "explorer": {
+          "title": null,
+          "text": null
+        },
+        "veteran": {
+          "title": null,
+          "text": null
+        }
+      },
+      "behaviour": {
+        "empty": null,
+        "sheet": {
+          "title": null,
+          "subtitle": null,
+          "perHour": null,
+          "total": null,
+          "scale": null
+        },
+        "columns": {
+          "coop": null,
+          "combat": null,
+          "consumption": null
+        },
+        "states": {
+          "title": null,
+          "hours": null,
+          "note": null
+        },
+        "recreation": {
+          "title": null,
+          "text": null,
+          "wins": null,
+          "losses": null,
+          "winRate": null,
+          "chessNote": null
+        },
+        "oddities": {
+          "title": null,
+          "collectEvidence": null,
+          "unlockContainer": null,
+          "collectItem": null,
+          "extractedIntel": null,
+          "doors": null,
+          "crouch": null,
+          "revives": null
+        },
+        "actions": {
+          "revivedWithDeath": null,
+          "revivedWithoutDeath": null,
+          "revivedOrHelpFriend": null,
+          "performCoopMoves": null,
+          "helpTeammatesByKickingEnemies": null,
+          "headshotsEnemie": null,
+          "hitEnemiesByThrowable": null,
+          "distractEnemiesByThrowable": null,
+          "hideInSpot": null,
+          "disarmDoorTrap": null,
+          "breakLockedDoors": null,
+          "knockedDown": null,
+          "lostHealthPoints": null,
+          "useAdrenaline": null,
+          "useBatteryBooster": null,
+          "useLargeBattery": null,
+          "useSmallBattery": null,
+          "useLargeMedicine": null,
+          "useSmallMedicine": null,
+          "useAntidote": null,
+          "useRig": null,
+          "useRigRecharges": null
+        },
+        "archetype": {
+          "title": null,
+          "legend": null,
+          "scores": null
+        },
+        "you": {
+          "notEnoughHours": null,
+          "noteTitle": null,
+          "allRates": null,
+          "notes": {
+            "more": null,
+            "less": null,
+            "never": null,
+            "typical": null
+          }
+        }
+      },
+      "wardrobe": {
+        "empty": null,
+        "unknown": null,
+        "unidentified": null,
+        "shelf": {
+          "title": null,
+          "text": null,
+          "ownerShare": null
+        },
+        "mix": {
+          "title": null,
+          "obtain": null,
+          "note": null
+        },
+        "equipped": {
+          "title": null,
+          "type": null,
+          "count": null,
+          "empty": null
+        },
+        "rarest": {
+          "title": null,
+          "text": null,
+          "owners": null
+        },
+        "board": {
+          "title": null,
+          "current": null,
+          "q1": null,
+          "rigs": null,
+          "amps": null,
+          "then": null,
+          "thenRank": null,
+          "newEntry": null,
+          "ampsNote": null
+        },
+        "packs": {
+          "title": null,
+          "holders": null
+        },
+        "treasury": {
+          "title": null,
+          "text": null,
+          "murkoffCoins": null,
+          "stamps": null,
+          "vouchers": null,
+          "releaseTokens": null,
+          "eventToken": null,
+          "q1": null
+        },
+        "you": {
+          "owned": null,
+          "rarest": null,
+          "rarestEmpty": null,
+          "share": null,
+          "rig": null,
+          "rigShare": null,
+          "rigNone": null
+        }
+      },
+      "chronology": {
+        "chart": {
+          "title": null,
+          "trackingSince": null,
+          "empty": null,
+          "firstSeen": null,
+          "websiteUsers": null,
+          "suppressed": null,
+          "q1Marker": null,
+          "caveatFirstSeen": null,
+          "caveatAccounts": null,
+          "caveatSmall": null
+        },
+        "you": {
+          "stamp": null,
+          "linked": null,
+          "era": null,
+          "onFile": null,
+          "days": null,
+          "recordsBegin": null,
+          "note": null
+        }
+      },
+      "intake": {
+        "ofProfiles": null,
+        "empty": null,
+        "unknown": null,
+        "ledger": {
+          "profiles": null,
+          "withStats": null,
+          "afterQ1": null
+        },
+        "platforms": {
+          "title": null,
+          "caption": null
+        },
+        "veterans": {
+          "title": null,
+          "closedBeta": null,
+          "earlyAccess": null,
+          "caption": null
+        },
+        "you": {
+          "title": null,
+          "subject": null,
+          "platform": null,
+          "platformShare": null,
+          "linked": null,
+          "linkedCount": null,
+          "clearance": null,
+          "noClearance": null
+        }
+      },
+      "escalation": {
+        "ladderTitle": null,
+        "ladderNote": null,
+        "fewer": null,
+        "emptyLadder": null,
+        "hours": null,
+        "completedTitle": null,
+        "completedAxis": null,
+        "completedTooltip": null,
+        "previousTitle": null,
+        "previousText": null,
+        "superseded": null,
+        "v1Tooltip": null,
+        "invasionTitle": null,
+        "reagents": null,
+        "imposters": null,
+        "matches": null,
+        "won": null,
+        "lost": null,
+        "winRate": null,
+        "seasonTitle": null,
+        "seasonNote": null,
+        "gradeXpMedian": null,
+        "you": {
+          "floor": null,
+          "floorValue": null,
+          "noFloor": null,
+          "floorStrip": null,
+          "role": null,
+          "roleValue": null,
+          "noMatches": null,
+          "winRateStrip": null,
+          "fewMatches": null,
+          "rank": null,
+          "noRank": null
+        }
+      },
+      "fieldSample": {
+        "stamp": null,
+        "empty": null,
+        "heatmapTitle": null,
+        "heatmapNote": null,
+        "heatmapTooltip": null,
+        "fewer": null,
+        "more": null,
+        "teamTitle": null,
+        "teamNote": null,
+        "solo": null,
+        "squad": null,
+        "succeeded": null,
+        "variatorsTitle": null,
+        "variatorsNote": null,
+        "variatorRuns": null,
+        "showAll": null,
+        "showLess": null,
+        "deadliestTitle": null,
+        "deadliestNote": null,
+        "rank": null,
+        "meanDeaths": null,
+        "runs": null,
+        "you": {
+          "team": null,
+          "success": null,
+          "communityAtSize": null,
+          "variator": null,
+          "noVariator": null,
+          "variatorRuns": null,
+          "basis": null,
+          "exclusionNote": null
+        }
+      },
+      "evaluation": {
+        "provisional": null,
+        "retry": null,
+        "tabs": null,
+        "envelope": null,
+        "ledger": {
+          "votersLabel": null,
+          "shareLabel": null,
+          "duelsLabel": null,
+          "sentence": null,
+          "ballotsTitle": null,
+          "dropOff": null
+        },
+        "extremes": {
+          "title": null,
+          "favourite": null,
+          "disposal": null
+        },
+        "folder": {
+          "ballots": null,
+          "duels": null
+        },
+        "view": {
+          "label": null,
+          "difference": null
+        },
+        "board": {
+          "open": null,
+          "differenceHint": null,
+          "unplaced": null
+        },
+        "card": {
+          "votes": null,
+          "record": null,
+          "noDuels": null,
+          "community": null,
+          "fewVotes": null,
+          "higher": null,
+          "lower": null,
+          "same": null,
+          "notStamped": null,
+          "differenceTip": null
+        },
+        "trays": {
+          "fewVotes": {
+            "title": null,
+            "text": null
+          }
+        },
+        "findings": {
+          "title": null,
+          "disposal": null,
+          "polarised": null,
+          "polarisedDetail": null,
+          "unanimous": null,
+          "unanimousDetail": null,
+          "duelDetail": null,
+          "footnote": null
+        },
+        "dialog": {
+          "close": null,
+          "score": null,
+          "votes": null,
+          "coverage": null,
+          "distribution": null,
+          "duels": null,
+          "record": null,
+          "noDuels": null
+        },
+        "dossier": {
+          "coverage": null,
+          "filed": null,
+          "notFiled": null,
+          "agreement": null,
+          "compare": null,
+          "noDifferences": null,
+          "fewVotes": null,
+          "detailTitle": null,
+          "above": {
+            "title": null
+          },
+          "below": {
+            "title": null
+          },
+          "company": {
+            "title": null,
+            "entry": null,
+            "none": null
+          },
+          "duels": {
+            "title": null,
+            "entry": null,
+            "fewVotes": null,
+            "none": null,
+            "more": null,
+            "less": null
+          },
+          "empty": {
+            "title": null,
+            "text": null,
+            "closed": null,
+            "action": null
+          }
+        }
+      },
+      "cover": {
+        "eyebrow": null,
+        "period": null,
+        "byline": null,
+        "openFile": null,
+        "viewerLabel": null
+      },
+      "foreword": {
+        "memo": {
+          "kind": null,
+          "toLabel": null,
+          "fromLabel": null,
+          "reLabel": null,
+          "dateLabel": null,
+          "to": null,
+          "from": null,
+          "re": null,
+          "declassified": null,
+          "salutation": null,
+          "intro": null,
+          "notOfficial": null,
+          "population": null,
+          "lifetime": null,
+          "trackingSince": null,
+          "queries": null,
+          "liveTag": null,
+          "live": null,
+          "sign": null
+        },
+        "method": {
+          "title": null,
+          "tracked": null,
+          "excluded": null,
+          "refresh": null,
+          "firstSeen": null,
+          "sample": null,
+          "privacy": null
+        },
+        "ledger": {
+          "title": null,
+          "profiles": null,
+          "hours": null,
+          "completed": null,
+          "releases": null
+        },
+        "you": {
+          "attached": null,
+          "redacted": null,
+          "open": null
+        }
+      },
+      "closing": {
+        "stamp": null,
+        "closedOn": null,
+        "querySet": null,
+        "atCommit": null,
+        "thanksTitle": null,
+        "thanksTranslators": null,
+        "thanksContributors": null,
+        "thanksSubjects": null,
+        "nextReview": null,
+        "allReports": null,
+        "backToCover": null
+      },
+      "output": {
+        "ledgerTitle": null,
+        "totals": {
+          "completedTrials": null,
+          "failedTrials": null,
+          "deaths": null,
+          "reagentReleases": null,
+          "trialsInHours": null,
+          "distanceTraveled": null
+        },
+        "distanceNote": null,
+        "ratios": {
+          "failureRatio": null,
+          "failureRatioHint": null,
+          "deathsPerCompletion": null,
+          "deathsPerCompletionHint": null,
+          "noDamageShare": null,
+          "noDamageShareHint": null
+        },
+        "strips": {
+          "title": null,
+          "caption": null,
+          "trialsInHours": null,
+          "completedTrials": null,
+          "reagentReleases": null,
+          "deathsPerTrial": null,
+          "failureRatio": null
+        },
+        "you": {
+          "intro": null,
+          "rank": null,
+          "unranked": null
+        }
+      },
+      "advancement": {
+        "ring": {
+          "label": null,
+          "guest": null
+        },
+        "prestigeMean": null,
+        "prestigeZero": null,
+        "mean": null,
+        "empty": null,
+        "readoutHint": null,
+        "histogramHint": null,
+        "suppressed": null,
+        "you": {
+          "prestige": null,
+          "rank": null
+        },
+        "totalLevel": {
+          "title": null,
+          "axis": null,
+          "readout": null,
+          "tailReadout": null,
+          "tick": null,
+          "tail": null
+        }
+      },
+      "subjectFile": {
+        "unnamed": null,
+        "none": null,
+        "polaroid": {
+          "withheld": null
+        },
+        "stamp": {
+          "approved": null,
+          "required": null
+        },
+        "id": {
+          "subject": null,
+          "platform": null,
+          "level": null,
+          "fileNo": null
+        },
+        "ledger": {
+          "signature": null,
+          "archetype": null,
+          "trials": null,
+          "record": null,
+          "invasion": null,
+          "evaluation": null
+        },
+        "signature": {
+          "detail": null,
+          "perHour": null
+        },
+        "trials": {
+          "value": null
+        },
+        "record": {
+          "gap": null,
+          "holder": null,
+          "passed": null
+        },
+        "invasion": {
+          "season": null
+        },
+        "evaluation": {
+          "filed": null,
+          "agreement": null,
+          "hottest": null,
+          "link": null
+        },
+        "seals": {
+          "label": null
+        },
+        "stats": {
+          "trialsInHours": null,
+          "completedTrials": null,
+          "reagentReleases": null,
+          "level": null,
+          "prestigeLevel": null,
+          "badges": null,
+          "ownedItems": null,
+          "escalationTrialsHighestTrialReached": null,
+          "invasionMatches": null,
+          "invasionWinRate": null,
+          "revivedWithDeath": null,
+          "revivedWithoutDeath": null,
+          "revivedOrHelpFriend": null,
+          "performCoopMoves": null,
+          "helpTeammatesByKickingEnemies": null,
+          "headshotsEnemie": null,
+          "hitEnemiesByThrowable": null,
+          "distractEnemiesByThrowable": null,
+          "hideInSpot": null,
+          "disarmDoorTrap": null,
+          "breakLockedDoors": null,
+          "knockedDown": null,
+          "lostHealthPoints": null,
+          "useAdrenaline": null,
+          "useBatteryBooster": null,
+          "useLargeBattery": null,
+          "useSmallBattery": null,
+          "useLargeMedicine": null,
+          "useSmallMedicine": null,
+          "useAntidote": null,
+          "useRig": null,
+          "useRigRecharges": null,
+          "distanceTraveled": null,
+          "chessWins": null,
+          "noDamageDuringTrial": null,
+          "deaths": null,
+          "armWrestlingWins": null
+        }
+      },
+      "trials": {
+        "profilesWithTrials": null,
+        "sortLabel": null,
+        "sort": {
+          "completions": null,
+          "reach": null
+        },
+        "rank": null,
+        "more": null,
+        "noData": null,
+        "notYet": null,
+        "openFile": null,
+        "empty": null,
+        "dialog": {
+          "close": null,
+          "mix": null,
+          "bestTimes": null,
+          "faster": null,
+          "slower": null,
+          "n": null,
+          "empty": null,
+          "asOf": null,
+          "mine": {
+            "title": null,
+            "note": null
+          }
+        },
+        "you": {
+          "onFile": null,
+          "onFileLabel": null,
+          "mostPlayed": null,
+          "completions": null,
+          "posterBest": null,
+          "hint": null
+        }
+      },
+      "records": {
+        "lifetimeTitle": null,
+        "lifetimeNote": null,
+        "empty": null,
+        "openProfile": null,
+        "hours": null,
+        "stats": {
+          "reagentReleases": null,
+          "trialsInHours": null,
+          "completedTrials": null,
+          "chessWins": null,
+          "deaths": null,
+          "escalationTrialsHighestTrialReached": null,
+          "armWrestlingWins": null
+        },
+        "speedrunTitle": null,
+        "speedrunNote": null,
+        "speedrunEmpty": null,
+        "program": null,
+        "difficulty": null,
+        "allDifficulties": null,
+        "trial": null,
+        "time": null,
+        "holders": null,
+        "holdersMore": null,
+        "holdersCount": null,
+        "withheld": null,
+        "showAll": null,
+        "showLess": null,
+        "submissions": null,
+        "you": {
+          "closest": null,
+          "gap": null,
+          "beaten": null,
+          "ofRecord": null,
+          "rankToday": null
+        },
+        "showHolders": null,
+        "holdersFailed": null
       }
     }
   }
