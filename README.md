@@ -13,8 +13,8 @@ account on a translation platform needed and no developer skills required.
 | Locale | Language | Translated | Complete |
 | ------ | -------- | ---------- | -------- |
 | `en-US` | English (source) | 2680 / 2680 | 100% |
+| `it-IT` | Italian — Italiano | 2680 / 2680 | 100% |
 | `zh-CN` | Chinese (Simplified) — 中文 | 1932 / 2680 | 72% |
-| `it-IT` | Italian — Italiano | 1883 / 2680 | 70.2% |
 | `tr-TR` | Turkish — Türkçe | 1883 / 2680 | 70.2% |
 | `ru-RU` | Russian — Русский | 802 / 2680 | 29.9% |
 | `fr-FR` | French — Français | 738 / 2680 | 27.5% |
