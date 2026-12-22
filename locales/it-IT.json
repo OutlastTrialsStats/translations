@@ -38,8 +38,8 @@
     "STAMPS": "Sigilli",
     "EVENT_TOKENS": "Gettoni Evento",
     "EXTRACTED_INTEL": "Informazioni per la Fuga Raccolte",
-    "LARGE_GIFTS_COLLECTED": null,
-    "RECRUITS": null
+    "LARGE_GIFTS_COLLECTED": "Regali raccolti",
+    "RECRUITS": "Giocatori reclutati"
   },
   "sitebar": {
     "home": "Home",
@@ -52,7 +52,7 @@
     "dataLegal": "Informativa sulla privacy",
     "imprint": "Info Legali",
     "terms": "Condizioni d'Uso",
-    "reporting": "Segnalazione",
+    "reporting": "Resoconti",
     "explore": "Esplora",
     "menu": {
       "community": "Community",
@@ -61,8 +61,8 @@
       "newOn": "Novità su Outlast Trials Stats",
       "mapsDescription": "Mappe interattive di ogni test con spawn, chiavi e obiettivi.",
       "studioDescription": "Vesti fino a cinque Reagenti in 3D ed esporta sfondi fino a 4K.",
-      "replay": null,
-      "replayDescription": null,
+      "replay": "Replay",
+      "replayDescription": "Riguarda il tuo test in prima persona o a telecamera libera.",
       "events": "Eventi",
       "eventsDescription": "Progressi sull'evento comunitario, fasi ed eventi passati"
     }
@@ -443,9 +443,13 @@
         "keywords": "mappa mappe skin reagent studio 3d abiti editor emotes pose stanze gif sfondo 4k"
       },
       "email-login": {
-        "q": null,
-        "a": null,
-        "keywords": null
+        "q": "Posso accedere senza usare Discord?",
+        "a": [
+          "Sì. Sulla pagina di {linkPage} puoi accedere anche usando il tuo indirizzo mail e password o passkey. Puoi confermare il tuo indirizzo mail solo una volta. L'autenticazione a due fattori con un'app authenticator, codici di recupero o una security key sono facoltativi.",
+          "Senza Discord puoi collegare il tuo profilo di gioco attraverso una richiesta d'amicizia. Nelle tue {settings} sotto Account puoi connettere Discord e il tuo login con mail allo stesso account, rimuovere uno di loro e gestire la tua password, passkeys e autenticazione a due fattori.",
+          "Il tuo indirizzo mail, password e autenticazione a due fattori sono memorizzati esclusivamente sul nostro servizio d'accesso e non assieme ai tuoi dati di gioco. Gli account non possono essere uniti, perciò connetti un secondo metodo d'accesso nelle impostazioni invece di creare un secondo account."
+        ],
+        "keywords": "mail password passkey 2fa due fattori senza discord russia china login accesso registra"
       }
     }
   },
@@ -939,14 +943,14 @@
       "profileId": "ID Profilo"
     },
     "referrals": {
-      "recruitedBy": null,
-      "notRecruited": null,
-      "recruits": null,
-      "recruitCount": null,
-      "noRecruits": null,
-      "hiddenRecruits": null,
-      "onlyKnown": null,
-      "viewLeaderboard": null
+      "recruitedBy": "Reclutato da",
+      "notRecruited": "Non reclutato attraverso il programma di reclutamento.",
+      "recruits": "Reclute",
+      "recruitCount": "{count} recluta | {count} reclute",
+      "noRecruits": "Ancora nessuna recluta conosciuta.",
+      "hiddenRecruits": "{count} in più col profilo nascosto | {count} in più coi profili nascosti",
+      "onlyKnown": "Soltanto giocatori conosciuti da Outlast Trials Stats vengono contati.",
+      "viewLeaderboard": "Classifica"
     },
     "overview": {
       "aboutMe": "Su di me",
@@ -966,62 +970,62 @@
       "leaderboard": "Classifica",
       "viewInvasion": "Mostra Invasione",
       "layout": {
-        "edit": null,
-        "reset": null,
-        "saveFailed": null,
-        "choose": null,
-        "moveUp": null,
-        "moveDown": null,
-        "remove": null,
-        "empty": null,
-        "search": null,
-        "apply": null,
-        "pickerHint": null,
-        "nothingToPick": null,
-        "pickKpis": null,
-        "completions": null,
+        "edit": "Personalizza vista",
+        "reset": "Reimposta a default",
+        "saveFailed": "La vista non è stata salvata. Riprova.",
+        "choose": "Seleziona cosa mostrare",
+        "moveUp": "Sposta su",
+        "moveDown": "Sposta giù",
+        "remove": "Rimuovi",
+        "empty": "Niente da mostrare per ora.",
+        "search": "Cerca",
+        "apply": "Applica",
+        "pickerHint": "Scegline fino a massimo {max}. L'ordine mostrato qui è lo stesso del tuo profilo.",
+        "nothingToPick": "Nulla da scegliere per ora.",
+        "pickKpis": "Seleziona figure chiave",
+        "completions": "{n} completamenti",
         "pick": {
-          "badges": null,
-          "cosmetics": null,
-          "trials": null
+          "badges": "Seleziona encomi",
+          "cosmetics": "Seleziona accessori",
+          "trials": "Seleziona test (senza scelta verranno mostrati solo i più giocati)"
         },
         "parts": {
-          "OUTFIT": null,
-          "LOADOUT": null,
-          "IMPOSTER_LOADOUT": null,
-          "EMOTES": null
+          "OUTFIT": "Aspetto",
+          "LOADOUT": "Equipaggiamento Reagente",
+          "IMPOSTER_LOADOUT": "Equipaggiamento Impostore",
+          "EMOTES": "Pose"
         },
         "widgets": {
-          "invasion": null,
-          "badges": null,
-          "cosmetics": null,
-          "bestTimes": null,
-          "topRankings": null,
-          "progressChart": null,
-          "equippedReagent": null,
-          "collection": null,
-          "reagentModel": null,
-          "referrals": null
+          "invasion": "Stagione Invasione",
+          "badges": "Mostra degli Encomi",
+          "cosmetics": "Mostra degli Accessori",
+          "bestTimes": "Tempi migliori",
+          "topRankings": "Piazzamenti migliori",
+          "progressChart": "Progressi",
+          "equippedReagent": "Reagente Equipaggiato",
+          "collection": "Collezione",
+          "reagentModel": "Reagente 3D",
+          "referrals": "Referenze"
         },
-        "width": null,
-        "spanValue": null,
-        "viewCollection": null,
-        "viewHistory": null,
-        "viewReagent": null,
-        "viewReferrals": null,
-        "palette": null,
-        "paletteEmpty": null,
-        "add": null,
-        "collectionCount": null,
-        "cell": null,
-        "moved": null
+        "width": "Larghezza carta",
+        "spanValue": "{span} di {total} colonne",
+        "viewCollection": "Mostra collezione",
+        "viewHistory": "Mostra storico",
+        "viewReagent": "Mostra Reagente",
+        "viewReferrals": "Mostra referenze",
+        "palette": "Elementi",
+        "paletteEmpty": "Ogni elemento è sul tuo profilo. Sposta una carta qui o usa il bidone per rimuoverlo.",
+        "add": "Aggiungi {title}",
+        "collectionCount": "{owned} di {total} accessori",
+        "cell": "{title}, carta {position} di {total}",
+        "moved": "{title} spostata alla posizione {position} di {total}"
       }
     },
     "nav": {
       "reagent": "Reagente",
       "collection": "Raccolta",
       "owned": "Posseduto",
-      "referrals": null
+      "referrals": "Referenze"
     },
     "sections": {
       "statsGeneral": "Generale"
@@ -1066,13 +1070,13 @@
       "overview": "Sommario",
       "stats": "Statistiche",
       "invasion": "Invasione",
-      "versus": null,
+      "versus": "Scontro",
       "trials": "Test",
       "lobbyGames": "Minigiochi",
       "currency": "Valuta",
       "lastTrials": "Test Recenti",
       "inventory": "Inventario",
-      "history": null
+      "history": "Storico"
     },
     "moreTabs": {
       "completedTrials": "Test Completati",
@@ -1163,7 +1167,7 @@
       "escalationPlayTime": "Intensificazioni Giocate",
       "escalationTrialsCompleted": "Test Completati in Intensificazione",
       "escalationPrevious": "Previous",
-      "escalationLegacy": null,
+      "escalationLegacy": "Legacy",
       "escalationV1Peak": "Picco Intensificazione",
       "escalationV1PlayTime": "Intensificazioni Giocate",
       "escalationV1Attempts": "Tentativi Intensificazione",
@@ -1302,14 +1306,14 @@
       "seasonReagentMatches": "Partite Giocate da Reagente",
       "seasonReagentWonMatches": "Partite Vinte da Reagente",
       "seasonReagentLostMatches": "Partite Perse da Reagente",
-      "huntMatches": null,
+      "huntMatches": "Partite di CACCIA Giocate",
       "seasonRank": "Classifica Stagione {season}",
       "totalPoints": "Punteggio Totale",
       "noSeasonData": "Nessun dato sulla Stagione {season}"
     },
     "hunt": {
-      "title": null,
-      "matchesPlayed": null
+      "title": "CACCIA",
+      "matchesPlayed": "Partite Giocate"
     },
     "tasks": {
       "title": "Attività",
@@ -1321,48 +1325,48 @@
       "loadErrorMessage": "Non siamo riusciti a recuperare i dati sulle attività di questo giocatore. Riprova più tardi."
     },
     "history": {
-      "chartTitle": null,
-      "timelineTitle": null,
-      "metricLabel": null,
-      "rangeLabel": null,
-      "chartEmpty": null,
+      "chartTitle": "Progressi",
+      "timelineTitle": "Timeline",
+      "metricLabel": "Valore",
+      "rangeLabel": "Periodo di tempo",
+      "chartEmpty": "Nessuna registrazione con questo valore per ora.",
       "metrics": {
-        "trials": null,
-        "reagents": null,
-        "deaths": null,
-        "playtime": null,
-        "level": null
+        "trials": "Test",
+        "reagents": "Reagenti",
+        "deaths": "Morti",
+        "playtime": "Tempo di Gioco",
+        "level": "Livello"
       },
       "ranges": {
-        "7d": null,
-        "30d": null,
-        "90d": null,
-        "all": null
+        "7d": "7 giorni",
+        "30d": "30 giorni",
+        "90d": "90 giorni",
+        "all": "Tutti"
       },
       "stats": {
-        "LEVEL": null,
-        "PRESTIGE": null,
-        "REAGENTS_RELEASED": null,
-        "COMPLETED_TRIALS": null,
-        "FAILED_TRIALS": null,
-        "DEATHS": null,
-        "TRIAL_PLAYTIME": null
+        "LEVEL": "Livello",
+        "PRESTIGE": "Prestigio",
+        "REAGENTS_RELEASED": "Reagenti rilasciati",
+        "COMPLETED_TRIALS": "Test completati",
+        "FAILED_TRIALS": "Test falliti",
+        "DEATHS": "Morti",
+        "TRIAL_PLAYTIME": "Tempo di gioco nei test"
       },
       "lines": {
-        "prestige": null,
-        "level": null,
-        "trials": null,
-        "reagents": null,
-        "deaths": null,
-        "playtime": null
+        "prestige": "Prestigio {from} → {to}",
+        "level": "Livello {from} → {to}",
+        "trials": "{played} test giocato ({completed} completati, {failed} falliti) | {played} test giocati ({completed} completati, {failed} falliti)",
+        "reagents": "+{count} reagente rilasciato | +{count} reagenti rilasciati",
+        "deaths": "+{count} morte | +{count} morti",
+        "playtime": "+{hours} h nei test"
       },
-      "showMore": null,
-      "emptyMessage": null,
-      "notRecorded": null,
-      "recordingOff": null,
-      "openSettings": null,
-      "loadErrorTitle": null,
-      "loadErrorMessage": null
+      "showMore": "Mostra altro",
+      "emptyMessage": "I progressi vengono registrati. I primi risultati compaiono al prossimo aggiornamento del profilo.",
+      "notRecorded": "Nessun progresso nello storico di questo profilo. Lo storico registra risultati unicamente per i profili collegati che hanno l'opzione attiva.",
+      "recordingOff": "La registrazione è spenta. Gli altri non vedono questa finestra e i nuovi progressi non saranno aggiunti.",
+      "openSettings": "Impostazioni",
+      "loadErrorTitle": "Storico non disponibile",
+      "loadErrorMessage": "Lo storico progressi non è stato caricato. Riprova più tardi."
     }
   },
   "profileSearch": {
@@ -1530,8 +1534,8 @@
       "profile_desc": "Scegli il tuo profilo di gioco o verificalo con il tuo codice amico.",
       "done": "Fatto",
       "done_desc": "Le tue statistiche, encomi e impostazioni sono pronti.",
-      "login_title": null,
-      "login_desc": null
+      "login_title": "Accedi",
+      "login_desc": "Accedi con Discord, con la tua mail o una passkey."
     },
     "verification": {
       "method_title": "Come vuoi collegare il tuo profilo?",
@@ -1603,12 +1607,12 @@
       }
     },
     "email": {
-      "login": null,
-      "account": null,
-      "error_getting_url": null,
-      "denied": null
+      "login": "Accedi con email o passkey",
+      "account": "Account Email",
+      "error_getting_url": "Impossibile recuperare l'URL d'accesso",
+      "denied": "L'accesso è stato annullato"
     },
-    "step_1_email_hint": null
+    "step_1_email_hint": "Vuoi accedere con l'email? Potrai verificare il tuo profilo con una richiesta d'amicizia in gioco."
   },
   "settings": {
     "title": "Impostazioni",
@@ -1660,8 +1664,8 @@
       "badgesHint": "Gli encomi che hai collezionato sotto il tuo nome.",
       "lastLogin": "Ultimo accesso",
       "lastLoginHint": "La data esatta, un'approssimazione o nulla.",
-      "progressHistory": null,
-      "progressHistoryHint": null
+      "progressHistory": "Storico progressi",
+      "progressHistoryHint": "La finestra Storico con il grafico e la timeline dei tuoi progressi."
     },
     "lastLoginToggle": {
       "exact": "Exact",
@@ -1693,8 +1697,8 @@
       "description": "Mentre il tuo profilo è nascosto, puoi fermarne la raccolta e l'aggiornamento dei dati. Le statistiche rimarranno congelate finché non ne riattiverai l'elaborazione."
     },
     "progressHistory": {
-      "title": null,
-      "description": null
+      "title": "Storico progressi",
+      "description": "Registra come livello, prestigio, test, reagenti rilasciati, morti e tempo di gioco di questo profilo collegato cambiano nel corso del tempo. Spegnendolo si bloccherà la registrazione mantenendo solo il materiale raccolto fin'ora; scollegando il profilo lo si elimina."
     },
     "appearance": {
       "description": "Personalizza come il tuo profilo appare agli altri."
@@ -1788,16 +1792,16 @@
       "reauthCancelled": "L'accesso a Discord è stato annullato. I dati del tuo profilo non sono stati eliminati.",
       "noProfile": "Nessun profilo di gioco è più collegato al tuo account, perciò non ci sono dati profilo da eliminare.",
       "error": "Impossibile eliminare i dati del profilo",
-      "emailReauthFailed": null,
-      "emailReauthMismatch": null,
-      "emailReauthCancelled": null
+      "emailReauthFailed": "Non siamo riusciti a confermare il tuo accesso. I dati del tuo profilo non sono stati eliminati, per favore riprova.",
+      "emailReauthMismatch": "Hai eseguito l'accesso con un'email diversa. I dati del tuo profilo non sono stati eliminati. Accedi con l'email di questo account.",
+      "emailReauthCancelled": "L'accesso è stato annullato. I dati del tuo profilo non sono stati eliminati."
     },
     "reauth": {
       "hint": "Per confermare, accedi nuovamente col tuo account Discord.",
       "continueWithDiscord": "Continua con Discord",
-      "hintEmail": null,
-      "hintAny": null,
-      "continueWithEmail": null
+      "hintEmail": "Per confermare, accedi nuovamente con la tua email.",
+      "hintAny": "Per confermare, accedi nuovamente col tuo account Discord o con la tua email.",
+      "continueWithEmail": "Continua con l'email"
     },
     "accountData": {
       "sectionTitle": "I Tuoi Dati",
@@ -1832,7 +1836,7 @@
           "tasks": "Attività",
           "badges": "Encomi",
           "ownedCosmeticItemIds": "Accessori posseduti",
-          "progressHistory": null,
+          "progressHistory": "Storico progressi",
           "recentTrials": "Test recenti",
           "joinedEvents": "Eventi partecipati",
           "verifications": "Verifiche",
@@ -1870,43 +1874,43 @@
       "error": "Eliminazione account fallita",
       "loadError": "Non siamo riusciti a caricare il tuo account. Riprova.",
       "staffBlocked": "Gli account dello staff non possono essere cancellati da qui. Prima chiedi ad un admin di rimuovere il tuo ruolo da staff.",
-      "deleteEmailLoginItem": null,
-      "emailReauthFailed": null,
-      "emailReauthMismatch": null,
-      "emailReauthCancelled": null
+      "deleteEmailLoginItem": "Il tuo accesso email con indirizzo, password, passkeys e impostazioni per autenticazione a due fattori",
+      "emailReauthFailed": "Non siamo riusciti a confermare il tuo accesso. Il tuo account non è stato eliminato, per favore riprova.",
+      "emailReauthMismatch": "Hai eseguito l'accesso con un'email diversa. Il tuo account non è stato eliminato. Accedi con la stessa email di questo account.",
+      "emailReauthCancelled": "L'accesso è stato annullato. Il tuo account non è stato eliminato."
     },
     "accountSection": {
       "title": "Account & Dati",
       "description": "Scarica una copia dei tuoi dati o cancella il tuo profilo sul sito."
     },
     "loginMethods": {
-      "title": null,
-      "description": null,
-      "discord": null,
-      "email": null,
-      "emailHint": null,
-      "emailLinked": null,
-      "notLinked": null,
-      "connect": null,
-      "remove": null,
-      "manage": null,
-      "signedIn": null,
-      "removed": null,
-      "cancelled": null,
-      "linkedDiscord": null,
-      "linkedEmail": null,
-      "removeDiscordTitle": null,
-      "removeDiscordText": null,
-      "removeEmailTitle": null,
-      "removeEmailText": null,
+      "title": "Metodi d'accesso",
+      "description": "Accedi con Discord, col tuo indirizzo email e una passkey, o entrambi. Almeno uno di questi metodi va usato.",
+      "discord": "Discord",
+      "email": "Email e passkey",
+      "emailHint": "Accedi col tuo indirizzo email e password o una passkey, senza Discord.",
+      "emailLinked": "Connesso. Password, passkeys e autenticazione a due fattori sono gestiti sulla nostra pagina d'accesso.",
+      "notLinked": "Non connesso",
+      "connect": "Connetti",
+      "remove": "Rimuovi",
+      "manage": "Gestisci password, 2FA & passkeys",
+      "signedIn": "Hai eseguito l'accesso con questo account.",
+      "removed": "Il metodo di accesso è stato rimosso.",
+      "cancelled": "L'accesso è stato annullato. Modifiche non apportate.",
+      "linkedDiscord": "Discord è ora connesso al tuo account.",
+      "linkedEmail": "Il tuo accesso con email è ora connesso al tuo account.",
+      "removeDiscordTitle": "Rimuovere l'accesso con Discord?",
+      "removeDiscordText": "Non potrai più accedere con Discord, e i profili non possono più essere collegati attraverso i tuoi collegamenti di Discord. Non potrai più collegare Discord.",
+      "removeEmailTitle": "Rimuovere l'accesso con email?",
+      "removeEmailText": "Il tuo accesso con email verrà eliminato assieme a password, passkeys e l'autenticazione a due fattori. Non potrai più eseguirci l'accesso.",
       "errors": {
-        "INVALID_REDIRECT_URI": null,
-        "AUTH_FAILED": null,
-        "LOGIN_NOT_FRESH": null,
-        "IDENTITY_ALREADY_LINKED": null,
-        "LAST_LOGIN_METHOD": null,
-        "IDP_UNAVAILABLE": null,
-        "generic": null
+        "INVALID_REDIRECT_URI": "Qualcosa è andato storto. Riprova.",
+        "AUTH_FAILED": "Non siamo riusciti a confermare l'accesso. Riprova.",
+        "LOGIN_NOT_FRESH": "Per la tua sicurezza, riesegui nuovamente l'accesso. Poi collega il tuo nuovo metodo d'accesso entro 10 minuti.",
+        "IDENTITY_ALREADY_LINKED": "Questo accesso appartiene già a un altro account di Outlast Trials Stats. Gli account non possono essere uniti: Accedi prima all'altro e rimuovilo o elimina quell'account, altrimenti usa un metodo d'accesso diverso.",
+        "LAST_LOGIN_METHOD": "Non puoi rimuovere il tuo singolo metodo d'accesso.",
+        "IDP_UNAVAILABLE": "Il nostro servizio d'accesso non è disponibile al momento. Per favore riprova più tardi.",
+        "generic": "Qualcosa è andato storto. Riprova."
       }
     }
   },
@@ -1934,9 +1938,9 @@
         "button": "Apri impostazioni account"
       },
       "signedOutAny": {
-        "title": null,
-        "desc": null,
-        "button": null
+        "title": "Eliminalo tu stesso",
+        "desc": "Accedi e verifica il tuo profilo col tuo codice amico. Potrai poi eliminarlo tu stesso nelle impostazioni. L'eliminazione si avvierà dopo i 7 giorni successivi e può essere annullata prima di allora.",
+        "button": "Accedi"
       }
     },
     "form": {
@@ -2232,7 +2236,7 @@
       "deadlock_march_2026": "Stallo",
       "deadly_prime_2026": "Risorse Primarie Letali",
       "deepburn": "Ustione Profonda",
-      "escape2": null,
+      "escape2": "SCAPPA!",
       "exitrush_may2025": "Uscita Affrettata",
       "flashback_2024": "Flashback 2024",
       "flashback_2025": "Flashback 2025",
@@ -2290,7 +2294,7 @@
     },
     "countdown": {
       "title": "Fino a {target}",
-      "total": null,
+      "total": "Necessari per raggiungere {target}",
       "remaining": "Informazioni sulla Fuga ancora da raccogliere",
       "etaLabel": "Previsti",
       "progress": "{percent} completo",
@@ -2303,11 +2307,11 @@
     "labels": {
       "ESCAPE": "Scappa"
     },
-    "reached": "Completato",
+    "reached": "Completata",
     "toGo": "Ancora {remaining}",
     "timing": {
-      "took": "Ci è voluto {duration}",
-      "reached": "Completato il {when}"
+      "took": "Tempo impiegato: {duration}",
+      "reached": "Completata il {when}"
     },
     "eta": {
       "imminent": "A momenti",
@@ -2343,7 +2347,7 @@
     "stats": {
       "updated": "Aggiornato",
       "ended": "Finito il",
-      "endsIn": null,
+      "endsIn": "L'evento finisce tra",
       "phases": "Fasi completate",
       "phasesValue": "{reached} di {total}"
     },
@@ -2367,11 +2371,11 @@
       "subtitle": "Come il totale comunitario è cresciuto, con ogni fase contrassegnata.",
       "aria": "Il totale comunitario in ascesa da {from} a {to}",
       "reached": "{phase} completata",
-      "estimate": null,
-      "expected": null,
-      "fullscreen": null,
-      "exitFullscreen": null,
-      "resetZoom": null
+      "estimate": "Stima",
+      "expected": "Aspettativa {phase}",
+      "fullscreen": "Schermo intero",
+      "exitFullscreen": "Esci dallo schermo intero",
+      "resetZoom": "Mostra tutto"
     },
     "status": {
       "live": "In diretta",
@@ -2382,8 +2386,8 @@
     },
     "events": {
       "winter_kills_2026": {
-        "name": null,
-        "description": null
+        "name": "Inverno Crudele",
+        "description": "Trova il regalo con il tuo nome nei Test e portalo nella scatola vicino all'uscita. Ogni consegna sblocca una sorpresa e fa avanzare la community verso il prossimo traguardo."
       },
       "extract_escape_plan": {
         "name": "Scappa dalla Struttura",
@@ -2424,107 +2428,107 @@
       "beforeTracking": "Raggiunti prima di cominciare il tracciamento"
     },
     "overlay": {
-      "link": null,
-      "title": null,
-      "subtitle": null,
-      "editLink": null,
-      "editLinkHint": null,
-      "editLinkInvalid": null,
-      "editLinkLoad": null,
-      "editLinkLoaded": null,
-      "settings": null,
-      "resetAll": null,
-      "endedNotice": null,
-      "otherNotice": null,
-      "toCurrent": null,
+      "link": "Stream overlay",
+      "title": "Stream overlay",
+      "subtitle": "Mostra il progresso della community in diretta nella tua stream o sul tuo sito. Si aggiorna in automatico in pochi secondi.",
+      "editLink": "Modifica il link dell'overlay esistente",
+      "editLinkHint": "Incolla un link dell'overlay per caricarne i settaggi.",
+      "editLinkInvalid": "Questo non è un link dello stream overlay.",
+      "editLinkLoad": "Carica",
+      "editLinkLoaded": "Settaggi caricati dal link",
+      "settings": "Impostazioni",
+      "resetAll": "Reimposta tutto",
+      "endedNotice": "Questo evento è finito, perciò l'overlay mostra solo i risultati finali.",
+      "otherNotice": "Questo non è l'evento in corso in questo momento.",
+      "toCurrent": "Creane uno dall'evento corrente",
       "sections": {
-        "layout": null,
-        "colors": null,
-        "content": null,
-        "display": null,
-        "behavior": null
+        "layout": "Layout & aspetto",
+        "colors": "Colori",
+        "content": "Contenuto",
+        "display": "Display",
+        "behavior": "Funzionamento"
       },
-      "layout": null,
+      "layout": "Layout",
       "layouts": {
-        "bar": null,
-        "compact": null,
-        "card": null,
-        "alert": null
+        "bar": "Barra",
+        "compact": "Compatta",
+        "card": "Carta",
+        "alert": "Alert fase"
       },
-      "alertHint": null,
-      "look": null,
+      "alertHint": "Rimane nascosto e appare per {seconds} secondi ogni volta che una fase viene raggiunta.",
+      "look": "Aspetto",
       "looks": {
-        "event": null,
-        "ink": null,
-        "clear": null,
-        "dossier": null
+        "event": "Art evento",
+        "ink": "Scuro",
+        "clear": "Trasparente",
+        "dossier": "Dossier"
       },
-      "accent": null,
-      "presets": null,
-      "hexInvalid": null,
-      "reset": null,
-      "resetNamed": null,
-      "text": null,
-      "bg": null,
-      "opacity": null,
+      "accent": "Colore accento",
+      "presets": "Presets colori accento",
+      "hexInvalid": "Inserisci un codice esadecimale come #ef4444",
+      "reset": "Default",
+      "resetNamed": "Reimposta {name}",
+      "text": "Colore testo",
+      "bg": "Colore sfondo",
+      "opacity": "Opacità sfondo",
       "parts": {
-        "eta": null,
-        "rate": null,
-        "phases": null
+        "eta": "Tempo prima della prossima fase",
+        "rate": "Progressi all'ora",
+        "phases": "Fasi"
       },
-      "scene": null,
-      "smooth": null,
-      "follow": null,
-      "customTitle": null,
-      "target": null,
-      "targetNext": null,
-      "value": null,
+      "scene": "Sfondo evento",
+      "smooth": "Conteggio in diretta tra gli aggiornamenti",
+      "follow": "Cambia al prossimo evento automaticamente",
+      "customTitle": "Titolo personalizzato",
+      "target": "Fase tracciata",
+      "targetNext": "Prossima fase",
+      "value": "Grande numero",
       "values": {
-        "total": null,
-        "remaining": null,
-        "percent": null
+        "total": "Totale",
+        "remaining": "Rimasto",
+        "percent": "Percentuale"
       },
       "valueLabels": {
-        "remaining": null,
-        "percent": null
+        "remaining": "Necessari per la {phase}",
+        "percent": "Progresso al traguardo finale"
       },
-      "toPhase": null,
-      "meter": null,
-      "countdown": null,
-      "ticker": null,
-      "scale": null,
-      "hold": null,
-      "seconds": null,
-      "compactNumbers": null,
-      "motion": null,
-      "liveOnly": null,
-      "liveOnlyHint": null,
-      "language": null,
-      "languageHint": null,
-      "endsIn": null,
-      "startsIn": null,
-      "preview": null,
-      "backdrop": null,
+      "toPhase": "alla Fase {n}",
+      "meter": "La barra mostra la fase tracciata",
+      "countdown": "Mostra il tempo rimasto nello stato",
+      "ticker": "Mostra le info sotto la barra a rotazione",
+      "scale": "Grandezza",
+      "hold": "Durata alert",
+      "seconds": "{n} s",
+      "compactNumbers": "Accorcia i numeri tipo 24.6M",
+      "motion": "Animazioni",
+      "liveOnly": "Solo mentre l'evento è in diretta",
+      "liveOnlyHint": "Rimane nascosto prima dell'inizio e dopo la fine. Nell'anteprima qui viene sempre mostrato.",
+      "language": "Lingua",
+      "languageHint": "I testi non ancora tradotti verranno mostrati in Inglese.",
+      "endsIn": "Finisce tra {duration}",
+      "startsIn": "Comincia tra {duration}",
+      "preview": "Anteprima",
+      "backdrop": "Sfondo anteprima",
       "backdrops": {
-        "checker": null,
-        "dark": null,
-        "light": null
+        "checker": "Scacchiera",
+        "dark": "Scuro",
+        "light": "Chiaro"
       },
-      "playAlert": null,
-      "openTab": null,
-      "obs": null,
-      "obsHint": null,
-      "embed": null,
-      "embedHint": null,
-      "copy": null,
-      "copied": null,
-      "copyFailed": null,
-      "copyUrl": null,
-      "copyEmbed": null,
-      "copyCss": null,
-      "css": null,
-      "cssHint": null,
-      "counter": null
+      "playAlert": "Riproduci alert",
+      "openTab": "Apri l'overlay in una nuova scheda",
+      "obs": "OBS browser source",
+      "obsHint": "Aggiungi un Browser source in OBS, incolla questo link e imposta la larghezza a {width} e l'altezza a {height}.",
+      "embed": "Integra su un sito web",
+      "embedHint": "Incolla questo codice nella tua pagina. Le integrazioni funzionano solo su pagine raggiungibili via https.",
+      "copy": "Copia",
+      "copied": "Copiato negli appunti",
+      "copyFailed": "Copia negli appunti fallita",
+      "copyUrl": "Copia il link di OBS",
+      "copyEmbed": "Copia il codice integrazione",
+      "copyCss": "Copia l'esempio in CSS",
+      "css": "Il tuo design",
+      "cssHint": "In OBS puoi modificare lo stile dell'overlay sotto CSS personalizzato. Ogni pezzo ha una classe tipo .tot-overlay__name o .tot-overlay__value, i colori sono variabili tipo --tot-accent su .tot-overlay. L'esempio nasconde il nome e lo stato, rende i numeri più grossi e cambia il font. aggiungi !important alle tue regole.",
+      "counter": "Gli overlay stream sono esclusivamente disponibili per eventi con fasi."
     }
   },
   "notifications": {
@@ -3012,780 +3016,780 @@
   "reporting": {
     "q4": {
       "shell": {
-        "title": null,
-        "fileRef": null,
-        "back": null,
-        "caseFile": null,
-        "index": null,
-        "jumpTo": null,
-        "fieldSample": null
+        "title": "Resoconto Annuale 2026",
+        "fileRef": "Schedario OTS-2026-Q4",
+        "back": "Resoconti",
+        "caseFile": "Fascicolo {number}",
+        "index": "Fascicoli",
+        "jumpTo": "Consulta il fascicolo",
+        "fieldSample": "Settore campionato"
       },
       "chapters": {
         "cover": {
-          "label": null,
-          "summary": null
+          "label": "Copertina",
+          "summary": "Il Programma, riesaminato dalla sua prima ammissione fino al giorno di convalida del fascicolo."
         },
         "foreword": {
-          "label": null,
-          "summary": null
+          "label": "Memorandum",
+          "summary": "Una nota dall'Osservatore su tutto ciò che il fascicolo contiene, la provenienza delle sue figure e il materiale scartato."
         },
         "chronology": {
-          "label": null,
-          "summary": null
+          "label": "Cronache",
+          "summary": "Ogni stagione, evento e nuovo soggetto studiato e registrato nell'ordine in cui Murkoff li ha catalogati."
         },
         "intake": {
-          "label": null,
-          "summary": null
+          "label": "Ammissioni",
+          "summary": "Un censimento dei soggetti nel fascicolo: da quale piattaforma fanno rapporto, come arrivano alla nostra attenzione e per quanto a lungo ci hanno serviti."
         },
         "output": {
-          "label": null,
-          "summary": null
+          "label": "Risultati",
+          "summary": "Tutti i Test completati, falliti o che hanno mietuto vittime sono stati trascritti; i nostri Sostenitori hanno richiesto un registro approfondito."
         },
         "advancement": {
-          "label": null,
-          "summary": null
+          "label": "Progressi",
+          "summary": "Murkoff premia la tenacia con livelli e prestigi; questo è quanto i soggetti sono cresciuti."
         },
         "trials": {
-          "label": null,
-          "summary": null
+          "label": "I Test",
+          "summary": "Ogni test reso disponibile, classificato per quanta sofferenza è stata inferta ai soggetti, se sopravvissuti o brutalmente deceduti."
         },
         "records": {
-          "label": null,
-          "summary": null
+          "label": "Primati",
+          "summary": "I soggetti che si sono spinti al limite, la quale notorietà nei loro nomi viene ricordata coi loro tempi più veloci presenti all'interno del Programma."
         },
         "escalation": {
-          "label": null,
-          "summary": null
+          "label": "Intensificazione e Invasione",
+          "summary": "I soggetti che si sono offerti volontari nell'intensa ascesa in terapia fino al loro ultimo respiro, mentre il programma d'Invasione ha rivelato i veri volti di prede e predatori."
         },
         "behaviour": {
-          "label": null,
-          "summary": null
+          "label": "Osservazioni Comportamentali",
+          "summary": "I dottori hanno registrato ogni rianimazione, mattone lanciato e batteria cambiata. Queste sono le abitudini della nostra mediana dei soggetti, raccolte ogni ora."
         },
         "wardrobe": {
-          "label": null,
-          "summary": null
+          "label": "Guardaroba e Domanda",
+          "summary": "Alla vostra domanda è sempre seguita una risposta al vostro guardaroba: cosa i soggetti possiedono, cosa indossano, e cosa continuano ad accumulare."
         },
         "fieldSample": {
-          "label": null,
-          "summary": null
+          "label": "Settori Campionati",
+          "summary": "Ciò che abbiamo catalogato dai nostri studi più recenti: ciò che i soggetti ci riportano, in che quantità, e quali test ce li restituiscono distrutti."
         },
         "evaluation": {
-          "label": null,
-          "summary": null
+          "label": "Valutazioni Murkoff",
+          "summary": "È stato chiesto ai Committenti di valutare tutti i soggetti, test e strumenti all'interno della struttura. Il loro verdetto si trova proprio qui."
         },
         "subjectFile": {
-          "label": null,
-          "summary": null
+          "label": "Il tuo Fascicolo",
+          "summary": "Tutto ciò che è stato raccolto su di te nel Programa, ridotto a un singolo documento con valutazione."
         },
         "closing": {
-          "label": null,
-          "summary": null
+          "label": "Fine del Resoconto",
+          "summary": "Il resoconto è concluso. Il fascicolo è stato sigillato e archiviato fino all'anno prossimo."
         }
       },
       "you": {
-        "title": null,
-        "you": null,
-        "top": null,
-        "median": null,
-        "community": null,
-        "profile": null,
-        "pickProfile": null,
-        "todayVsCommunity": null
+        "title": "Il tuo Fascicolo",
+        "you": "Tu",
+        "top": "Top {share}",
+        "median": "Mediana",
+        "community": "Community",
+        "profile": "Soggetto",
+        "pickProfile": "Scegli profilo",
+        "todayVsCommunity": "Il tuo valore oggi vs. la community il {date}"
       },
       "states": {
         "guest": {
-          "title": null,
-          "text": null,
-          "action": null
+          "title": "Autorizzazione richiesta",
+          "text": "Accedi per consultare il tuo fascicolo affianco alle figure della community.",
+          "action": "Accedi"
         },
         "noProfile": {
-          "title": null,
-          "text": null,
-          "action": null
+          "title": "Nessun soggetto sul fascicolo",
+          "text": "Collega il tuo profilo di gioco in modo che Murkoff possa mostrarti i tuoi dati.",
+          "action": "Collega profilo"
         },
         "noData": {
-          "title": null,
-          "text": null
+          "title": "Nulla da mostrare",
+          "text": "Murkoff non ha nulla da mostrare di questo soggetto sul seguente fascicolo per ora."
         },
         "loading": {
-          "title": null
+          "title": "Recupero il tuo fascicolo"
         }
       },
       "archetypes": {
         "survivor": {
-          "title": null,
-          "text": null
+          "title": "Esemplare Tenace",
+          "text": "Muore raramente, subisce pochi danni e conosce ogni nascondiglio. Il Programma reputa il soggetto fastidiosamente resiliente."
         },
         "teamPlayer": {
-          "title": null,
-          "text": null
+          "title": "Medico da Campo",
+          "text": "Rianima, rialza e si preoccupa per gli altri. La sopravvivenza di gruppo incrementa esponenzialmente alla presenza del soggetto."
         },
         "combatant": {
-          "title": null,
-          "text": null
+          "title": "Elemento Pericoloso",
+          "text": "Colpi alla testa, mattoni lanciati e distrazioni rumorose. Gli Ex-pop che ci ritornano feriti continuano a far nome del soggetto."
         },
         "explorer": {
-          "title": null,
-          "text": null
+          "title": "Saccheggiatore Compulsivo",
+          "text": "Il soggetto scassina ogni contenitore, raccoglie ogni frammento di prova e non si fa problemi a prendere la strada più lunga."
         },
         "veteran": {
-          "title": null,
-          "text": null
+          "title": "Abitante a Lungo Termine",
+          "text": "Di alto prestigio ed elevata intensificazione. Questo soggetto è qui da molto più tempo della maggior parte del nostro staff."
         }
       },
       "behaviour": {
-        "empty": null,
+        "empty": "Nessun gruppo ha raggiunto dieci soggetti.",
         "sheet": {
-          "title": null,
-          "subtitle": null,
-          "perHour": null,
-          "total": null,
-          "scale": null
+          "title": "Foglio d'osservazione",
+          "subtitle": "Mediana di community per ora giocata, i soggetti con almeno {hours} h sono sul fascicolo",
+          "perHour": "{value} / h",
+          "total": "{value} in totale",
+          "scale": "La lunghezza della barra usa una scala specifica per ogni colonna, cosicché i valori piccoli e larghi restano leggibili uno accanto all'altro."
         },
         "columns": {
-          "coop": null,
-          "combat": null,
-          "consumption": null
+          "coop": "Co-op",
+          "combat": "Combattimento e discrezione",
+          "consumption": "Consumazione"
         },
         "states": {
-          "title": null,
-          "hours": null,
-          "note": null
+          "title": "Ore in stati alterati",
+          "hours": "{value} h",
+          "note": "Sovrapposizione stati: un soggetto può accovacciarsi mentre indossa il visore notturno in uno stato di psicosi, perciò queste ore non si aggiungono."
         },
         "recreation": {
-          "title": null,
-          "text": null,
-          "wins": null,
-          "losses": null,
-          "winRate": null,
-          "chessNote": null
+          "title": "Corridoio ricreativo",
+          "text": "Tempo libero supervisionato tra i test, registrato dal terminale.",
+          "wins": "vittorie",
+          "losses": "sconfitte",
+          "winRate": "{rate} grado di vittorie registrato",
+          "chessNote": "Le sconfitte a Scacchi non sono registrate."
         },
         "oddities": {
-          "title": null,
-          "collectEvidence": null,
-          "unlockContainer": null,
-          "collectItem": null,
-          "extractedIntel": null,
-          "doors": null,
-          "crouch": null,
-          "revives": null
+          "title": "Note ai margini",
+          "collectEvidence": "{total} prove collezionate da {profiles} soggetti.",
+          "unlockContainer": "{total} contenitori scassinati da {profiles} soggetti.",
+          "collectItem": "{total} oggetti raccolti da {profiles} soggetti.",
+          "extractedIntel": "{total} Informazioni per la Fuga contrabbandate da {profiles} soggetti.",
+          "doors": "Per ogni trappola alla porta disarmata, {ratio} porte bloccate sono state sfondate.",
+          "crouch": "{crouched} h passate accovacciati, {sliding} h passate in scivolata.",
+          "revives": "Rianimazioni con morti registrate: {withDeath}. Senza alcuna: {withoutDeath}."
         },
         "actions": {
-          "revivedWithDeath": null,
-          "revivedWithoutDeath": null,
-          "revivedOrHelpFriend": null,
-          "performCoopMoves": null,
-          "helpTeammatesByKickingEnemies": null,
-          "headshotsEnemie": null,
-          "hitEnemiesByThrowable": null,
-          "distractEnemiesByThrowable": null,
-          "hideInSpot": null,
-          "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null
+          "revivedWithDeath": "rianimazioni con morti",
+          "revivedWithoutDeath": "rianimazioni senza morti",
+          "revivedOrHelpFriend": "rianimazione o aiuto compagni",
+          "performCoopMoves": "mosse co-op",
+          "helpTeammatesByKickingEnemies": "calci ai nemici liberando compagni",
+          "headshotsEnemie": "colpi alla testa",
+          "hitEnemiesByThrowable": "nemici colpiti con lanciabili",
+          "distractEnemiesByThrowable": "nemici distratti con lanciabili",
+          "hideInSpot": "nascondigli",
+          "disarmDoorTrap": "trappole alle porte disarmate",
+          "breakLockedDoors": "porte bloccate sfondate",
+          "knockedDown": "atterramenti subiti",
+          "lostHealthPoints": "salute persa",
+          "useAdrenaline": "adrenalina usata",
+          "useBatteryBooster": "potenziamenti batterie usate",
+          "useLargeBattery": "batterie grandi usate",
+          "useSmallBattery": "batterie piccole usate",
+          "useLargeMedicine": "medicine grandi usate",
+          "useSmallMedicine": "medicine piccole usate",
+          "useAntidote": "antidoti usati",
+          "useRig": "artefatti usati",
+          "useRigRecharges": "ricariche artefatti"
         },
         "archetype": {
-          "title": null,
-          "legend": null,
-          "scores": null
+          "title": "Profilo comportamentale",
+          "legend": "Murkoff cataloga ogni soggetto sotto uno di cinque profili sulla base delle sue abitudini nei test.",
+          "scores": "Punteggi profilo"
         },
         "you": {
-          "notEnoughHours": null,
-          "noteTitle": null,
-          "allRates": null,
+          "notEnoughHours": "I punteggi necessitano almeno di {min} h sul fascicolo. Questo soggetto ha {hours} h al momento.",
+          "noteTitle": "Note cliniche",
+          "allRates": "Tutti gli altri punteggi ({count})",
           "notes": {
-            "more": null,
-            "less": null,
-            "never": null,
-            "typical": null
+            "more": "Il soggetto mostra {factor}× della mediana punteggi per {action}.",
+            "less": "Il soggetto mostra solo {share} della mediana punteggi per {action}.",
+            "never": "Nessuna istanza di {action} registrata per questo soggetto.",
+            "typical": "Nessuna deviazione marcata. Il soggetto resta vicino alla mediana per ogni punteggio."
           }
         }
       },
       "wardrobe": {
-        "empty": null,
-        "unknown": null,
-        "unidentified": null,
+        "empty": "Nessuna voce ha raggiunto i dieci soggetti.",
+        "unknown": "Non classificato",
+        "unidentified": "Accessorio non identificato",
         "shelf": {
-          "title": null,
-          "text": null,
-          "ownerShare": null
+          "title": "I più posseduti",
+          "text": "Gli accessori trovati nel maggior numero di armadietti.",
+          "ownerShare": "{share} posseduto"
         },
         "mix": {
-          "title": null,
-          "obtain": null,
-          "note": null
+          "title": "Accessori per rarità",
+          "obtain": "Accessori per origine",
+          "note": "Ogni accessorio posseduto contauna volta per possessore."
         },
         "equipped": {
-          "title": null,
-          "type": null,
-          "count": null,
-          "empty": null
+          "title": "I più indossati",
+          "type": "Slot",
+          "count": "{count} indossato",
+          "empty": "Nessun accessorio in questo slot è indossato da dieci o più soggetti."
         },
         "rarest": {
-          "title": null,
-          "text": null,
-          "owners": null
+          "title": "L'esemplare più raro",
+          "text": "Gli accessori più rari che almeno {min} soggetti possiedono.",
+          "owners": "{count} · {share}"
         },
         "board": {
-          "title": null,
-          "current": null,
-          "q1": null,
-          "rigs": null,
-          "amps": null,
-          "then": null,
-          "thenRank": null,
-          "newEntry": null,
-          "ampsNote": null
+          "title": "Selezione artefatti e stimolanti",
+          "current": "Selezione corrente",
+          "q1": "Resoconto Q1, {date}",
+          "rigs": "Artefatti",
+          "amps": "Stimolanti",
+          "then": "Q1: {share}",
+          "thenRank": "Q1: #{rank}, {share}",
+          "newEntry": "Non nella top 10 del Q1",
+          "ampsNote": "Le percentuali degli stimolanti sono misurate sulla base di tutti quelli selezionati negli equipaggiamenti dei reagenti."
         },
         "packs": {
-          "title": null,
-          "holders": null
+          "title": "Pacchetti del negozio",
+          "holders": "{count} possessori"
         },
         "treasury": {
-          "title": null,
-          "text": null,
-          "murkoffCoins": null,
-          "stamps": null,
-          "vouchers": null,
-          "releaseTokens": null,
-          "eventToken": null,
-          "q1": null
+          "title": "Tesoreria",
+          "text": "La valuta attualmente posseduta dai soggetti che hanno scelto di non nascondere, a confronto dei totali del Q1.",
+          "murkoffCoins": "Monete Murkoff",
+          "stamps": "Sigilli",
+          "vouchers": "Coupon",
+          "releaseTokens": "Gettoni Rinascita",
+          "eventToken": "Gettoni Evento",
+          "q1": "Q1: {value}"
         },
         "you": {
-          "owned": null,
-          "rarest": null,
-          "rarestEmpty": null,
-          "share": null,
-          "rig": null,
-          "rigShare": null,
-          "rigNone": null
+          "owned": "Accessori posseduti",
+          "rarest": "I tuoi accessori più rari",
+          "rarestEmpty": "Nessuno dei tuoi accessori si trova sulla lista delle rarità, per ora.",
+          "share": "{share} posseduto",
+          "rig": "Il tuo artefatto",
+          "rigShare": "{share} dei soggetti usa lo stesso artefatto.",
+          "rigNone": "Nessun equipaggiamento reagente presente nel fascicolo."
         }
       },
       "chronology": {
         "chart": {
-          "title": null,
-          "trackingSince": null,
-          "empty": null,
-          "firstSeen": null,
-          "websiteUsers": null,
-          "suppressed": null,
-          "q1Marker": null,
-          "caveatFirstSeen": null,
-          "caveatAccounts": null,
-          "caveatSmall": null
+          "title": "Soggetti visti per la prima volta al mese",
+          "trackingSince": "Registrazioni iniziate il {date}",
+          "empty": "Nessun mese ha raggiunto il resoconto minimo.",
+          "firstSeen": "Soggetti visti per la prima volta",
+          "websiteUsers": "Account del sito creati",
+          "suppressed": "al di sotto del minimo",
+          "q1Marker": "Resoconto Q1",
+          "caveatFirstSeen": "Per prima volta s'intende la prima osservazione di un profilo da Outlast Trials Stats, non quando un giocatore ha iniziato per la prima volta a giocare. I profili ricreati dopo la migrazione della piattaforma contano due volte.",
+          "caveatAccounts": "Gli account del sito che sono stati eliminati non vengono conteggiati.",
+          "caveatSmall": "Mesi con meno di {min} voci restano al di fuori del conteggio."
         },
         "you": {
-          "stamp": null,
-          "linked": null,
-          "era": null,
-          "onFile": null,
-          "days": null,
-          "recordsBegin": null,
-          "note": null
+          "stamp": "Collegamenti",
+          "linked": "Hai collegato {name} il {date}.",
+          "era": "Collegato durante",
+          "onFile": "Nel fascicolo per",
+          "days": "{count} giorno | {count} giorni",
+          "recordsBegin": "La nostra registrazione comincia",
+          "note": "Questo è il giorno in cui il profilo è stato collegato al tuo account su Outlast Trials Stats. Quando abbiamo visto per la prima volta il profilo non è mostrato al soggetto."
         }
       },
       "intake": {
-        "ofProfiles": null,
-        "empty": null,
-        "unknown": null,
+        "ofProfiles": "{share} dei soggetti tracciati",
+        "empty": "Nessun gruppo ha raggiunto il resoconto minimo.",
+        "unknown": "Sconosciuto",
         "ledger": {
-          "profiles": null,
-          "withStats": null,
-          "afterQ1": null
+          "profiles": "Soggetti tracciati",
+          "withStats": "Con statistiche sul fascicolo",
+          "afterQ1": "Vi sti per la prima volta dopo il resoconto del Q1"
         },
         "platforms": {
-          "title": null,
-          "caption": null
+          "title": "Piattaforma",
+          "caption": "La piattaforma com'è riportata dal gioco. Ogni quadrato è una percentuale dei soggetti mostrati."
         },
         "veterans": {
-          "title": null,
-          "closedBeta": null,
-          "earlyAccess": null,
-          "caption": null
+          "title": "Certificato d'esperienza",
+          "closedBeta": "Closed beta",
+          "earlyAccess": "Accesso anticipato",
+          "caption": "La percentuale di soggetti che mostrano i loro encomi sul proprio profilo e quella di ottenimento. I profili che nascondono i loro encomi restano fuori dal conteggio."
         },
         "you": {
-          "title": null,
-          "subject": null,
-          "platform": null,
-          "platformShare": null,
-          "linked": null,
-          "linkedCount": null,
-          "clearance": null,
-          "noClearance": null
+          "title": "Foglio d'ammissione",
+          "subject": "Soggetto",
+          "platform": "Piattaforma",
+          "platformShare": "Condiviso con {share} dei soggetti tracciati",
+          "linked": "Profili collegati",
+          "linkedCount": "{count} di {max} sul tuo account",
+          "clearance": "Certificato d'esperienza",
+          "noClearance": "Nessun certificato presente"
         }
       },
       "escalation": {
-        "ladderTitle": null,
-        "ladderNote": null,
-        "fewer": null,
-        "emptyLadder": null,
-        "hours": null,
-        "completedTitle": null,
-        "completedAxis": null,
-        "completedTooltip": null,
-        "previousTitle": null,
-        "previousText": null,
-        "superseded": null,
-        "v1Tooltip": null,
-        "invasionTitle": null,
-        "reagents": null,
-        "imposters": null,
-        "matches": null,
-        "won": null,
-        "lost": null,
-        "winRate": null,
-        "seasonTitle": null,
-        "seasonNote": null,
-        "gradeXpMedian": null,
+        "ladderTitle": "L'ascesa",
+        "ladderNote": "Il gradino più alto raggiunto per soggetto, n = {n}",
+        "fewer": "sotto i 10",
+        "emptyLadder": "Nessun picco raggiunto da 10 o più soggetti.",
+        "hours": "ore spese ad intensificarsi",
+        "completedTitle": "Partite completate per soggetto",
+        "completedAxis": "Intensificazioni completate, soggetti per partita",
+        "completedTooltip": "{runs} partite: {count} soggetti",
+        "previousTitle": "Protocollo precedente",
+        "previousText": "Picco raggiunto nel vecchio format d'intensificazione, n = {n}.",
+        "superseded": "Susseguito",
+        "v1Tooltip": "Piano {floor}: {count} soggetti",
+        "invasionTitle": "Invasione",
+        "reagents": "Reagenti",
+        "imposters": "Impostori",
+        "matches": "{count} partite",
+        "won": "Vinte",
+        "lost": "Perse",
+        "winRate": "vittorie",
+        "seasonTitle": "Risultati stagione {season}",
+        "seasonNote": "{profiles} soggetti classificati durante la stagione",
+        "gradeXpMedian": "Mediana grado PE",
         "you": {
-          "floor": null,
-          "floorValue": null,
-          "noFloor": null,
-          "floorStrip": null,
-          "role": null,
-          "roleValue": null,
-          "noMatches": null,
-          "winRateStrip": null,
-          "fewMatches": null,
-          "rank": null,
-          "noRank": null
+          "floor": "Il tuo picco massimo",
+          "floorValue": "Piano {floor}",
+          "noFloor": "Nessun picco registrato",
+          "floorStrip": "Picco massimo",
+          "role": "I tuoi ruoli separati",
+          "roleValue": "{reagent} Reagente, {imposter} Impostore",
+          "noMatches": "Nessuna partita d'Invasione registrata",
+          "winRateStrip": "Percentuale vittorie d'Invasione",
+          "fewMatches": "Meno di 10 partite d'Invasione registrate, non esiste una percentuale di vittorie, per ora.",
+          "rank": "Il tuo rango nella stagione {season}",
+          "noRank": "Non classificato"
         }
       },
       "fieldSample": {
-        "stamp": null,
-        "empty": null,
-        "heatmapTitle": null,
-        "heatmapNote": null,
-        "heatmapTooltip": null,
-        "fewer": null,
-        "more": null,
-        "teamTitle": null,
-        "teamNote": null,
-        "solo": null,
-        "squad": null,
-        "succeeded": null,
-        "variatorsTitle": null,
-        "variatorsNote": null,
-        "variatorRuns": null,
-        "showAll": null,
-        "showLess": null,
-        "deadliestTitle": null,
-        "deadliestNote": null,
-        "rank": null,
-        "meanDeaths": null,
-        "runs": null,
+        "stamp": "SETTORI CAMPIONATI · n = {profiles} profili · {runs} partite · da {since}",
+        "empty": "Troppe poche informazioni per questa figura.",
+        "heatmapTitle": "Quando i soggetti producono risultati",
+        "heatmapNote": "Partite per giorni della settimana e ore, in UTC.",
+        "heatmapTooltip": "{day} {hour}:00 UTC: {runs} partite",
+        "fewer": "Meno partite",
+        "more": "Più partite",
+        "teamTitle": "Grandezza squadra",
+        "teamNote": "Percentuale di partite e di quante hanno esito di successo.",
+        "solo": "Solo",
+        "squad": "{size} soggeti",
+        "succeeded": "{rate} successo",
+        "variatorsTitle": "Modificatori in campo",
+        "variatorsNote": "Percentuali di partite registrate che portano modificatori.",
+        "variatorRuns": "{runs} partite",
+        "showAll": "Mostra tutti {count}",
+        "showLess": "Mostra meno",
+        "deadliestTitle": "I test più letali",
+        "deadliestNote": "La media più alta di morti per partita, almeno 10 per partita.",
+        "rank": "No. {rank}",
+        "meanDeaths": "{deaths} morti per partita",
+        "runs": "{runs} partite",
         "you": {
-          "team": null,
-          "success": null,
-          "communityAtSize": null,
-          "variator": null,
-          "noVariator": null,
-          "variatorRuns": null,
-          "basis": null,
-          "exclusionNote": null
+          "team": "La grandezza del tuo gruppo",
+          "success": "La tua percentuale di successo",
+          "communityAtSize": "Community, {size}: {rate}",
+          "variator": "Il tuo modificatore ricorrente",
+          "noVariator": "Nessun modificatore registrato",
+          "variatorRuns": "In {count} su {total} partite",
+          "basis": "Sulla base delle ultime {count} partite registrate.",
+          "exclusionNote": "Partite con successo ma senza punteggio non vengono contate, come nel campione. Le partite escluse dallo staff non sono visibili qui, ma vengono conteggiate ugualmente."
         }
       },
       "evaluation": {
-        "provisional": null,
-        "retry": null,
-        "tabs": null,
-        "envelope": null,
+        "provisional": "Le valutazioni sono ancora aperte, i risultati sono provvisori",
+        "retry": "Riprova",
+        "tabs": "Categorie di valutazione",
+        "envelope": "Il tuo dossier è sigillato",
         "ledger": {
-          "votersLabel": null,
-          "shareLabel": null,
-          "duelsLabel": null,
-          "sentence": null,
-          "ballotsTitle": null,
-          "dropOff": null
+          "votersLabel": "giudici",
+          "shareLabel": "degli account del sito",
+          "duelsLabel": "duelli",
+          "sentence": "{voters} catalogati, {share} di tutti gli account del sito, con {duels} registrati.",
+          "ballotsTitle": "Ballottaggi ordinati per categoria",
+          "dropOff": "Ogni categoria è conteggiata per sé. Quanti giudici si sono fermati per ogni categoria non sono registrati."
         },
         "extremes": {
-          "title": null,
-          "favourite": null,
-          "disposal": null
+          "title": "In tutta la struttura",
+          "favourite": "Più amato nella struttura",
+          "disposal": "Più odiato nella struttura"
         },
         "folder": {
-          "ballots": null,
-          "duels": null
+          "ballots": "{count} ballottaggio registrato | {count} ballottaggi registrati",
+          "duels": "{count} duello affrontato | {count} duelli affrontati"
         },
         "view": {
-          "label": null,
-          "difference": null
+          "label": "Il Tabellone",
+          "difference": "Differenza"
         },
         "board": {
-          "open": null,
-          "differenceHint": null,
-          "unplaced": null
+          "open": "Apri il fascicolo su {name}",
+          "differenceHint": "Le frecce contano le posizioni tra il tuo voto e il verdetto della community.",
+          "unplaced": "{count} soggetto che non hai votato è escluso dal tabellone. | {count} soggetti che non hai votato sono esclusi dal tabellone."
         },
         "card": {
-          "votes": null,
-          "record": null,
-          "noDuels": null,
-          "community": null,
-          "fewVotes": null,
-          "higher": null,
-          "lower": null,
-          "same": null,
-          "notStamped": null,
-          "differenceTip": null
+          "votes": "n = {count}",
+          "record": "{wins}–{losses}",
+          "noDuels": "Nessun duello",
+          "community": "Community {tier}",
+          "fewVotes": "Troppi pochi voti",
+          "higher": "▲ {steps}",
+          "lower": "▼ {steps}",
+          "same": "D'accordo",
+          "notStamped": "Non votato",
+          "differenceTip": "Hai votato {mine}, la community dice {community}."
         },
         "trays": {
           "fewVotes": {
-            "title": null,
-            "text": null
+            "title": "Troppi pochi voti per la graduatoria",
+            "text": "Meno di {min} voti ognuno. Murkoff trattiene il verdetto finché altri contribuenti non si fanno avanti."
           }
         },
         "findings": {
-          "title": null,
-          "disposal": null,
-          "polarised": null,
-          "polarisedDetail": null,
-          "unanimous": null,
-          "unanimousDetail": null,
-          "duelDetail": null,
-          "footnote": null
+          "title": "Osservazioni",
+          "disposal": "Prossimo allo smaltimento",
+          "polarised": "Polarizzati",
+          "polarisedDetail": "{share} valutato S o F",
+          "unanimous": "Unanime",
+          "unanimousDetail": "{share} valutato {tier}",
+          "duelDetail": "{rate} di vittorie nei duelli ({wins}–{losses})",
+          "footnote": "Le percentuali di vittorie nei duelli che ogni elemento ha combattuto in ogni categoria. Si contendono la posizione solo all'interno del loro livello."
         },
         "dialog": {
-          "close": null,
-          "score": null,
-          "votes": null,
-          "coverage": null,
-          "distribution": null,
-          "duels": null,
-          "record": null,
-          "noDuels": null
+          "close": "Chiuso",
+          "score": "Media di {score} su 5, scarto ±{spread}",
+          "votes": "{count} voto | {count} voti",
+          "coverage": "Votati da {share} dei giudici di questa categoria",
+          "distribution": "Distribuzione",
+          "duels": "Duelli",
+          "record": "{wins} vinte, {losses} perse",
+          "noDuels": "Non ha mai affrontato un duello"
         },
         "dossier": {
-          "coverage": null,
-          "filed": null,
-          "notFiled": null,
-          "agreement": null,
-          "compare": null,
-          "noDifferences": null,
-          "fewVotes": null,
-          "detailTitle": null,
+          "coverage": "Registrati {filed} di {total} categorie",
+          "filed": "Registrato il {date}",
+          "notFiled": "Non registrato",
+          "agreement": "{value}%",
+          "compare": "tu {mine}, community {community}",
+          "noDifferences": "Nessuna differenza registrata.",
+          "fewVotes": "Troppi pochi voti per confrontare",
+          "detailTitle": "{category}: il tuo fascicolo",
           "above": {
-            "title": null
+            "title": "L'hai messo più in alto della community"
           },
           "below": {
-            "title": null
+            "title": "L'hai messo più in basso della community"
           },
           "company": {
-            "title": null,
-            "entry": null,
-            "none": null
+            "title": "I tuoi grado S in compagnia",
+            "entry": "{share} dei giudici li ha messi in S",
+            "none": "Non hai messo nulla in S per questa categoria."
           },
           "duels": {
-            "title": null,
-            "entry": null,
-            "fewVotes": null,
-            "none": null,
-            "more": null,
-            "less": null
+            "title": "I tuoi duelli",
+            "entry": "Hai scelto {winner} rispetto a {loser}. La community favorisce {winner} in {rate} dei suoi duelli.",
+            "fewVotes": "Hai scelto {winner} rispetto a {loser}. Troppi pochi voti per confrontare.",
+            "none": "Non hai affrontato duelli per questa categoria.",
+            "more": "Mostra tutti e {count} i duelli",
+            "less": "Mostra meno"
           },
           "empty": {
-            "title": null,
-            "text": null,
-            "closed": null,
-            "action": null
+            "title": "Nessun dossier nel fascicolo",
+            "text": "Non hai registrato ballottaggi per la valutazione {edition}.",
+            "closed": "Le valutazioni sono chiuse. Non hai registrato ballottaggi, perciò non ci sono confronti da poter fare.",
+            "action": "Consulta la valutazione"
           }
         }
       },
       "cover": {
-        "eyebrow": null,
-        "period": null,
-        "byline": null,
-        "openFile": null,
-        "viewerLabel": null
+        "eyebrow": "Ricerca Psichiatrica Murkoff · Programma Reagenti · {file}",
+        "period": "Dal rilascio → {date}",
+        "byline": "Resoconto Statistiche 2026 Q4, un resoconto comunitario di Outlast Trials Stats.",
+        "openFile": "Consulta il fascicolo",
+        "viewerLabel": "Live render della scena del menu principale Murkoff"
       },
       "foreword": {
         "memo": {
-          "kind": null,
-          "toLabel": null,
-          "fromLabel": null,
-          "reLabel": null,
-          "dateLabel": null,
-          "to": null,
-          "from": null,
-          "re": null,
-          "declassified": null,
-          "salutation": null,
-          "intro": null,
-          "notOfficial": null,
-          "population": null,
-          "lifetime": null,
-          "trackingSince": null,
-          "queries": null,
-          "liveTag": null,
-          "live": null,
-          "sign": null
+          "kind": "Memorandum dagli Osservatori",
+          "toLabel": "Da",
+          "fromLabel": "A",
+          "reLabel": "Re",
+          "dateLabel": "Data",
+          "to": "Sostenitori del Programma Reagenti",
+          "from": "Ufficio degli Osservatori",
+          "re": "Resoconto Annuale 2026, {file}",
+          "declassified": "Desecretato",
+          "salutation": "Sostenitori,",
+          "intro": "Questo è il resoconto annuale del Programma Reagenti: tutto ciò che i nostro soggetti hanno compiuto, sopportato e indossato dall'apertura del Programma stesso, incluso ciò che tu, come giudice, hai votato. Il fascicolo verrà chiuso il {date}.",
+          "notOfficial": "Questo non è un registro ufficiale di Red Barrels. Tutto è stato raccolto da Outlast Trials Stats, un progetto della community, da tutti i profili pubblici tracciati.",
+          "population": "Questo resoconto comprende {profiles} soggetti, {withStats} di loro con risultati raccolti sin dall'inizio.",
+          "lifetime": "Le figure raccolte sono i risultati in gioco raccolti per ogni profilo, perfino i valori collezionati dal rilascio del gioco, anche di soggetti osservati solo di recente.",
+          "trackingSince": "Il primo soggetto catalogato nelle nostre ricerche risale al {date}.",
+          "queries": "I comandi sono stati eseguiti una sola volta, in sola lettura, il {date}. Sono stati pubblicati nella repository in {path}, in modo che qualsiasi figura possa essere controllata.",
+          "liveTag": "In diretta",
+          "live": "La Valutazione Murkoff e ogni pannello contrassegnato con \"Il tuo fascicolo\" non fanno parte dello snapshot. Mostrano i dati di oggi.",
+          "sign": "Ufficio degli Osservatori, Ricerca Psichiatrica Murkoff"
         },
         "method": {
-          "title": null,
-          "tracked": null,
-          "excluded": null,
-          "refresh": null,
-          "firstSeen": null,
-          "sample": null,
-          "privacy": null
+          "title": "Metodologia",
+          "tracked": "Soltanto i profili tracciati da Outlast Trials Stats vengono contati. I soggetti tracciati includono quelli attivi e le classifiche giocatori.",
+          "excluded": "Profili nascosti, eliminati e bloccati sono completamente lasciati fuori. le registrazioni seguono anche le esclusioni dalle classifiche. un profilo che nasconde una sezione, viene escluso solo da essa.",
+          "refresh": "I valori di ogni profilo sono rimasti all'ultima collezione prima della data di resoconto.",
+          "firstSeen": "\"Visto per la Prima Volta\" è il primo momento in cui abbiamo visitato un profilo, non il giorno in cui il giocatore ha cominciato a giocare.",
+          "sample": "Le figure segnate come Settore campionato provengono da un campionamento parziale e preciso di test recenti.",
+          "privacy": "Gruppi al di sotto di {min} soggetti sono scartati. I punteggi contano soltanto profili con almeno {hours} ore nei test. Le percentuali si fermano al 1° e 99°."
         },
         "ledger": {
-          "title": null,
-          "profiles": null,
-          "hours": null,
-          "completed": null,
-          "releases": null
+          "title": "Il Programma in quattro figure",
+          "profiles": "Soggetti nel fascicolo",
+          "hours": "Ore nei test",
+          "completed": "Test completati",
+          "releases": "Reagenti rilasciati"
         },
         "you": {
-          "attached": null,
-          "redacted": null,
-          "open": null
+          "attached": "Il tuo documento è allegato al Fascicolo {number}.",
+          "redacted": "il tuo documento ti aspetta, ancora censurato, al Fascicolo {number}.",
+          "open": "Vai al tuo fascicolo"
         }
       },
       "closing": {
-        "stamp": null,
-        "closedOn": null,
-        "querySet": null,
-        "atCommit": null,
-        "thanksTitle": null,
-        "thanksTranslators": null,
-        "thanksContributors": null,
-        "thanksSubjects": null,
-        "nextReview": null,
-        "allReports": null,
-        "backToCover": null
+        "stamp": "Fine del resoconto",
+        "closedOn": "Fascicolo chiuso",
+        "querySet": "Quesiti pronti",
+        "atCommit": "impegnato",
+        "thanksTitle": "Riconoscimenti",
+        "thanksTranslators": "Ai traduttori che trascrivono ogni pagina di questo sito nella propria lingua: grazie.",
+        "thanksContributors": "A chi invia le run, segnala bug, condivide idee e partite al Monitor: questo fascicolo esiste grazie a voi.",
+        "thanksSubjects": "E tutti i Reagenti in queste pagine: il Programma vi è grato per la vostra continua partecipazione.",
+        "nextReview": "Prossimo resoconto: {year}",
+        "allReports": "Tutti i resoconti",
+        "backToCover": "Torna alla copertina"
       },
       "output": {
-        "ledgerTitle": null,
+        "ledgerTitle": "Schedario completo",
         "totals": {
-          "completedTrials": null,
-          "failedTrials": null,
-          "deaths": null,
-          "reagentReleases": null,
-          "trialsInHours": null,
-          "distanceTraveled": null
+          "completedTrials": "Test completati",
+          "failedTrials": "Test falliti",
+          "deaths": "Morti",
+          "reagentReleases": "Reagenti rilasciati",
+          "trialsInHours": "Ore passate nei Test",
+          "distanceTraveled": "Distanza percorsa"
         },
-        "distanceNote": null,
+        "distanceNote": "nelle unità del gioco",
         "ratios": {
-          "failureRatio": null,
-          "failureRatioHint": null,
-          "deathsPerCompletion": null,
-          "deathsPerCompletionHint": null,
-          "noDamageShare": null,
-          "noDamageShareHint": null
+          "failureRatio": "Percentuale di fallimento",
+          "failureRatioHint": "Test falliti al di fuori di tutti quelli completati e falliti.",
+          "deathsPerCompletion": "Morti per completamento",
+          "deathsPerCompletionHint": "Morti per ogni Test completato.",
+          "noDamageShare": "Partite pulite",
+          "noDamageShareHint": "Test completati senza subire alcun danno, al di fuori di tutti quelli completati e falliti."
         },
         "strips": {
-          "title": null,
-          "caption": null,
-          "trialsInHours": null,
-          "completedTrials": null,
-          "reagentReleases": null,
-          "deathsPerTrial": null,
-          "failureRatio": null
+          "title": "Dove si trova il soggetto",
+          "caption": "La fascia chiara da p10 a p90, la fascia scura da p25 a p75, la spunta in grassetto è la mediana. Profili senza punteggi fanno parte del conteggio.",
+          "trialsInHours": "Ore passate nei Test",
+          "completedTrials": "Test completati",
+          "reagentReleases": "Reagenti rilasciati",
+          "deathsPerTrial": "Morti per Test",
+          "failureRatio": "Percentuale di fallimento"
         },
         "you": {
-          "intro": null,
-          "rank": null,
-          "unranked": null
+          "intro": "I tuoi punteggi totali e il tuo posizionamento nelle classifiche odierne. Il piazzamento si trova sulla striscia superiore.",
+          "rank": "#{rank} oggi",
+          "unranked": "Non classificato"
         }
       },
       "advancement": {
         "ring": {
-          "label": null,
-          "guest": null
+          "label": "Oltre il prestigio {prestige}",
+          "guest": "Percentuale della community oltre il prestigio 1. Accedi per misurare dal tuo prestigio."
         },
-        "prestigeMean": null,
-        "prestigeZero": null,
-        "mean": null,
-        "empty": null,
-        "readoutHint": null,
-        "histogramHint": null,
-        "suppressed": null,
+        "prestigeMean": "Valore prestigio",
+        "prestigeZero": "Prestigio non ottenuto",
+        "mean": "Valore {value}",
+        "empty": "Nessun gruppo nel fascicolo ha raggiunto i 10 soggetti.",
+        "readoutHint": "Scorri sulla barra, o metti in focus il grafico e usa le freccette.",
+        "histogramHint": "{name}: usa le freccette per visualizzare ogni barra",
+        "suppressed": "meno di 10",
         "you": {
-          "prestige": null,
-          "rank": null
+          "prestige": "Il tuo prestigio: {prestige}",
+          "rank": "#{rank} sulle classifiche del prestigio odierne"
         },
         "totalLevel": {
-          "title": null,
-          "axis": null,
-          "readout": null,
-          "tailReadout": null,
-          "tick": null,
-          "tail": null
+          "title": "Livello totale",
+          "axis": "livello totale = prestigio × 100 + livello, in step da 10",
+          "readout": "Livello totale da {from} a {to}: {count} soggetti ({share})",
+          "tailReadout": "Livello totale da {from} e oltre: {count} soggetti ({share})",
+          "tick": "P{prestige}",
+          "tail": "P{prestige}+"
         }
       },
       "subjectFile": {
-        "unnamed": null,
-        "none": null,
+        "unnamed": "Soggetto sconosciuto",
+        "none": "Nessun completamento registrato",
         "polaroid": {
-          "withheld": null
+          "withheld": "Soggetto trattenuto"
         },
         "stamp": {
-          "approved": null,
-          "required": null
+          "approved": "Approvato per il conseguimento",
+          "required": "Autorizzazione richiesta"
         },
         "id": {
-          "subject": null,
-          "platform": null,
-          "level": null,
-          "fileNo": null
+          "subject": "Soggetto",
+          "platform": "Piattaforma",
+          "level": "Livello",
+          "fileNo": "Fascicolo no."
         },
         "ledger": {
-          "signature": null,
-          "archetype": null,
-          "trials": null,
-          "record": null,
-          "invasion": null,
-          "evaluation": null
+          "signature": "Tratto distintivo",
+          "archetype": "Classificazione",
+          "trials": "Test nel fascicolo",
+          "record": "Record migliore",
+          "invasion": "Rango Invasione",
+          "evaluation": "Valutazione Murkoff"
         },
         "signature": {
-          "detail": null,
-          "perHour": null
+          "detail": "Top {share} dei soggetti, al {value}",
+          "perHour": "{stat} all'ora"
         },
         "trials": {
-          "value": null
+          "value": "{n} di {total} test completati"
         },
         "record": {
-          "gap": null,
-          "holder": null,
-          "passed": null
+          "gap": "{share} di distanza dal record il {date}",
+          "holder": "Rango {rank} su questa classifica",
+          "passed": "Oltre il record registrato il {date}"
         },
         "invasion": {
-          "season": null
+          "season": "Stagione {season}"
         },
         "evaluation": {
-          "filed": null,
-          "agreement": null,
-          "hottest": null,
-          "link": null
+          "filed": "{n} di {total} categorie registrate",
+          "agreement": "In accordo con la community: {share}",
+          "hottest": "Opinione controversa: {item}, hai risposto {mine}, la community invece {community}",
+          "link": "Consulta il tuo dossier di valutazione"
         },
         "seals": {
-          "label": null
+          "label": "I tuoi traguardi e quelli della community"
         },
         "stats": {
-          "trialsInHours": null,
-          "completedTrials": null,
-          "reagentReleases": null,
-          "level": null,
-          "prestigeLevel": null,
-          "badges": null,
-          "ownedItems": null,
-          "escalationTrialsHighestTrialReached": null,
-          "invasionMatches": null,
-          "invasionWinRate": null,
-          "revivedWithDeath": null,
-          "revivedWithoutDeath": null,
-          "revivedOrHelpFriend": null,
-          "performCoopMoves": null,
-          "helpTeammatesByKickingEnemies": null,
-          "headshotsEnemie": null,
-          "hitEnemiesByThrowable": null,
-          "distractEnemiesByThrowable": null,
-          "hideInSpot": null,
-          "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null,
-          "distanceTraveled": null,
-          "chessWins": null,
-          "noDamageDuringTrial": null,
-          "deaths": null,
-          "armWrestlingWins": null
+          "trialsInHours": "Ore nei test",
+          "completedTrials": "Test completati",
+          "reagentReleases": "Reagenti rilasciati",
+          "level": "Livelli",
+          "prestigeLevel": "Prestigio",
+          "badges": "Encomi",
+          "ownedItems": "Accessori posseduti",
+          "escalationTrialsHighestTrialReached": "Picco d'Intensificazione",
+          "invasionMatches": "Partite d'Invasione",
+          "invasionWinRate": "Percentuale di vittorie in Invasione",
+          "revivedWithDeath": "Rianimato dalla morte",
+          "revivedWithoutDeath": "Rianimato senza morire",
+          "revivedOrHelpFriend": "Rianimazioni e soccorsi",
+          "performCoopMoves": "Mosse co-op",
+          "helpTeammatesByKickingEnemies": "Calci per liberare compagni",
+          "headshotsEnemie": "Colpi alla testa",
+          "hitEnemiesByThrowable": "Colpi a segno",
+          "distractEnemiesByThrowable": "Distrazioni",
+          "hideInSpot": "Volte nascosto",
+          "disarmDoorTrap": "Trappole alle porte disarmate",
+          "breakLockedDoors": "Porte bloccate sfondate",
+          "knockedDown": "Volte buttato a terra",
+          "lostHealthPoints": "Salute persa",
+          "useAdrenaline": "Adrenalina usata",
+          "useBatteryBooster": "Potenziamento batteria usati",
+          "useLargeBattery": "Batterie grandi usate",
+          "useSmallBattery": "Batterie piccole usate",
+          "useLargeMedicine": "Medicine grandi usate",
+          "useSmallMedicine": "Medicine piccole usate",
+          "useAntidote": "Antidoti usati",
+          "useRig": "Artefatti usati",
+          "useRigRecharges": "Ricariche artefatto",
+          "distanceTraveled": "Distanza percorsa",
+          "chessWins": "Vittorie a scacchi",
+          "noDamageDuringTrial": "Test senza subire danni",
+          "deaths": "Morti",
+          "armWrestlingWins": "Vittorie a braccio di ferro"
         }
       },
       "trials": {
-        "profilesWithTrials": null,
-        "sortLabel": null,
+        "profilesWithTrials": "{count} soggetti che hanno completato almeno un test. Raggiunti è la percentuale di quelli che hanno completato un determinato test.",
+        "sortLabel": "Ordina",
         "sort": {
-          "completions": null,
-          "reach": null
+          "completions": "Completamenti",
+          "reach": "Raggiunti"
         },
-        "rank": null,
-        "more": null,
-        "noData": null,
-        "notYet": null,
-        "openFile": null,
-        "empty": null,
+        "rank": "No. {rank}",
+        "more": "{count} test in più nel fascicolo",
+        "noData": "Troppi pochi soggetti nel fascicolo",
+        "notYet": "Non ancora nel fascicolo",
+        "openFile": "Apri il fascicolo del miglior tempo di {name}",
+        "empty": "Nessuna figura dei test per questa snapshot.",
         "dialog": {
-          "close": null,
-          "mix": null,
-          "bestTimes": null,
-          "faster": null,
-          "slower": null,
-          "n": null,
-          "empty": null,
-          "asOf": null,
+          "close": "Chiudi fascicolo",
+          "mix": "Completamenti per difficoltà",
+          "bestTimes": "Miglior tempo per difficoltà",
+          "faster": "Più veloce",
+          "slower": "Più lento",
+          "n": "n = {n}",
+          "empty": "Meno di 10 soggetti hanno stabilito un miglior tempo in questo test.",
+          "asOf": "I tempi migliori della Community fin'ora in data {date}",
           "mine": {
-            "title": null,
-            "note": null
+            "title": "I tuoi tempi migliori riportati dal gioco",
+            "note": "Recuperati dai record stessi del gioco, che contano anche le run che la classifica esclude, in modo da non confonderle con quelle di community."
           }
         },
         "you": {
-          "onFile": null,
-          "onFileLabel": null,
-          "mostPlayed": null,
-          "completions": null,
-          "posterBest": null,
-          "hint": null
+          "onFile": "{count} di {total}",
+          "onFileLabel": "test completati almeno una volta",
+          "mostPlayed": "I più giocati",
+          "completions": "{count} completamento | {count} completamenti",
+          "posterBest": "Miglior tempo recuperato dal gioco: {time}",
+          "hint": "Le locandine grigie sono i test che non hai ancora completato. Clicca su una locandina per scoprire il miglior tempo della community e il tuo recuperato dal gioco."
         }
       },
       "records": {
-        "lifetimeTitle": null,
-        "lifetimeNote": null,
-        "empty": null,
-        "openProfile": null,
-        "hours": null,
+        "lifetimeTitle": "Record migliori di sempre",
+        "lifetimeNote": "La top tre per disciplina con una classifica pubblica. I nomi e le immagini vengono mostrate solo mentre i soggetti si trovano sulla classifica; il resto rimane nascosto.",
+        "empty": "Nessun record migliore di sempre in questa snapshot.",
+        "openProfile": "Apri il profilo di {name}",
+        "hours": "{value} h",
         "stats": {
-          "reagentReleases": null,
-          "trialsInHours": null,
-          "completedTrials": null,
-          "chessWins": null,
-          "deaths": null,
-          "escalationTrialsHighestTrialReached": null,
-          "armWrestlingWins": null
+          "reagentReleases": "Reagenti rilasciati",
+          "trialsInHours": "Ore nei test",
+          "completedTrials": "Test completati",
+          "chessWins": "Vittorie a scacchi",
+          "deaths": "Morti",
+          "escalationTrialsHighestTrialReached": "Picco d'Intensificazione",
+          "armWrestlingWins": "Vittorie a braccio di ferro"
         },
-        "speedrunTitle": null,
-        "speedrunNote": null,
-        "speedrunEmpty": null,
-        "program": null,
-        "difficulty": null,
-        "allDifficulties": null,
-        "trial": null,
-        "time": null,
-        "holders": null,
-        "holdersMore": null,
-        "holdersCount": null,
-        "withheld": null,
-        "showAll": null,
-        "showLess": null,
-        "submissions": null,
+        "speedrunTitle": "Catalogo delle speedrun",
+        "speedrunNote": "Le run più veloci mai registrate divisi per test e difficoltà, da quelle tracciate in automatico a quelle inviateci e approvate. Clicca su una riga per mostrare i detentori dei record in diretta sulla classifica.",
+        "speedrunEmpty": "Nessun record speedrun in questa selezione.",
+        "program": "Programma",
+        "difficulty": "Difficoltà",
+        "allDifficulties": "Tutte le difficoltà",
+        "trial": "Test",
+        "time": "Tempo",
+        "holders": "Detentori",
+        "holdersMore": "+{count}",
+        "holdersCount": "{count} soggetti condividono il record",
+        "withheld": "Soggetto trattenuto",
+        "showAll": "Mostra tutte le {count} voci",
+        "showLess": "Mostra meno voci",
+        "submissions": "{count} run inviateci e approvate sono qui",
         "you": {
-          "closest": null,
-          "gap": null,
-          "beaten": null,
-          "ofRecord": null,
-          "rankToday": null
+          "closest": "I tuoi record migliori",
+          "gap": "{gap} di distanza dal record, {share} delle posizioni rimaste.",
+          "beaten": "Hai raggiunto od oltrepassato il record della snapshot.",
+          "ofRecord": "{share} del record",
+          "rankToday": "#{rank} oggi"
         },
-        "showHolders": null,
-        "holdersFailed": null
+        "showHolders": "Mostra {count} detentore | Mostra {count} detentori",
+        "holdersFailed": "Caricamento fallito, riprova"
       }
     }
   }
