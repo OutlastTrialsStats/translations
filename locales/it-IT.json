@@ -2,6 +2,7 @@
   "stats": {
     "COMPLETED_TRIALS": "Test Completati",
     "DEATHS": "Morti",
+    "TRIALS_PER_DEATH": null,
     "PRESTIGE": "Prestigio",
     "REAGENTS_RELEASED": "Reagenti Liberati",
     "FAILED_TRIALS": "Test Falliti",
@@ -116,7 +117,9 @@
       "discordBot": "Bot Discord",
       "compare": "Confronta",
       "maps": "Mappa Interattiva",
-      "skinStudio": "Reagent Studio"
+      "skinStudio": "Reagent Studio",
+      "claimRequest": "richiesta di rivendicazione",
+      "deletionForm": "modulo di cancellazione"
     },
     "items": {
       "what-is-totstats": {
@@ -139,7 +142,7 @@
         "a": [
           "No. Il sito è un progetto di community non commerciale. Puoi visualizzare profili, classifiche ed encomi senza alcun account. C'è bisogno di accedere al proprio account Discord qualora volessi collegare e gestire il tuo profilo personale."
         ],
-        "keywords": "prezzo pagamento soldi account richiesto"
+        "keywords": "prezzo pagamento soldi account richiesto gratis gratuito free"
       },
       "data-source": {
         "q": "Da dove arrivano i dati?",
@@ -152,17 +155,17 @@
       "languages": {
         "q": "Il sito è disponibile nella mia lingua?",
         "a": [
-          "Il sito è attualmente disponibile in 9 lingue e seleziona in automatico quella impostata dal tuo browser. Puoi cambiarla in ogni momento dal selettore a piè di pagina.",
+          "Il sito è attualmente disponibile in {languages} lingue e seleziona in automatico quella impostata dal tuo browser. Puoi cambiarla in ogni momento dal selettore a piè di pagina.",
           "Le traduzioni sono fatte dalla community. Se la tua lingua non c'è o qualcosa non è stato scritto correttamente, puoi aiutarci su {github}."
         ],
-        "keywords": "traduzione traduci lingua tedesco francese spagnolo russo polacco italiano cinese arabo"
+        "keywords": "traduzione traduci lingua tedesco francese spagnolo russo polacco italiano cinese arabo turco"
       },
       "report-bug": {
         "q": "Dove posso segnalare un bug o proporre nuove funzionalità?",
         "a": [
           "Entra nel nostro {discord} e posta tutto nel canale support o feedback. Uno screenshot e il link alla pagina o al profilo segnalati ci sono di grande aiuto."
         ],
-        "keywords": "bug errore rotto idea proposta feedback contatto"
+        "keywords": "bug errore rotto idea proposta feedback contatto supporto aiuto"
       },
       "add-account": {
         "q": "Come faccio ad avere il mio account monitorato?",
@@ -216,7 +219,7 @@
           "La maggior parte degli aggiornamenti semplicemente non sono ancora conclusi: una volta eseguito l'accesso e passata la coda, i punteggi vengono aggiornati. Puoi anche richiedere un aggiornamento sul tuo profilo.",
           "Alcuni valori, specialmente dei minigiochi, non provengono dai servizi di gioco e non possiamo mostrarli. Se un numero ti risulta sbagliato, faccelo sapere sul nostro {discord}."
         ],
-        "keywords": "sbagliato vecchio obsoleto errato mancante statistiche minigiochi"
+        "keywords": "sbagliato vecchio obsoleto errato mancante statistiche minigiochi profilo non aggiornato non si aggiorna bloccato"
       },
       "inactive-label": {
         "q": "Che cosa significa \"Inattivo\" sul profilo di qualcuno?",
@@ -237,21 +240,22 @@
         "q": "Come collego il mio profilo di gioco al mio account?",
         "a": [
           "Il collegamento prova che il profilo appartiene a te. Puoi nasconderlo, scegliere quali sezioni sono pubbliche, scegliere uno sfondo, ottenere ruoli dal nostro bot Discord e richiedere aggiornamenti più frequenti.",
-          "Verifichiamo la proprietà di un profilo abbinando l'ID di piattaforma del collegamento sul tuo account Discord e il profilo di gioco, in modo tale che sia proprio l'account da cui tu giochi."
+          "Se nessuno dei due metodi funziona, invia una {claimRequest} con degli screenshot e il nostro team la controllerà manualmente."
         ],
         "steps": [
-          "Su Discord, apri le Impostazioni utente → Collegamenti e connetti il tuo account Steam, PlayStation o Xbox.",
-          "Apri la pagina \"{linkPage}\" e accedi con Discord.",
-          "Seleziona il tuo profilo di gioco. Si collega immediatamente."
+          "Apri la pagina \"{linkPage}\" e accedi.",
+          "Scegli \"Richiesta d'amicizia\" e inserisci il tuo Codice Amico. Funziona su ogni piattaforma. Accetta in gioco la richiesta d'amicizia del nostro bot, poi rimuovi il bot dalla tua lista amici.",
+          "Oppure, se il tuo account Steam, PlayStation o Xbox è connesso al tuo account Discord, scegli \"Connessioni Discord\" e seleziona il tuo profilo di gioco. Deve essere l'account da cui giochi."
         ],
-        "keywords": "collega rivendica verifica accesso discord connetti profilo personale"
+        "keywords": "collega rivendica verifica accesso discord connetti profilo personale richiesta amicizia codice amico steam playstation ps4 ps5 xbox switch"
       },
       "link-epic": {
         "q": "Gioco da Epic Games. Posso collegare il mio profilo?",
         "a": [
-          "Non in autonomia, purtroppo Discord non offre un collegamento a Epic Games che possiamo usare per verificare il tuo account. Apri un ticket di supporto sul nostro {discord} e collegheremo il tuo profilo manualmente."
+          "Sì. Discord non offre un collegamento a Epic Games che possiamo usare, quindi scegli \"Richiesta d'amicizia\" nella pagina \"{linkPage}\" e inserisci il tuo Codice Amico. Accetta in gioco la richiesta d'amicizia del nostro bot e poi rimuovilo. Il tuo profilo sarà collegato.",
+          "Se non funziona, invia una {claimRequest} con degli screenshot e il nostro team la controllerà manualmente."
         ],
-        "keywords": "epic games collega rivendica ticket"
+        "keywords": "epic games collega rivendica richiesta amicizia codice amico"
       },
       "link-not-tracked": {
         "q": "Il mio profilo non compare quando provo a collegarlo. Che faccio?",
@@ -264,15 +268,15 @@
       "link-rules": {
         "q": "Posso collegare più di un profilo o cambiarlo con un altro?",
         "a": [
-          "Ogni account Discord può collegare soltanto un profilo di gioco e ogni profilo di gioco può essere collegato a un solo account Discord.",
-          "Per cambiare, scollega il profilo che hai attualmente in {settings} sotto Account e collega l'altro. Se qualcun'altro ha già collegato il tuo profilo, contattaci sul nostro {discord}."
+          "Sì. Puoi collegare fino a {max} profili di gioco al tuo account. Ogni profilo di gioco può essere collegato a un solo account.",
+          "In {settings} puoi aggiungere e scollegare profili e scegliere il tuo profilo principale. Il profilo principale viene usato per il nostro bot Discord e per il link al profilo nel menu. Se qualcun altro ha già collegato il tuo profilo, invia una {claimRequest} con le prove che è tuo."
         ],
-        "keywords": "scollega scambia cambia multiplo secondo account alt"
+        "keywords": "scollega scambia cambia multiplo più profili secondo account alt profilo principale"
       },
       "customize-profile": {
         "q": "Posso personalizzare il mio profilo?",
         "a": [
-          "Sì. Una volta collegato il tuo profilo, può selezionare uno tra 16 sfondi diversi in {settings} sotto Aspetto e scegli quali sezioni tenere pubbliche sotto Privacy.",
+          "Sì. Una volta collegato il tuo profilo, può selezionare uno tra 20 sfondi diversi in {settings} sotto Aspetto e scegli quali sezioni tenere pubbliche sotto Privacy.",
           "Il titolo mostrato su un profilo è casuale e non può essere selezionato."
         ],
         "keywords": "sfondo banner aspetto titolo personalizza"
@@ -280,7 +284,7 @@
       "hide-profile": {
         "q": "Come nascondo il mio profilo?",
         "a": [
-          "Collega il tuo profilo, apri {settings} e attiva \"Nascondi Profilo\" sotto Privacy. I profili nascosti non appaiono nelle ricerche e nelle classifiche, in più gli altri giocatori non possono vederli. Solo tu puoi ancora vedere il tuo profilo.",
+          "Collega il tuo profilo, apri {settings} e imposta il tuo profilo su \"Nascosto\" sotto Privacy. I profili nascosti non appaiono nelle ricerche e nelle classifiche, in più gli altri giocatori non possono vederli. Solo tu puoi ancora vedere il tuo profilo.",
           "Puoi renderlo nuovamente visibile in ogni momento."
         ],
         "keywords": "nascondi privato invisibile privacy rimuovi ricerca classifiche"
@@ -302,8 +306,8 @@
       "delete-data": {
         "q": "Come cancello i miei dati?",
         "a": [
-          "Apri {settings}, vai su Account e seleziona \"Elimina Dati Profilo\". Confermerai l'eliminazione accedendo nuovamente con lo stesso account Discord. La rimozione è programmata per avviarsi dopo 7 giorni successivi alla richiesta. Elimineremo:",
-          "Fino ad allora puoi annullare l'eliminazione dei dati dalle impostazioni. Al termine del periodo, non si può tornare indietro: il tuo profilo verrà nascosto ed escluso da future collezioni finché non deciderai tu stesso di riattivarlo. Il tuo accesso a Discord e il collegamento al profilo resteranno, cosicché tu possa mantenerne il controllo.",
+          "Apri {settings} e seleziona \"Elimina Dati Profilo\". Confermerai l'eliminazione accedendo nuovamente con lo stesso account Discord. La rimozione è programmata per avviarsi dopo 7 giorni successivi alla richiesta. Elimineremo:",
+          "Fino ad allora puoi annullare l'eliminazione dei dati dalle impostazioni. Al termine del periodo, non si può tornare indietro: il profilo viene rimosso dal tuo account, non compare più sul sito e i suoi dati non vengono mai più raccolti. Il tuo accesso a Discord resta.",
           "Se vuoi che il tuo profilo venga eliminato anche dal sito, vedi {deleteAccount}."
         ],
         "bullets": [
@@ -318,8 +322,8 @@
       "delete-account": {
         "q": "Come posso eliminare il mio account?",
         "a": [
-          "Accedi, vai su {settings}, clicca Account e seleziona \"Elimina account\" nella Zona Pericolosa. Confermerai l'eliminazione accedendo nuovamente col tuo account Discord. I tuoi token d'accesso a Discord verranno immediatamente eliminati; tutto il resto seguirà dopo un periodo di 7 giorni. Elimineremo:",
-          "Se un profilo di gioco è collegato, puoi scegliere cosa farne; nulla è pre-selezionato. \"Mantieni\" lo lascia sul sito come il profilo di qualsiasi altro giocatore senza un account, con le tue impostazioni attuali sulla visibilità; per cambiarli in un secondo momento, dovrai nuovamente collegare il profilo. \"Elimina\" ne ripulirà i dati e lo manterrà nascosto e bloccato da future collezioni. Se hai già fatto richiesta con \"Elimina Dati Profilo\", \"Mantieni\" la annullerà, mentre \"Elimina\" la porterà a termine.",
+          "Accedi, vai su {settings}, clicca Account e seleziona \"Elimina account\" sotto \"Account & Dati\". Confermerai l'eliminazione accedendo nuovamente col tuo account Discord. I tuoi token d'accesso a Discord verranno immediatamente eliminati; tutto il resto seguirà dopo un periodo di 7 giorni. Elimineremo:",
+          "Se un profilo di gioco è collegato, puoi scegliere cosa farne; nulla è pre-selezionato. \"Mantieni\" lo lascia sul sito come il profilo di qualsiasi altro giocatore senza un account, con le tue impostazioni attuali sulla visibilità; per cambiarli in un secondo momento, dovrai nuovamente collegare il profilo. \"Elimina\" ne cancella anche i dati, lo rimuove dal sito e ne blocca definitivamente la raccolta. Se hai già fatto richiesta con \"Elimina Dati Profilo\", \"Mantieni\" la annullerà, mentre \"Elimina\" la porterà a termine.",
           "Verrai disconnesso subito dopo. Riaccedendo entro 7 giorni, l'eliminazione sarà annullata. Passato il periodo, non si potrà tornare indietro e accedendo di nuovo con Discord verrà creato un nuovo account vuoto. Gli account dello staff non possono essere eliminati allo stesso modo; un admin deve prima rimuovere il ruolo da staff."
         ],
         "bullets": [
@@ -340,9 +344,10 @@
       "opt-out-without-account": {
         "q": "Non uso Discord. Come posso far si che i miei dati vengano rimossi?",
         "a": [
-          "Inviaci un'email a {email} oppure apri un ticket sul nostro {discord} e dicci di quale profilo si tratta. Lo nasconderemo e smetteremo di raccoglierne i dati."
+          "Usa il {deletionForm}. Non ti serve un account. Scegli il tuo profilo, indicaci come contattarti e aggiungi uno screenshot della tua scheda giocatore in gioco con il nome e il Codice Amico. Il nostro team verifica che il profilo sia tuo, può richiedere qualche giorno. Poi i dati vengono eliminati, il profilo sparisce dal sito e non viene più tracciato.",
+          "Puoi anche scrivere a {email}."
         ],
-        "keywords": "email contatto rimuovi cancella senza discord gdpr"
+        "keywords": "email contatto rimuovi cancella modulo richiesta senza discord account gdpr"
       },
       "cookies": {
         "q": "Usate cookies o traccianti?",
@@ -451,7 +456,8 @@
         ],
         "keywords": "mail password passkey 2fa due fattori senza discord russia china login accesso registra"
       }
-    }
+    },
+    "resultCount": null
   },
   "home": {
     "hero": {
@@ -463,7 +469,8 @@
       "badges": "Encomi",
       "compare": "Confronta",
       "map": "Mappa",
-      "skinStudio": "Reagent Studio"
+      "skinStudio": "Reagent Studio",
+      "replay": null
     },
     "featuredUsers": {
       "title": "Reagenti in Evidenza"
@@ -473,6 +480,18 @@
       "subtitle": "Gli abiti più indossati dai Reagenti in questo momento.",
       "equipped": "Reagenti",
       "viewAll": "Mostra tutti"
+    },
+    "replay": {
+      "eyebrow": null,
+      "title": null,
+      "desc": null,
+      "features": {
+        "firstPerson": null,
+        "freecam": null,
+        "players": null,
+        "outside": null
+      },
+      "cta": null
     },
     "map": {
       "eyebrow": "Mappa di The Outlast Trials",
@@ -565,6 +584,7 @@
     "cosmeticFlagOnly": "Solo",
     "cosmeticFlagHide": "Nascondi",
     "subtitle": "Scopri la tua posizione tra tutti i reagenti",
+    "trialsPerDeathHint": null,
     "trialsProgram": "Programma",
     "trialsTrial": "Test",
     "trialsDifficulty": "Difficoltà",
@@ -1078,6 +1098,14 @@
       "inventory": "Inventario",
       "history": "Storico"
     },
+    "works": {
+      "title": null,
+      "all": null,
+      "fewer": null,
+      "likes": null,
+      "loadError": null,
+      "more": null
+    },
     "moreTabs": {
       "completedTrials": "Test Completati",
       "joinedEvents": "Eventi Partecipati",
@@ -1383,6 +1411,8 @@
     "searchTextShort": "Cerca...",
     "noResultsFound": "Nessun risultato",
     "clickToTrackAccount": "Clicca qui per tracciare l'account",
+    "trackAccount": "Traccia account",
+    "trackAccountHint": "Non ancora tracciato? Aggiungi l'account e le sue statistiche appariranno qui.",
     "enterSearchTerm": "Inserisci un termine di ricerca per trovare reagenti",
     "searchResults": "Risultati Ricerca",
     "recentPlayers": "Giocatori Recenti",
@@ -1409,6 +1439,11 @@
     "subtitle": "Roadmap di gioco per The Outlast Trials",
     "noEntries": "Nessuna voce di roadmap trovata",
     "showDetails": "Mostra Dettagli",
+    "hideDetails": "Nascondi dettagli",
+    "ends": "Termina {when}",
+    "starts": "Inizia {when}",
+    "assets": "Risorse di gioco",
+    "openImage": "Apri l'immagine di {title}",
     "status": {
       "inProgress": "In Corso",
       "planned": "Pianificato"
@@ -1417,7 +1452,15 @@
       "official": "Ufficiale",
       "unofficial": "Leak"
     },
-    "features": "Attivazione Funzionalità:"
+    "features": "Attivazione Funzionalità",
+    "groups": {
+      "program": "Programma",
+      "tasks": "Attività",
+      "catalog": "Catalogo",
+      "news": "Notizie",
+      "other": "Altro",
+      "reset": "Azzerato all'ingresso"
+    }
   },
   "compare": {
     "title": "Confronta",
@@ -1512,7 +1555,6 @@
     "unclaim_confirm": "Sei sicuro di voler scollegare il tuo profilo di gioco? Puoi comunque ricollegarlo in un altro momento.",
     "unclaim_success": "Profilo scollegato con successo!",
     "unclaim_failed": "Scollegamento profilo fallito",
-    "account": "Account",
     "claim_success_title": "Profilo collegato con successo!",
     "claim_success_description": "Il tuo profilo di gioco è ora collegato al tuo account Discord.",
     "already_linked_title": "Già Collegato",
@@ -1526,14 +1568,12 @@
     "no_connections_claim": "Nessuna piattaforma di gioco collegata a Discord. Connecti Steam, PlayStation, o Xbox nelle tue impostazioni Discord, o richiedi un controllo manuale presentando screenshot come prova.",
     "claim_not_found_hint": "Il tuo profilo non viene mostrato o non può essere trovato?",
     "page_title": "Collega Account",
-    "page_subtitle": "Collega il tuo profilo di gioco al tuo account Discord",
-    "step_1_title": "Collega piattaforma a Discord",
-    "step_1_desc": "Nelle Impostazioni Discord → {connections}, collega il tuo account Steam, PlayStation, Xbox o Epic.",
+    "page_subtitle": "Accedi e collega il tuo profilo di gioco",
     "steps": {
       "discord_desc": "Accedi cosicché riusciamo a vedere le piattaforme collegate al tuo Discord.",
       "profile_desc": "Scegli il tuo profilo di gioco o verificalo con il tuo codice amico.",
       "done": "Fatto",
-      "done_desc": "Le tue statistiche, encomi e impostazioni sono pronti.",
+      "done_desc": "Guarda le tue statistiche e i tuoi encomi e personalizza il tuo profilo.",
       "login_title": "Accedi",
       "login_desc": "Accedi con Discord, con la tua mail o una passkey."
     },
@@ -1610,16 +1650,59 @@
       "login": "Accedi con email o passkey",
       "account": "Account Email",
       "error_getting_url": "Impossibile recuperare l'URL d'accesso",
-      "denied": "L'accesso è stato annullato"
-    },
-    "step_1_email_hint": "Vuoi accedere con l'email? Potrai verificare il tuo profilo con una richiesta d'amicizia in gioco."
+      "discord_conflict": null,
+      "denied": "L'accesso è stato annullato",
+      "signup": null
+    }
   },
   "settings": {
+    "identity": {
+      "title": null,
+      "description": null,
+      "picture": {
+        "title": null,
+        "upload": null,
+        "change": null,
+        "remove": null,
+        "own": null,
+        "discord": null,
+        "none": null,
+        "saved": null,
+        "removed": null
+      },
+      "name": {
+        "title": null,
+        "firstHint": null,
+        "changeHint": null,
+        "changeableAt": null,
+        "saved": null
+      },
+      "crop": {
+        "title": null,
+        "hint": null,
+        "label": null,
+        "zoom": null
+      },
+      "errors": {
+        "NAME_INVALID": null,
+        "NAME_RESERVED": null,
+        "NAME_TAKEN": null,
+        "NAME_CHANGE_TOO_EARLY": null,
+        "IMAGE_INVALID": null,
+        "IDENTITY_LOCKED": null,
+        "type": null,
+        "tooLarge": null,
+        "unreadable": null,
+        "tooManyRequests": null,
+        "generic": null
+      }
+    },
     "title": "Impostazioni",
     "subtitle": "Gestisci il tuo profilo e le preferenze sulla privacy",
     "tabs": {
       "appearance": "Aspetto",
-      "account": "Account"
+      "account": "Account",
+      "profile": "Profilo di gioco"
     },
     "saving": "Salvataggio…",
     "saved": "Salvato",
@@ -1638,11 +1721,11 @@
     },
     "processing": {
       "title": "Elaborazione dati",
-      "hint": "Disponibile mentre il tuo profilo è nascosto."
+      "hint": "Disponibile mentre il tuo profilo è nascosto.",
+      "freezeHint": "Disattivala per congelare le tue statistiche mentre il profilo è nascosto."
     },
     "accounts": {
       "title": "Profili di Gioco",
-      "description": "Questi profili di gioco sono collegati al tuo account Discord. Il tuo profilo principale viene usato per il bot Discord, crediti mappa e il profilo collegato nel menu.",
       "unknownName": "Profilo sconosciuto",
       "primaryBadge": "Profilo principale",
       "makePrimary": "Imposta come principale",
@@ -1650,10 +1733,16 @@
       "primaryFailed": "Errore nel cambio profilo principale",
       "linkedOn": "Collegato il {date}",
       "limitReached": "Hai raggiunto il limite di {max} profili collegati.",
-      "unlinkConfirm": "Sei sicuro di voler scollegare {name} dal tuo account Discord? Puoi ricollegarlo di nuovo successivamente.",
       "addChip": "Aggiungi",
       "actions": "Azioni profilo",
-      "wipeScheduled": "Eliminazione dati programmata"
+      "wipeScheduled": "Eliminazione dati programmata",
+      "empty": "Nessun profilo di gioco ancora collegato. Collegane uno per modificarne la privacy e l'aspetto.",
+      "linkedDescription": "Questi profili di gioco sono collegati al tuo account. Il tuo profilo principale viene usato per il bot Discord, crediti mappa e il profilo collegato nel menu.",
+      "unlinkText": "Sei sicuro di voler scollegare {name} dal tuo account? Puoi ricollegarlo di nuovo successivamente.",
+      "addProfile": "Aggiungi profilo",
+      "primaryHint": "Usato per il bot Discord, i crediti delle mappe e il link al profilo nel menu.",
+      "unlinkHint": "Elimina anche la cronologia dei progressi registrata. Potrai collegare di nuovo il profilo in seguito.",
+      "unlinkCancelsWipeHint": "Annulla anche l'eliminazione dei dati programmata e cancella la cronologia dei progressi registrata."
     },
     "profileDetails": {
       "title": "Cosa vedono gli altri",
@@ -1665,7 +1754,12 @@
       "lastLogin": "Ultimo accesso",
       "lastLoginHint": "La data esatta, un'approssimazione o nulla.",
       "progressHistory": "Storico progressi",
-      "progressHistoryHint": "La finestra Storico con il grafico e la timeline dei tuoi progressi."
+      "progressHistoryHint": "La finestra Storico con il grafico e la timeline dei tuoi progressi.",
+      "hiddenHint": "Il tuo profilo è nascosto. Queste scelte varranno quando lo renderai visibile.",
+      "itemCollection": "Collezione di oggetti",
+      "itemCollectionHint": "Se la nascondi, esci anche dalla classifica dei collezionisti e dagli elenchi dei proprietari.",
+      "searchEngines": "Google e altri motori di ricerca",
+      "searchEnginesHint": "Se lo disattivi, può volerci un po' prima che i risultati spariscano. La ricerca di TOTStats trova comunque il tuo profilo."
     },
     "lastLoginToggle": {
       "exact": "Exact",
@@ -1682,9 +1776,14 @@
         "title": "Account Discord",
         "description": "Accedi ad Outlast Trials Stats col tuo account Discord.",
         "signedIn": "Accesso effettuato con Discord"
-      }
+      },
+      "signIn": {
+        "discord": "Accedi con Discord.",
+        "email": "Accedi con la tua email.",
+        "both": "Accedi con Discord o con la tua email."
+      },
+      "yourData": "I tuoi dati"
     },
-    "no_linked_profile": "Nessun profilo di gioco collegato. Collegane uno dal menu utente per configurarne le varie visibilità.",
     "privacy": {
       "title": "Privacy",
       "description": "Gestisci chi può visualizzare il tuo profilo e se i dati possono continuare ad aggiornarsi."
@@ -1703,6 +1802,10 @@
     "appearance": {
       "description": "Personalizza come il tuo profilo appare agli altri."
     },
+    "profileLayout": {
+      "title": null,
+      "hint": null
+    },
     "background": {
       "title": "Sfondo Profilo",
       "description": "Scegli un'immagine di sfondo che verrà mostrata sulla pagina del tuo profilo.",
@@ -1712,7 +1815,8 @@
       "title": "Visore notturno",
       "description": "Come il tuo Reagente indosserà il visore nella visuale 3D sul tuo profilo.",
       "up": "Alzati sulla testa",
-      "down": "Abbassati sugli occhi"
+      "down": "Abbassati sugli occhi",
+      "hint": "Nella visuale 3D sul tuo profilo."
     },
     "profileAccent": {
       "title": "Colore Principale",
@@ -1752,7 +1856,8 @@
       "description": "Vengono mostrate come icone sul tuo profilo. Inserisci solo il nome utente, non un link.",
       "placeholder": "nome utente",
       "discordPlaceholder": "Nome utente Discord",
-      "invalid": "Nome {platform} non valido"
+      "invalid": "Nome {platform} non valido",
+      "hint": "Inserisci solo il nome utente, non un link."
     },
     "country": {
       "title": "Nazione",
@@ -1760,10 +1865,8 @@
       "none": "Nessuna nazione"
     },
     "deleteProfile": {
-      "sectionTitle": "Zona Pericolosa",
       "title": "Elimina Dati Profilo",
       "profileTitle": "Elimina i dati di {name}",
-      "hint": "Cancella tutti i dati salvati su outlasttrialsstats.com. Non avrà alcun effetto sul gioco, il tuo accesso a Discord e profilo collegato rimarranno intatti.",
       "whatHeader": "Verranno eliminati i seguenti:",
       "whatItems": [
         "Statistiche e storico dei test (Test Recenti)",
@@ -1777,7 +1880,6 @@
       "button": "Elimina tutti i dati del profilo",
       "confirmTitle": "Eliminare tutti i dati del profilo?",
       "profileConfirmTitle": "Eliminare tutti i dati di {name}?",
-      "confirmText": "Tutte le tue statistiche, gli accessori, encomi, dati Invasione, test e pacchetti del negozi verranno rimossi del tutto. Il tuo profilo sarà nascosto e bloccato da future collezioni fino al momento in cui non deciderai tu stesso di riattivarlo e di renderlo nuovamente visibile. Il tuo account Discord e profilo collegato resteranno intatti.",
       "gracePeriod": "I tuoi dati verranno eliminati dopo 7 giorni. Fino a quel momento puoi annullare l'eliminazione dalle impostazioni.",
       "understand": "Comprendo che i miei dati del profilo verranno eliminati per sempre tra 7 giorni.",
       "scheduled": "I dati del tuo profilo verranno eliminati il {date}.",
@@ -1794,7 +1896,9 @@
       "error": "Impossibile eliminare i dati del profilo",
       "emailReauthFailed": "Non siamo riusciti a confermare il tuo accesso. I dati del tuo profilo non sono stati eliminati, per favore riprova.",
       "emailReauthMismatch": "Hai eseguito l'accesso con un'email diversa. I dati del tuo profilo non sono stati eliminati. Accedi con l'email di questo account.",
-      "emailReauthCancelled": "L'accesso è stato annullato. I dati del tuo profilo non sono stati eliminati."
+      "emailReauthCancelled": "L'accesso è stato annullato. I dati del tuo profilo non sono stati eliminati.",
+      "rowHint": "Cancella tutti i dati di gioco salvati su outlasttrialsstats.com e rimuovi il profilo dal sito e dal tuo account. Non avrà alcun effetto sul gioco e potrai comunque accedere.",
+      "confirmBody": "Tutte le tue statistiche, gli accessori, encomi, dati Invasione, test e pacchetti del negozio verranno rimossi del tutto. Il profilo scompare dal sito e dal tuo account e non verrà mai più raccolto. Il tuo account resterà."
     },
     "reauth": {
       "hint": "Per confermare, accedi nuovamente col tuo account Discord.",
@@ -1804,8 +1908,6 @@
       "continueWithEmail": "Continua con l'email"
     },
     "accountData": {
-      "sectionTitle": "I Tuoi Dati",
-      "sectionDescription": "Scarica una copia dei tuoi dati o elimina il tuo account.",
       "exportTitle": "Scarica i tuoi dati",
       "exportDescription": "Scarica tutto quello che abbiamo salvato sul tuo account e profilo collegato sottoforma di pagina HTML.",
       "exportButton": "Scarica i miei dati",
@@ -1842,13 +1944,16 @@
           "verifications": "Verifiche",
           "pendingClaims": "Rivendicazioni in attesa",
           "claimRequests": "Richieste rivendicazione",
+          "studioLooks": null,
+          "studioWorks": null,
+          "studioLikes": null,
+          "studioReports": null,
           "auditEntries": "Log attività"
         }
       },
       "exportError": "Non siamo riusciti ad esportare i tuoi dati. Riprova tra qualche minuto.",
       "exportRateLimited": "Hai richiesto molte volte i tuoi dati troppo in fretta. Riprova tra qualche minuto.",
       "deleteTitle": "Elimina Account",
-      "deleteHint": "Elimina il tuo account Outlast Trials Stats e scollegalo da Discord.",
       "deleteWhatItems": [
         "Il tuo ID Discord, nome, avatar e indirizzo email",
         "I token di accesso a Discord che abbiamo salvato (non appena darai conferma; faremo la revoca direttamente a Discord)",
@@ -1860,11 +1965,10 @@
       "profileKeepHint": "Il tuo profilo rimane sul sito come quello di qualsiasi altro giocatore senza un account, con le impostazioni di visibilità attuali. la tua bio, nazione, test preferito e link ai social verranno rimossi. Per cambiarli in un secondo momento, dovrai ricollegare il tuo profilo.",
       "profileKeepCancelsWipe": "Questo cancellerà anche tutte le richieste di eliminazione dati profilo in attesa.",
       "profileWipe": "Elimina anche i miei dati del profilo",
-      "profileWipeHint": "Le tue statistiche verranno ripulite e il profilo rimarrà nascosto ed escluso da future collezioni. Soltanto ricollegando il proprio profilo si può annullare questo stato.",
+      "profileWipeHint": "Le tue statistiche vengono eliminate, il profilo scompare dal sito e la raccolta dei suoi dati viene bloccata definitivamente.",
       "profileChoiceRequired": "Un profilo di gioco è ora collegato al tuo account. Scegli cosa dovrebbe accadergli.",
       "button": "Elimina account",
       "confirmTitle": "Eliminare il tuo account?",
-      "confirmWarning": "Alla conferma verrai scollegato e i token d'accesso a Discord che abbiamo saranno direttamente eliminati e revocati. Dopo un periodo di 7 giorni, il tuo profilo e dati personali verranno eliminati per sempre. Rieseguendo l'accesso entro i 7 giorni che precedono l'eliminazione, si annullerà il processo; passato ciò non sarà più possibile farlo.",
       "understand": "Comprendo che il mio account verrà cancellato per sempre tra 7 giorni.",
       "scheduled": "L'eliminazione del tuo account è stata programmata. Riaccedi entro 7 giorni per annullare l'operazione.",
       "deletionCancelled": "Bentornato! L'eliminazione del tuo account è stata annullata.",
@@ -1877,7 +1981,12 @@
       "deleteEmailLoginItem": "Il tuo accesso email con indirizzo, password, passkeys e impostazioni per autenticazione a due fattori",
       "emailReauthFailed": "Non siamo riusciti a confermare il tuo accesso. Il tuo account non è stato eliminato, per favore riprova.",
       "emailReauthMismatch": "Hai eseguito l'accesso con un'email diversa. Il tuo account non è stato eliminato. Accedi con la stessa email di questo account.",
-      "emailReauthCancelled": "L'accesso è stato annullato. Il tuo account non è stato eliminato."
+      "emailReauthCancelled": "L'accesso è stato annullato. Il tuo account non è stato eliminato.",
+      "deleteRowHint": "Elimina il tuo account Outlast Trials Stats insieme ai suoi metodi di accesso.",
+      "confirmBody": "Alla conferma verrai subito scollegato. Dopo un periodo di 7 giorni, il tuo account e i tuoi dati personali verranno eliminati per sempre. Rieseguendo l'accesso entro questi 7 giorni, l'eliminazione verrà annullata; passato questo periodo non sarà più possibile farlo.",
+      "exportHint": "Una copia dei dati del tuo account e dei profili collegati, come pagina HTML.",
+      "deleteHint": "Eliminato definitivamente dopo 7 giorni. Se accedi di nuovo prima, la cancellazione viene annullata.",
+      "deleteSentence": "Se elimini il tuo account, sparisce definitivamente dopo 7 giorni, a meno che tu non acceda di nuovo prima."
     },
     "accountSection": {
       "title": "Account & Dati",
@@ -1893,7 +2002,6 @@
       "notLinked": "Non connesso",
       "connect": "Connetti",
       "remove": "Rimuovi",
-      "manage": "Gestisci password, 2FA & passkeys",
       "signedIn": "Hai eseguito l'accesso con questo account.",
       "removed": "Il metodo di accesso è stato rimosso.",
       "cancelled": "L'accesso è stato annullato. Modifiche non apportate.",
@@ -1903,15 +2011,86 @@
       "removeDiscordText": "Non potrai più accedere con Discord, e i profili non possono più essere collegati attraverso i tuoi collegamenti di Discord. Non potrai più collegare Discord.",
       "removeEmailTitle": "Rimuovere l'accesso con email?",
       "removeEmailText": "Il tuo accesso con email verrà eliminato assieme a password, passkeys e l'autenticazione a due fattori. Non potrai più eseguirci l'accesso.",
+      "emailLogin": {
+        "title": null,
+        "description": null,
+        "loading": null,
+        "loadFailed": null,
+        "retry": null,
+        "address": null,
+        "addressHint": null,
+        "addressUnverified": null,
+        "change": null,
+        "password": null,
+        "passwordChanged": null,
+        "passwordSet": null,
+        "noPassword": null,
+        "setPassword": null,
+        "securityTitle": null,
+        "passkeys": null,
+        "passkeysHint": null,
+        "noPasskeys": null,
+        "addPasskey": null,
+        "passkeyFallback": null,
+        "added": null,
+        "onlySignIn": null,
+        "authenticator": null,
+        "authenticatorHint": null,
+        "authenticatorActive": null,
+        "setUp": null,
+        "fallback": {
+          "OTP": null,
+          "SECURITY_KEY": null
+        },
+        "recoveryCodes": null,
+        "recoveryCodesHint": null,
+        "recoveryCodesNeedApp": null,
+        "recoveryCodesOnly": null,
+        "recoveryCodesCreated": null,
+        "recoveryCodesActive": null,
+        "generate": null,
+        "regenerate": null,
+        "cancelled": null,
+        "failed": null,
+        "unchanged": null,
+        "actionFailed": null,
+        "done": {
+          "UPDATE_PASSWORD": null,
+          "ADD_PASSKEY": null,
+          "CONFIGURE_TOTP": null,
+          "RECOVERY_CODES": null,
+          "UPDATE_EMAIL": null,
+          "DELETE_CREDENTIAL": null
+        }
+      },
       "errors": {
         "INVALID_REDIRECT_URI": "Qualcosa è andato storto. Riprova.",
         "AUTH_FAILED": "Non siamo riusciti a confermare l'accesso. Riprova.",
         "LOGIN_NOT_FRESH": "Per la tua sicurezza, riesegui nuovamente l'accesso. Poi collega il tuo nuovo metodo d'accesso entro 10 minuti.",
         "IDENTITY_ALREADY_LINKED": "Questo accesso appartiene già a un altro account di Outlast Trials Stats. Gli account non possono essere uniti: Accedi prima all'altro e rimuovilo o elimina quell'account, altrimenti usa un metodo d'accesso diverso.",
+        "EMAIL_LOGIN_DISCARDED": null,
         "LAST_LOGIN_METHOD": "Non puoi rimuovere il tuo singolo metodo d'accesso.",
         "IDP_UNAVAILABLE": "Il nostro servizio d'accesso non è disponibile al momento. Per favore riprova più tardi.",
+        "IDP_NOT_LINKED": null,
+        "CREDENTIAL_NOT_FOUND": null,
+        "INVALID_ACCOUNT_ACTION": null,
+        "IDENTITY_MISMATCH": null,
         "generic": "Qualcosa è andato storto. Riprova."
-      }
+      },
+      "keepOne": "Almeno un metodo deve restare collegato."
+    },
+    "profileVisibility": {
+      "title": "Visibilità del profilo",
+      "hint": "Un profilo nascosto non compare tra le ricerche né sulle classifiche, e gli altri giocatori non possono aprirlo."
+    },
+    "unsaved": {
+      "title": "Scartare le modifiche non salvate?",
+      "text": "Non hai salvato le modifiche a \"Su di me\" o \"Collegamenti ai social\". Se continui, andranno perse.",
+      "discard": "Scarta modifiche"
+    },
+    "recordProgress": {
+      "title": "Registra i progressi",
+      "hint": "Salva come cambiano le tue statistiche nel tempo. Se la disattivi, quanto già salvato resta."
     }
   },
   "profileDeletionRequest": {
@@ -1934,8 +2113,8 @@
       },
       "verified": {
         "title": "Cancella il tuo profilo dalle impostazioni",
-        "desc": "Il tuo profilo è collegato, perciò puoi cancellarlo tu stesso. In Impostazioni → Account, scegli Elimina tutti i dati del profilo.",
-        "button": "Apri impostazioni account"
+        "desc": "Il tuo profilo è collegato, perciò puoi cancellarlo tu stesso. Apri le impostazioni e scegli Elimina tutti i dati del profilo.",
+        "button": "Apri impostazioni"
       },
       "signedOutAny": {
         "title": "Eliminalo tu stesso",
@@ -2009,53 +2188,16 @@
   },
   "contribute": {
     "title": "TOTStatsMonitor",
-    "hero": {
-      "eyebrow": "App desktop per Windows"
-    },
     "flow": {
-      "eyebrow": "Community",
       "meet": "Incontra altri giocatori in un match",
       "send": "I loro ID profilo ci vengono inviati",
       "track": "Nuovi giocatori appariranno sul sito",
       "total": "Profili tracciati finora"
     },
-    "banner": {
-      "desc": "Mostra il test che stai giocando sul tuo profilo Discord e ci aiuta a trovare nuovi giocatori mentre giochi"
-    },
     "howTo": {
-      "title": "Per iniziare",
-      "step1Title": "Scaricalo ed eseguilo",
-      "step1Desc": "L'app si installa in autonomia e si avvia con Windows. Puoi disattivarlo nella barra delle applicazioni in ogni momento.",
-      "step2Title": "Gioca",
-      "step2Desc": "E' presente nella barra delle applicazioni e legge i log che il gioco già scrive. Non tocca nulla, memoria o dati che siano, e non necessita di opzioni d'avvio.",
-      "step3Title": "Ottieni il tuo encomio",
-      "step3Desc": "Ogni collaboratore riceverà automaticamente un encomio Collaboratore esclusivo sul proprio profilo.",
       "download": "Scarica per Windows",
       "viewSource": "Vedi su GitHub",
       "smartScreenNote": "L'eseguibile non ha firma digitale, perciò Windows SmartScreen ti avviserà al primo avvio. Clicca su \"Ulteriori informazioni\", poi \"Esegui comunque\"."
-    },
-    "features": {
-      "presence": {
-        "title": "Discord Rich Presence",
-        "newTag": "Nuovo",
-        "desc": "Il tuo profilo Discord mostra il test attualmente in corso, letto direttamente dai log di gioco.",
-        "statusTitle": "Stato del test in diretta",
-        "statusDesc": "Quale test, in quale mappa, a che difficoltà, la capienza del party e da quanto tempo sei lì dentro.",
-        "artworkTitle": "Anteprima e collegamento statistiche",
-        "artworkDesc": "L'anteprima grafica del test è inclusa, in aggiunta a un bottone che è collegato alla pagina con tue statistiche."
-      },
-      "data": {
-        "title": "Collabora coi dati giocatore",
-        "desc": "Il sito può solo tracciare i giocatori che già conosce. E' così che troviamo quelli nuovi.",
-        "discoverTitle": "Individua nuovi giocatori",
-        "discoverDesc": "Mentre sei in una partita, l'app raccoglie gli ID profilo dei giocatori che incontri e li invia ad outlasttrialsstats.com.",
-        "privacyTitle": "Solo ID profilo",
-        "privacyDesc": "Soltanto gli ID, il loro e il tuo da collaboratore. Niente nomi, niente chat, nulla che riguardi le tue prestazioni."
-      }
-    },
-    "reward": {
-      "title": "Ricompensa Collaboratore",
-      "desc": "Ogni contributo aiuta la community a crescere. I collaboratori attivi vengono riconosciuti con un encomio esclusivo sul profilo."
     },
     "personal": {
       "title": "I Tuoi Contributi",
@@ -2064,22 +2206,35 @@
     },
     "leaderboard": {
       "title": "Top Collaboratori",
-      "totalProfiles": "{count} profili tracciati in totale",
       "profiles": "Profili",
       "errorTitle": "Caricamento Fallito",
       "errorMessage": "Impossibile caricare i top collaboratori. Riprova più tardi."
+    },
+    "intro": null,
+    "presence": {
+      "title": null,
+      "body": null,
+      "link": null
+    },
+    "discovery": {
+      "title": null,
+      "body": null,
+      "privacy": null
+    },
+    "setup": {
+      "title": null,
+      "install": null,
+      "play": null
+    },
+    "badge": {
+      "title": null,
+      "body": null
     }
   },
   "discordBot": {
     "title": "Radio Futterman",
-    "hero": {
-      "eyebrow": "Bot Discord",
-      "rolesEyebrow": "Ruoli",
-      "leaderboardEyebrow": "Punteggi"
-    },
     "commands": {
       "title": "Comandi",
-      "subtitle": "Basta solo qualche comando slash e sei pronto a partire.",
       "admin": "Solo amministratori",
       "setupStart": "Ti guida attraverso il setup dei ruoli per il tuo server.",
       "syncProfile": "Aggiorna i tuoi stessi ruoli in base alle tue più recenti statistiche.",
@@ -2087,40 +2242,29 @@
       "setupLeaderboard": "Posta la classifica in un canale che si aggiorna ogni ora."
     },
     "invite": {
-      "desc": "Un bot Discord che assegna automaticamente ruoli, sincronizza i nicknames e mostra le classifiche basate sulle statistiche dei giocatori di The Outlast Trials.",
       "addBot": "Aggiungi al Server",
       "viewSource": "Vedi su GitHub"
     },
-    "features": {
-      "roles": {
-        "title": "Assegnazione Ruoli",
-        "desc": "Il bot assegna automaticamente ruoli Discord ai membri del tuo server in base alle loro statistiche su The Outlast Trials. I giocatori ottengono ruoli in base al loro prestigio, livello, artefatto, classifica Invasione e altro — aggiornati in tempo reale durante la sincronizzazione o quando entrano nel server.",
-        "categoriesTitle": "Categorie Supportate",
-        "autoTitle": "Automatico all'ingresso",
-        "autoDesc": "I membri verificati ricevono i loro ruoli automaticamente quando entrano nel tuo server.",
-        "syncTitle": "Sincronizza su richiesta",
-        "syncDesc": "I giocatori possono aggiornare i loro ruoli in qualsiasi momento, oppure gli admin possono sincronizzare tutti i membri in una volta sola.",
-        "customTitle": "Completamente personalizzabile",
-        "customDesc": "Assegna i tuoi ruoli alle categorie, o lascia che il bot li crei per te. Personalizza i messaggi del bot con le tue traduzioni."
-      },
-      "leaderboard": {
-        "title": "Classifica",
-        "desc": "Mostra classifiche live direttamente nei canali del tuo Discord. Imposta una classifica permanente che si aggiorna automaticamente ogni ora, oppure lascia che i giocatori controllino i ranking su richiesta con uno slash command.",
-        "autoTitle": "Canali ad aggiornamento automatico",
-        "autoDesc": "Fissa una classifica in un canale — si aggiorna ogni ora con i dati più recenti.",
-        "onDemandTitle": "Classifiche su richiesta",
-        "onDemandDesc": "I giocatori possono consultare qualsiasi categoria di classifica con uno slash command, con supporto alla paginazione."
-      },
-      "nameSync": {
-        "autoTitle": "Sincronizzazione nome",
-        "autoDesc": "Sincronizza automaticamente il nome del tuo profilo di The Outlast Trials con il tuo nickname Discord."
-      }
-    },
     "selfHost": {
-      "title": "Self-Hosting & Open Source",
-      "desc": "Il bot è completamente open-source e può essere installato autonomamente con Docker e PostgreSQL. Consulta la repository GitHub per le istruzioni di configurazione.",
-      "openSource": "Open Source",
       "viewDocs": "Vedi la documentazione"
+    },
+    "intro": null,
+    "roles": {
+      "title": null,
+      "body": null,
+      "sync": null,
+      "setup": null,
+      "categories": null
+    },
+    "board": {
+      "title": null,
+      "body": null,
+      "command": null,
+      "updated": null
+    },
+    "hosting": {
+      "title": null,
+      "body": null
     }
   },
   "common": {
@@ -2551,7 +2695,7 @@
       },
       "RUN_SUBMISSION_APPROVED": {
         "title": "Run approvata",
-        "body": "La run che ci hai inviato su {map} ({difficulty}) è ora nella classifica delle speedrun."
+        "body": "La tua run su {map} ({difficulty}) è ora nella classifica delle speedrun."
       },
       "RUN_SUBMISSION_REJECTED": {
         "title": "Run rifiutata",
@@ -2572,6 +2716,10 @@
       "REQUEST_MESSAGE_FROM_STAFF": {
         "title": "Nuovo messaggio dallo staff",
         "body": "Lo staff ti ha scritto riguardo a una delle tue richieste. Aprila per rispondere."
+      },
+      "STUDIO_WORK_REMOVED": {
+        "title": null,
+        "body": null
       }
     }
   },
@@ -2657,7 +2805,10 @@
       "submit": "Invia run",
       "next": "Continua",
       "back": "Indietro",
-      "privacyNote": "Soltanto lo staff vedrà le tue prove. Le teniamo permanentemente in modo che rimanga verificabile in classifica."
+      "privacyNote": "Soltanto lo staff vedrà le tue prove. Le teniamo permanentemente in modo che rimanga verificabile in classifica.",
+      "timeTooLong": "Sono più di {max} ore. Controlla il tempo.",
+      "proofIntro": "Aggiungi un link video, degli screenshot o entrambi.",
+      "pickMapFirst": "Scegli prima una mappa"
     },
     "success": {
       "title": "Run inviata",
@@ -2702,13 +2853,13 @@
       "profilePlaceholder": "Cerca il tuo profilo",
       "changeProfile": "Cambia",
       "profileRequired": "Scegli il profilo che vuoi collegare.",
-      "proofLabel": "Prove",
       "proofHint": "Screenshot del tuo profilo in gioco che mostrano il tuo nome e codice amico. Uno screenshot in più della piattaforma di gioco del tuo profilo può aiutare.",
       "proofRequired": "Allega almeno uno screenshot.",
       "messageLabel": "Messaggio (facoltativo)",
       "messageHint": "Qualsiasi cosa che possa aiutarci, per es. perché il collegamento automatico non funziona.",
       "privacyNote": "Soltanto gli admin vedono le tue prove. Teniamo le richieste e gli screenshot come prove del collegamento; vengono rimosse se il profilo di gioco viene eliminato.",
-      "submit": "Invia una richiesta di rivendicazione"
+      "submit": "Invia una richiesta di rivendicazione",
+      "introShort": "Un admin controlla le tue prove e collega il profilo al tuo account."
     },
     "blocked": {
       "title": "Non puoi rivendicare un altro profilo",
@@ -2748,12 +2899,12 @@
     },
     "sections": {
       "new": "Nuova richiesta",
-      "mine": "Le tue richieste"
+      "mine": "Le tue richieste",
+      "handled": "Gestite"
     },
     "empty": "Non hai ancora inviato alcuna richiesta.",
     "signInHint": "Accedi per vedere le tue run inviate e richieste di rivendicazione.",
     "signIn": "Accedi",
-    "loadError": "Non siamo riusciti a caricare le tue richieste. Riprova più tardi.",
     "types": {
       "run": "Run",
       "claim": "Rivendicazione",
@@ -2772,7 +2923,9 @@
       "title": "Elimina {name}",
       "titleUnknown": "Eliminazione profilo",
       "sentOn": "Inviata il {date}",
-      "forget": "Rimossa da questa lista"
+      "forget": "Rimossa da questa lista",
+      "forgotten": "Rimossa da questa lista.",
+      "undo": "Annulla"
     },
     "states": {
       "PENDING": "In revisione",
@@ -2795,7 +2948,8 @@
       "titles": {
         "run": "Run Inviate",
         "claim": "Richieste di Rivendicazione",
-        "deletion": "Richieste di Eliminazione"
+        "deletion": "Richieste di Eliminazione",
+        "report": null
       },
       "played": "Giocato",
       "team": "Team",
@@ -2811,7 +2965,8 @@
         "PENDING": "Lo staff sta verificando che il profilo sia tuo. Possono volerci alcuni giorni.",
         "APPROVED": "Il profilo è collegato al tuo account.",
         "REJECTED": "Il profilo non è stato collegato. Se pensi che ci sia un errore, inviaci un'altra richiesta con prove migliori."
-      }
+      },
+      "awaitingReply": "Lo staff ti ha scritto. Rispondi qui sotto affinché la tua richiesta possa andare avanti."
     },
     "awaiting": {
       "REQUESTER": "In attesa di una tua risposta",
@@ -2836,7 +2991,12 @@
       "attachClose": "Chiudi",
       "attachImage": "Immagine {n}",
       "attachShow": "Mostra immagine {n}"
-    }
+    },
+    "errorTitle": "Caricamento fallito",
+    "loadErrorPartial": "Non siamo riusciti a caricare alcune delle tue richieste.",
+    "showAll": "Mostra tutte ({count})",
+    "staffImage": "Lo staff ha inviato un'immagine",
+    "emptyHere": "Nessuna richiesta da mostrare qui. Le richieste di eliminazione compaiono solo nel browser da cui le hai inviate."
   },
   "evaluation": {
     "title": "Valutazioni Murkoff",
@@ -3021,25 +3181,28 @@
         "back": "Resoconti",
         "caseFile": "Fascicolo {number}",
         "index": "Fascicoli",
-        "jumpTo": "Consulta il fascicolo",
-        "fieldSample": "Settore campionato"
+        "jumpTo": "Consulta il fascicolo"
       },
       "chapters": {
         "cover": {
           "label": "Copertina",
           "summary": "Il Programma, riesaminato dalla sua prima ammissione fino al giorno di convalida del fascicolo."
         },
+        "activity": {
+          "label": null,
+          "summary": null
+        },
         "foreword": {
           "label": "Memorandum",
-          "summary": "Una nota dall'Osservatore su tutto ciò che il fascicolo contiene, la provenienza delle sue figure e il materiale scartato."
+          "summary": null
         },
         "chronology": {
           "label": "Cronache",
-          "summary": "Ogni stagione, evento e nuovo soggetto studiato e registrato nell'ordine in cui Murkoff li ha catalogati."
+          "summary": null
         },
         "intake": {
           "label": "Ammissioni",
-          "summary": "Un censimento dei soggetti nel fascicolo: da quale piattaforma fanno rapporto, come arrivano alla nostra attenzione e per quanto a lungo ci hanno serviti."
+          "summary": null
         },
         "output": {
           "label": "Risultati",
@@ -3055,7 +3218,7 @@
         },
         "records": {
           "label": "Primati",
-          "summary": "I soggetti che si sono spinti al limite, la quale notorietà nei loro nomi viene ricordata coi loro tempi più veloci presenti all'interno del Programma."
+          "summary": null
         },
         "escalation": {
           "label": "Intensificazione e Invasione",
@@ -3071,7 +3234,7 @@
         },
         "fieldSample": {
           "label": "Settori Campionati",
-          "summary": "Ciò che abbiamo catalogato dai nostri studi più recenti: ciò che i soggetti ci riportano, in che quantità, e quali test ce li restituiscono distrutti."
+          "summary": null
         },
         "evaluation": {
           "label": "Valutazioni Murkoff",
@@ -3083,18 +3246,35 @@
         },
         "closing": {
           "label": "Fine del Resoconto",
-          "summary": "Il resoconto è concluso. Il fascicolo è stato sigillato e archiviato fino all'anno prossimo."
+          "summary": null
         }
       },
       "you": {
         "title": "Il tuo Fascicolo",
         "you": "Tu",
-        "top": "Top {share}",
-        "median": "Mediana",
         "community": "Community",
-        "profile": "Soggetto",
         "pickProfile": "Scegli profilo",
-        "todayVsCommunity": "Il tuo valore oggi vs. la community il {date}"
+        "redacted": null,
+        "open": null,
+        "rank": null,
+        "unranked": null,
+        "milestones": {
+          "typical": null,
+          "top10": null,
+          "top1": null
+        },
+        "standing": {
+          "typical": null,
+          "behind": null,
+          "more": {
+            "all": null,
+            "active": null
+          }
+        },
+        "todayVs": {
+          "all": "Il tuo valore oggi vs. la community il {date}",
+          "active": null
+        }
       },
       "states": {
         "guest": {
@@ -3154,15 +3334,15 @@
         "states": {
           "title": "Ore in stati alterati",
           "hours": "{value} h",
-          "note": "Sovrapposizione stati: un soggetto può accovacciarsi mentre indossa il visore notturno in uno stato di psicosi, perciò queste ore non si aggiungono."
+          "note": "Sovrapposizione stati: un soggetto può accovacciarsi mentre indossa il visore notturno in uno stato di psicosi, perciò queste ore non si aggiungono.",
+          "years": null
         },
         "recreation": {
           "title": "Corridoio ricreativo",
           "text": "Tempo libero supervisionato tra i test, registrato dal terminale.",
           "wins": "vittorie",
-          "losses": "sconfitte",
-          "winRate": "{rate} grado di vittorie registrato",
-          "chessNote": "Le sconfitte a Scacchi non sono registrate."
+          "topRating": null,
+          "losses": null
         },
         "oddities": {
           "title": "Note ai margini",
@@ -3174,45 +3354,15 @@
           "crouch": "{crouched} h passate accovacciati, {sliding} h passate in scivolata.",
           "revives": "Rianimazioni con morti registrate: {withDeath}. Senza alcuna: {withoutDeath}."
         },
-        "actions": {
-          "revivedWithDeath": "rianimazioni con morti",
-          "revivedWithoutDeath": "rianimazioni senza morti",
-          "revivedOrHelpFriend": "rianimazione o aiuto compagni",
-          "performCoopMoves": "mosse co-op",
-          "helpTeammatesByKickingEnemies": "calci ai nemici liberando compagni",
-          "headshotsEnemie": "colpi alla testa",
-          "hitEnemiesByThrowable": "nemici colpiti con lanciabili",
-          "distractEnemiesByThrowable": "nemici distratti con lanciabili",
-          "hideInSpot": "nascondigli",
-          "disarmDoorTrap": "trappole alle porte disarmate",
-          "breakLockedDoors": "porte bloccate sfondate",
-          "knockedDown": "atterramenti subiti",
-          "lostHealthPoints": "salute persa",
-          "useAdrenaline": "adrenalina usata",
-          "useBatteryBooster": "potenziamenti batterie usate",
-          "useLargeBattery": "batterie grandi usate",
-          "useSmallBattery": "batterie piccole usate",
-          "useLargeMedicine": "medicine grandi usate",
-          "useSmallMedicine": "medicine piccole usate",
-          "useAntidote": "antidoti usati",
-          "useRig": "artefatti usati",
-          "useRigRecharges": "ricariche artefatti"
-        },
-        "archetype": {
-          "title": "Profilo comportamentale",
-          "legend": "Murkoff cataloga ogni soggetto sotto uno di cinque profili sulla base delle sue abitudini nei test.",
-          "scores": "Punteggi profilo"
-        },
         "you": {
           "notEnoughHours": "I punteggi necessitano almeno di {min} h sul fascicolo. Questo soggetto ha {hours} h al momento.",
-          "noteTitle": "Note cliniche",
-          "allRates": "Tutti gli altri punteggi ({count})",
-          "notes": {
-            "more": "Il soggetto mostra {factor}× della mediana punteggi per {action}.",
-            "less": "Il soggetto mostra solo {share} della mediana punteggi per {action}.",
-            "never": "Nessuna istanza di {action} registrata per questo soggetto.",
-            "typical": "Nessuna deviazione marcata. Il soggetto resta vicino alla mediana per ogni punteggio."
-          }
+          "allRates": null,
+          "archetype": null,
+          "archetypeNote": null,
+          "perHour": null,
+          "factor": null,
+          "share": null,
+          "typical": null
         }
       },
       "wardrobe": {
@@ -3232,8 +3382,9 @@
         "equipped": {
           "title": "I più indossati",
           "type": "Slot",
-          "count": "{count} indossato",
-          "empty": "Nessun accessorio in questo slot è indossato da dieci o più soggetti."
+          "count": null,
+          "empty": "Nessun accessorio in questo slot è indossato da dieci o più soggetti.",
+          "text": null
         },
         "rarest": {
           "title": "L'esemplare più raro",
@@ -3243,7 +3394,10 @@
         "board": {
           "title": "Selezione artefatti e stimolanti",
           "current": "Selezione corrente",
-          "q1": "Resoconto Q1, {date}",
+          "q1": {
+            "all": "Resoconto Q1, {date}",
+            "active": null
+          },
           "rigs": "Artefatti",
           "amps": "Stimolanti",
           "then": "Q1: {share}",
@@ -3257,7 +3411,10 @@
         },
         "treasury": {
           "title": "Tesoreria",
-          "text": "La valuta attualmente posseduta dai soggetti che hanno scelto di non nascondere, a confronto dei totali del Q1.",
+          "text": {
+            "all": "La valuta attualmente posseduta dai soggetti che hanno scelto di non nascondere, a confronto dei totali del Q1.",
+            "active": null
+          },
           "murkoffCoins": "Monete Murkoff",
           "stamps": "Sigilli",
           "vouchers": "Coupon",
@@ -3267,12 +3424,10 @@
         },
         "you": {
           "owned": "Accessori posseduti",
-          "rarest": "I tuoi accessori più rari",
-          "rarestEmpty": "Nessuno dei tuoi accessori si trova sulla lista delle rarità, per ora.",
+          "rarest": null,
           "share": "{share} posseduto",
           "rig": "Il tuo artefatto",
-          "rigShare": "{share} dei soggetti usa lo stesso artefatto.",
-          "rigNone": "Nessun equipaggiamento reagente presente nel fascicolo."
+          "rigShare": "{share} dei soggetti usa lo stesso artefatto."
         }
       },
       "chronology": {
@@ -3281,58 +3436,27 @@
           "trackingSince": "Registrazioni iniziate il {date}",
           "empty": "Nessun mese ha raggiunto il resoconto minimo.",
           "firstSeen": "Soggetti visti per la prima volta",
-          "websiteUsers": "Account del sito creati",
           "suppressed": "al di sotto del minimo",
           "q1Marker": "Resoconto Q1",
           "caveatFirstSeen": "Per prima volta s'intende la prima osservazione di un profilo da Outlast Trials Stats, non quando un giocatore ha iniziato per la prima volta a giocare. I profili ricreati dopo la migrazione della piattaforma contano due volte.",
-          "caveatAccounts": "Gli account del sito che sono stati eliminati non vengono conteggiati.",
           "caveatSmall": "Mesi con meno di {min} voci restano al di fuori del conteggio."
-        },
-        "you": {
-          "stamp": "Collegamenti",
-          "linked": "Hai collegato {name} il {date}.",
-          "era": "Collegato durante",
-          "onFile": "Nel fascicolo per",
-          "days": "{count} giorno | {count} giorni",
-          "recordsBegin": "La nostra registrazione comincia",
-          "note": "Questo è il giorno in cui il profilo è stato collegato al tuo account su Outlast Trials Stats. Quando abbiamo visto per la prima volta il profilo non è mostrato al soggetto."
         }
       },
       "intake": {
-        "ofProfiles": "{share} dei soggetti tracciati",
-        "empty": "Nessun gruppo ha raggiunto il resoconto minimo.",
-        "unknown": "Sconosciuto",
-        "ledger": {
-          "profiles": "Soggetti tracciati",
-          "withStats": "Con statistiche sul fascicolo",
-          "afterQ1": "Vi sti per la prima volta dopo il resoconto del Q1"
-        },
-        "platforms": {
-          "title": "Piattaforma",
-          "caption": "La piattaforma com'è riportata dal gioco. Ogni quadrato è una percentuale dei soggetti mostrati."
-        },
         "veterans": {
           "title": "Certificato d'esperienza",
           "closedBeta": "Closed beta",
           "earlyAccess": "Accesso anticipato",
-          "caption": "La percentuale di soggetti che mostrano i loro encomi sul proprio profilo e quella di ottenimento. I profili che nascondono i loro encomi restano fuori dal conteggio."
+          "closedBetaText": null,
+          "earlyAccessText": null
         },
-        "you": {
-          "title": "Foglio d'ammissione",
-          "subject": "Soggetto",
-          "platform": "Piattaforma",
-          "platformShare": "Condiviso con {share} dei soggetti tracciati",
-          "linked": "Profili collegati",
-          "linkedCount": "{count} di {max} sul tuo account",
-          "clearance": "Certificato d'esperienza",
-          "noClearance": "Nessun certificato presente"
-        }
+        "total": null,
+        "afterQ1": null,
+        "platforms": null,
+        "activeTotal": null
       },
       "escalation": {
         "ladderTitle": "L'ascesa",
-        "ladderNote": "Il gradino più alto raggiunto per soggetto, n = {n}",
-        "fewer": "sotto i 10",
-        "emptyLadder": "Nessun picco raggiunto da 10 o più soggetti.",
         "hours": "ore spese ad intensificarsi",
         "completedTitle": "Partite completate per soggetto",
         "completedAxis": "Intensificazioni completate, soggetti per partita",
@@ -3349,28 +3473,25 @@
         "lost": "Perse",
         "winRate": "vittorie",
         "seasonTitle": "Risultati stagione {season}",
-        "seasonNote": "{profiles} soggetti classificati durante la stagione",
+        "seasonNote": null,
         "gradeXpMedian": "Mediana grado PE",
         "you": {
           "floor": "Il tuo picco massimo",
           "floorValue": "Piano {floor}",
           "noFloor": "Nessun picco registrato",
-          "floorStrip": "Picco massimo",
-          "role": "I tuoi ruoli separati",
-          "roleValue": "{reagent} Reagente, {imposter} Impostore",
           "noMatches": "Nessuna partita d'Invasione registrata",
-          "winRateStrip": "Percentuale vittorie d'Invasione",
           "fewMatches": "Meno di 10 partite d'Invasione registrate, non esiste una percentuale di vittorie, per ora.",
           "rank": "Il tuo rango nella stagione {season}",
-          "noRank": "Non classificato"
-        }
+          "winRate": null
+        },
+        "ladderNote": null,
+        "yourFloor": null
       },
       "fieldSample": {
-        "stamp": "SETTORI CAMPIONATI · n = {profiles} profili · {runs} partite · da {since}",
         "empty": "Troppe poche informazioni per questa figura.",
         "heatmapTitle": "Quando i soggetti producono risultati",
-        "heatmapNote": "Partite per giorni della settimana e ore, in UTC.",
-        "heatmapTooltip": "{day} {hour}:00 UTC: {runs} partite",
+        "heatmapNote": null,
+        "heatmapTooltip": null,
         "fewer": "Meno partite",
         "more": "Più partite",
         "teamTitle": "Grandezza squadra",
@@ -3383,11 +3504,6 @@
         "variatorRuns": "{runs} partite",
         "showAll": "Mostra tutti {count}",
         "showLess": "Mostra meno",
-        "deadliestTitle": "I test più letali",
-        "deadliestNote": "La media più alta di morti per partita, almeno 10 per partita.",
-        "rank": "No. {rank}",
-        "meanDeaths": "{deaths} morti per partita",
-        "runs": "{runs} partite",
         "you": {
           "team": "La grandezza del tuo gruppo",
           "success": "La tua percentuale di successo",
@@ -3395,20 +3511,18 @@
           "variator": "Il tuo modificatore ricorrente",
           "noVariator": "Nessun modificatore registrato",
           "variatorRuns": "In {count} su {total} partite",
-          "basis": "Sulla base delle ultime {count} partite registrate.",
-          "exclusionNote": "Partite con successo ma senza punteggio non vengono contate, come nel campione. Le partite escluse dallo staff non sono visibili qui, ma vengono conteggiate ugualmente."
-        }
+          "basis": "Sulla base delle ultime {count} partite registrate."
+        },
+        "zone": null,
+        "zoneLocal": null
       },
       "evaluation": {
         "provisional": "Le valutazioni sono ancora aperte, i risultati sono provvisori",
         "retry": "Riprova",
         "tabs": "Categorie di valutazione",
-        "envelope": "Il tuo dossier è sigillato",
         "ledger": {
           "votersLabel": "giudici",
-          "shareLabel": "degli account del sito",
           "duelsLabel": "duelli",
-          "sentence": "{voters} catalogati, {share} di tutti gli account del sito, con {duels} registrati.",
           "ballotsTitle": "Ballottaggi ordinati per categoria",
           "dropOff": "Ogni categoria è conteggiata per sé. Quanti giudici si sono fermati per ogni categoria non sono registrati."
         },
@@ -3428,7 +3542,10 @@
         "board": {
           "open": "Apri il fascicolo su {name}",
           "differenceHint": "Le frecce contano le posizioni tra il tuo voto e il verdetto della community.",
-          "unplaced": "{count} soggetto che non hai votato è escluso dal tabellone. | {count} soggetti che non hai votato sono esclusi dal tabellone."
+          "unplaced": "{count} soggetto che non hai votato è escluso dal tabellone. | {count} soggetti che non hai votato sono esclusi dal tabellone.",
+          "more": null,
+          "expand": null,
+          "collapse": null
         },
         "card": {
           "votes": "n = {count}",
@@ -3469,7 +3586,6 @@
           "noDuels": "Non ha mai affrontato un duello"
         },
         "dossier": {
-          "coverage": "Registrati {filed} di {total} categorie",
           "filed": "Registrato il {date}",
           "notFiled": "Non registrato",
           "agreement": "{value}%",
@@ -3501,13 +3617,15 @@
             "text": "Non hai registrato ballottaggi per la valutazione {edition}.",
             "closed": "Le valutazioni sono chiuse. Non hai registrato ballottaggi, perciò non ci sono confronti da poter fare.",
             "action": "Consulta la valutazione"
-          }
+          },
+          "more": null,
+          "filedLabel": null,
+          "filedCount": null,
+          "take": null,
+          "agreementLabel": null
         }
       },
       "cover": {
-        "eyebrow": "Ricerca Psichiatrica Murkoff · Programma Reagenti · {file}",
-        "period": "Dal rilascio → {date}",
-        "byline": "Resoconto Statistiche 2026 Q4, un resoconto comunitario di Outlast Trials Stats.",
         "openFile": "Consulta il fascicolo",
         "viewerLabel": "Live render della scena del menu principale Murkoff"
       },
@@ -3528,108 +3646,67 @@
           "population": "Questo resoconto comprende {profiles} soggetti, {withStats} di loro con risultati raccolti sin dall'inizio.",
           "lifetime": "Le figure raccolte sono i risultati in gioco raccolti per ogni profilo, perfino i valori collezionati dal rilascio del gioco, anche di soggetti osservati solo di recente.",
           "trackingSince": "Il primo soggetto catalogato nelle nostre ricerche risale al {date}.",
-          "queries": "I comandi sono stati eseguiti una sola volta, in sola lettura, il {date}. Sono stati pubblicati nella repository in {path}, in modo che qualsiasi figura possa essere controllata.",
-          "liveTag": "In diretta",
-          "live": "La Valutazione Murkoff e ogni pannello contrassegnato con \"Il tuo fascicolo\" non fanno parte dello snapshot. Mostrano i dati di oggi.",
           "sign": "Ufficio degli Osservatori, Ricerca Psichiatrica Murkoff"
-        },
-        "method": {
-          "title": "Metodologia",
-          "tracked": "Soltanto i profili tracciati da Outlast Trials Stats vengono contati. I soggetti tracciati includono quelli attivi e le classifiche giocatori.",
-          "excluded": "Profili nascosti, eliminati e bloccati sono completamente lasciati fuori. le registrazioni seguono anche le esclusioni dalle classifiche. un profilo che nasconde una sezione, viene escluso solo da essa.",
-          "refresh": "I valori di ogni profilo sono rimasti all'ultima collezione prima della data di resoconto.",
-          "firstSeen": "\"Visto per la Prima Volta\" è il primo momento in cui abbiamo visitato un profilo, non il giorno in cui il giocatore ha cominciato a giocare.",
-          "sample": "Le figure segnate come Settore campionato provengono da un campionamento parziale e preciso di test recenti.",
-          "privacy": "Gruppi al di sotto di {min} soggetti sono scartati. I punteggi contano soltanto profili con almeno {hours} ore nei test. Le percentuali si fermano al 1° e 99°."
         },
         "ledger": {
           "title": "Il Programma in quattro figure",
           "profiles": "Soggetti nel fascicolo",
           "hours": "Ore nei test",
           "completed": "Test completati",
-          "releases": "Reagenti rilasciati"
-        },
-        "you": {
-          "attached": "Il tuo documento è allegato al Fascicolo {number}.",
-          "redacted": "il tuo documento ti aspetta, ancora censurato, al Fascicolo {number}.",
-          "open": "Vai al tuo fascicolo"
+          "releases": "Reagenti rilasciati",
+          "activeProfiles": null
         }
       },
       "closing": {
         "stamp": "Fine del resoconto",
-        "closedOn": "Fascicolo chiuso",
-        "querySet": "Quesiti pronti",
-        "atCommit": "impegnato",
         "thanksTitle": "Riconoscimenti",
         "thanksTranslators": "Ai traduttori che trascrivono ogni pagina di questo sito nella propria lingua: grazie.",
         "thanksContributors": "A chi invia le run, segnala bug, condivide idee e partite al Monitor: questo fascicolo esiste grazie a voi.",
         "thanksSubjects": "E tutti i Reagenti in queste pagine: il Programma vi è grato per la vostra continua partecipazione.",
         "nextReview": "Prossimo resoconto: {year}",
-        "allReports": "Tutti i resoconti",
-        "backToCover": "Torna alla copertina"
+        "allReports": "Tutti i resoconti"
       },
       "output": {
-        "ledgerTitle": "Schedario completo",
         "totals": {
           "completedTrials": "Test completati",
           "failedTrials": "Test falliti",
           "deaths": "Morti",
           "reagentReleases": "Reagenti rilasciati",
           "trialsInHours": "Ore passate nei Test",
-          "distanceTraveled": "Distanza percorsa"
-        },
-        "distanceNote": "nelle unità del gioco",
-        "ratios": {
-          "failureRatio": "Percentuale di fallimento",
-          "failureRatioHint": "Test falliti al di fuori di tutti quelli completati e falliti.",
-          "deathsPerCompletion": "Morti per completamento",
-          "deathsPerCompletionHint": "Morti per ogni Test completato.",
-          "noDamageShare": "Partite pulite",
-          "noDamageShareHint": "Test completati senza subire alcun danno, al di fuori di tutti quelli completati e falliti."
+          "noDamage": null
         },
         "strips": {
           "title": "Dove si trova il soggetto",
-          "caption": "La fascia chiara da p10 a p90, la fascia scura da p25 a p75, la spunta in grassetto è la mediana. Profili senza punteggi fanno parte del conteggio.",
           "trialsInHours": "Ore passate nei Test",
           "completedTrials": "Test completati",
           "reagentReleases": "Reagenti rilasciati",
-          "deathsPerTrial": "Morti per Test",
-          "failureRatio": "Percentuale di fallimento"
+          "caption": null,
+          "trialsPerDeath": null,
+          "successRate": null
         },
-        "you": {
-          "intro": "I tuoi punteggi totali e il tuo posizionamento nelle classifiche odierne. Il piazzamento si trova sulla striscia superiore.",
-          "rank": "#{rank} oggi",
-          "unranked": "Non classificato"
+        "ledger": {
+          "title": null,
+          "caption": null,
+          "perHundred": null
         }
       },
       "advancement": {
-        "ring": {
-          "label": "Oltre il prestigio {prestige}",
-          "guest": "Percentuale della community oltre il prestigio 1. Accedi per misurare dal tuo prestigio."
-        },
-        "prestigeMean": "Valore prestigio",
-        "prestigeZero": "Prestigio non ottenuto",
-        "mean": "Valore {value}",
-        "empty": "Nessun gruppo nel fascicolo ha raggiunto i 10 soggetti.",
-        "readoutHint": "Scorri sulla barra, o metti in focus il grafico e usa le freccette.",
-        "histogramHint": "{name}: usa le freccette per visualizzare ogni barra",
-        "suppressed": "meno di 10",
+        "never": null,
+        "from": null,
+        "ladder": null,
+        "yourStep": null,
         "you": {
-          "prestige": "Il tuo prestigio: {prestige}",
-          "rank": "#{rank} sulle classifiche del prestigio odierne"
+          "prestige": null,
+          "level": null
         },
-        "totalLevel": {
-          "title": "Livello totale",
-          "axis": "livello totale = prestigio × 100 + livello, in step da 10",
-          "readout": "Livello totale da {from} a {to}: {count} soggetti ({share})",
-          "tailReadout": "Livello totale da {from} e oltre: {count} soggetti ({share})",
-          "tick": "P{prestige}",
-          "tail": "P{prestige}+"
+        "level": {
+          "title": null,
+          "note": null,
+          "label": null
         }
       },
       "subjectFile": {
         "unnamed": "Soggetto sconosciuto",
-        "none": "Nessun completamento registrato",
         "polaroid": {
           "withheld": "Soggetto trattenuto"
         },
@@ -3637,34 +3714,14 @@
           "approved": "Approvato per il conseguimento",
           "required": "Autorizzazione richiesta"
         },
-        "id": {
-          "subject": "Soggetto",
-          "platform": "Piattaforma",
-          "level": "Livello",
-          "fileNo": "Fascicolo no."
-        },
-        "ledger": {
-          "signature": "Tratto distintivo",
-          "archetype": "Classificazione",
-          "trials": "Test nel fascicolo",
-          "record": "Record migliore",
-          "invasion": "Rango Invasione",
-          "evaluation": "Valutazione Murkoff"
-        },
         "signature": {
-          "detail": "Top {share} dei soggetti, al {value}",
           "perHour": "{stat} all'ora"
-        },
-        "trials": {
-          "value": "{n} di {total} test completati"
         },
         "record": {
           "gap": "{share} di distanza dal record il {date}",
           "holder": "Rango {rank} su questa classifica",
-          "passed": "Oltre il record registrato il {date}"
-        },
-        "invasion": {
-          "season": "Stagione {season}"
+          "passed": "Oltre il record registrato il {date}",
+          "of": null
         },
         "evaluation": {
           "filed": "{n} di {total} categorie registrate",
@@ -3672,21 +3729,14 @@
           "hottest": "Opinione controversa: {item}, hai risposto {mine}, la community invece {community}",
           "link": "Consulta il tuo dossier di valutazione"
         },
-        "seals": {
-          "label": "I tuoi traguardi e quelli della community"
-        },
         "stats": {
           "trialsInHours": "Ore nei test",
           "completedTrials": "Test completati",
           "reagentReleases": "Reagenti rilasciati",
-          "level": "Livelli",
           "prestigeLevel": "Prestigio",
-          "badges": "Encomi",
           "ownedItems": "Accessori posseduti",
           "escalationTrialsHighestTrialReached": "Picco d'Intensificazione",
-          "invasionMatches": "Partite d'Invasione",
           "invasionWinRate": "Percentuale di vittorie in Invasione",
-          "revivedWithDeath": "Rianimato dalla morte",
           "revivedWithoutDeath": "Rianimato senza morire",
           "revivedOrHelpFriend": "Rianimazioni e soccorsi",
           "performCoopMoves": "Mosse co-op",
@@ -3696,24 +3746,28 @@
           "distractEnemiesByThrowable": "Distrazioni",
           "hideInSpot": "Volte nascosto",
           "disarmDoorTrap": "Trappole alle porte disarmate",
-          "breakLockedDoors": "Porte bloccate sfondate",
-          "knockedDown": "Volte buttato a terra",
-          "lostHealthPoints": "Salute persa",
-          "useAdrenaline": "Adrenalina usata",
-          "useBatteryBooster": "Potenziamento batteria usati",
-          "useLargeBattery": "Batterie grandi usate",
-          "useSmallBattery": "Batterie piccole usate",
-          "useLargeMedicine": "Medicine grandi usate",
-          "useSmallMedicine": "Medicine piccole usate",
-          "useAntidote": "Antidoti usati",
-          "useRig": "Artefatti usati",
-          "useRigRecharges": "Ricariche artefatto",
-          "distanceTraveled": "Distanza percorsa",
           "chessWins": "Vittorie a scacchi",
-          "noDamageDuringTrial": "Test senza subire danni",
           "deaths": "Morti",
-          "armWrestlingWins": "Vittorie a braccio di ferro"
-        }
+          "armWrestlingWins": "Vittorie a braccio di ferro",
+          "trialsPerDeath": null,
+          "successRate": null
+        },
+        "id": {
+          "level": null,
+          "prestige": null,
+          "fileNo": null
+        },
+        "sections": {
+          "classification": null,
+          "comparison": null,
+          "strength": null,
+          "record": null,
+          "evaluation": null,
+          "rarest": null
+        },
+        "scores": null,
+        "typical": null,
+        "minHours": null
       },
       "trials": {
         "profilesWithTrials": "{count} soggetti che hanno completato almeno un test. Raggiunti è la percentuale di quelli che hanno completato un determinato test.",
@@ -3736,19 +3790,25 @@
           "slower": "Più lento",
           "n": "n = {n}",
           "empty": "Meno di 10 soggetti hanno stabilito un miglior tempo in questo test.",
-          "asOf": "I tempi migliori della Community fin'ora in data {date}",
-          "mine": {
-            "title": "I tuoi tempi migliori riportati dal gioco",
-            "note": "Recuperati dai record stessi del gioco, che contano anche le run che la classifica esclude, in modo da non confonderle con quelle di community."
-          }
+          "asOf": "I tempi migliori della Community fin'ora in data {date}"
         },
         "you": {
           "onFile": "{count} di {total}",
-          "onFileLabel": "test completati almeno una volta",
+          "onFileLabel": "Test completati almeno una volta",
           "mostPlayed": "I più giocati",
           "completions": "{count} completamento | {count} completamenti",
-          "posterBest": "Miglior tempo recuperato dal gioco: {time}",
-          "hint": "Le locandine grigie sono i test che non hai ancora completato. Clicca su una locandina per scoprire il miglior tempo della community e il tuo recuperato dal gioco."
+          "missing": null,
+          "communityRank": null,
+          "rankedBy": {
+            "completions": null,
+            "reach": null
+          }
+        },
+        "deadliest": {
+          "title": "I test più letali",
+          "note": null,
+          "meanDeaths": "{deaths} morti per partita",
+          "runs": "{runs} partite"
         }
       },
       "records": {
@@ -3766,30 +3826,34 @@
           "escalationTrialsHighestTrialReached": "Picco d'Intensificazione",
           "armWrestlingWins": "Vittorie a braccio di ferro"
         },
-        "speedrunTitle": "Catalogo delle speedrun",
-        "speedrunNote": "Le run più veloci mai registrate divisi per test e difficoltà, da quelle tracciate in automatico a quelle inviateci e approvate. Clicca su una riga per mostrare i detentori dei record in diretta sulla classifica.",
-        "speedrunEmpty": "Nessun record speedrun in questa selezione.",
-        "program": "Programma",
-        "difficulty": "Difficoltà",
-        "allDifficulties": "Tutte le difficoltà",
-        "trial": "Test",
-        "time": "Tempo",
-        "holders": "Detentori",
-        "holdersMore": "+{count}",
-        "holdersCount": "{count} soggetti condividono il record",
         "withheld": "Soggetto trattenuto",
-        "showAll": "Mostra tutte le {count} voci",
-        "showLess": "Mostra meno voci",
-        "submissions": "{count} run inviateci e approvate sono qui",
         "you": {
-          "closest": "I tuoi record migliori",
-          "gap": "{gap} di distanza dal record, {share} delle posizioni rimaste.",
-          "beaten": "Hai raggiunto od oltrepassato il record della snapshot.",
-          "ofRecord": "{share} del record",
-          "rankToday": "#{rank} oggi"
+          "beaten": null,
+          "ofRecord": "{share} del record"
+        }
+      },
+      "audience": {
+        "label": null,
+        "all": null,
+        "active": null,
+        "hint": null,
+        "error": null,
+        "scope": {
+          "active": null,
+          "all": null
+        }
+      },
+      "activity": {
+        "headline": null,
+        "rows": {
+          "days30": null,
+          "days90": null,
+          "days180": null,
+          "days365": null,
+          "days730": null,
+          "older": null
         },
-        "showHolders": "Mostra {count} detentore | Mostra {count} detentori",
-        "holdersFailed": "Caricamento fallito, riprova"
+        "note": null
       }
     }
   }

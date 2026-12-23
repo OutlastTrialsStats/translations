@@ -2,6 +2,7 @@
   "stats": {
     "COMPLETED_TRIALS": "Tamamlanan İmtihanlar",
     "DEATHS": "Ölümler",
+    "TRIALS_PER_DEATH": null,
     "PRESTIGE": "Prestij",
     "REAGENTS_RELEASED": "Serbest Bırakılan Ayıraçlar",
     "FAILED_TRIALS": "Başarısız İmtihanlar",
@@ -116,7 +117,9 @@
       "discordBot": "Discord Botu",
       "compare": "Karşılaştır",
       "maps": "Etkileşimli Harita",
-      "skinStudio": "Reagent Studio"
+      "skinStudio": "Reagent Studio",
+      "claimRequest": "sahiplenme talebi",
+      "deletionForm": "silme formu"
     },
     "items": {
       "what-is-totstats": {
@@ -152,7 +155,7 @@
       "languages": {
         "q": "Site benim dilimde var mı?",
         "a": [
-          "Site 9 dilde kullanılabilir ve tarayıcına göre birini seçer. Dili istediğin zaman alt kısımdaki dil seçiciden değiştirebilirsin.",
+          "Site {languages} dilde kullanılabilir ve tarayıcına göre birini seçer. Dili istediğin zaman alt kısımdaki dil seçiciden değiştirebilirsin.",
           "Çeviriler topluluk tarafından yapılır. Dilin eksikse ya da bir şey tuhaf okunuyorsa {github} üzerinden yardım edebilirsin."
         ],
         "keywords": "çeviri çevir dil türkçe almanca fransızca ispanyolca rusça lehçe italyanca çince arapça"
@@ -162,7 +165,7 @@
         "a": [
           "{discord} üzerinden bize katıl ve destek ya da geri bildirim kanalına yaz. Bir ekran görüntüsü ve ilgili profilin ya da sayfanın bağlantısı bize çok yardımcı olur."
         ],
-        "keywords": "hata sorun bozuk fikir öneri geri bildirim iletişim"
+        "keywords": "hata sorun bozuk fikir öneri geri bildirim iletişim destek yardım"
       },
       "add-account": {
         "q": "Hesabımı nasıl takibe aldırırım?",
@@ -216,7 +219,7 @@
           "Çoğu zaman güncelleme henüz gerçekleşmemiştir: istatistikler yalnızca tekrar giriş yaptıktan ve profilin kuyruktan geçtikten sonra yenilenir. Profilinden güncelleme de isteyebilirsin.",
           "Bazı değerler, özellikle lobi oyunlarından gelenler, oyun servisleri tarafından hiç sağlanmaz, bu yüzden gösteremiyoruz. Bir sayı açıkça yanlış kalmaya devam ederse {discord} üzerinden bize haber ver."
         ],
-        "keywords": "yanlış eski güncel değil hatalı eksik istatistik lobi"
+        "keywords": "yanlış eski güncel değil hatalı eksik istatistik lobi profil güncellenmiyor güncellenmedi takıldı"
       },
       "inactive-label": {
         "q": "Bir profildeki \"Aktif Değil\" etiketi ne anlama geliyor?",
@@ -237,21 +240,22 @@
         "q": "Oyun profilimi hesabıma nasıl bağlarım?",
         "a": [
           "Bağlama, bir profilin sana ait olduğunu kanıtlar. Ardından profilini gizleyebilir, hangi sekmelerin herkese açık olacağını seçebilir, bir arka plan seçebilir, Discord botumuzdan rol alabilir ve daha sık güncelleme isteyebilirsin.",
-          "Sahipliği, Discord bağlantındaki platform kimliğini oyun profiliyle eşleştirerek doğrularız. Bu yüzden bağlantının oynadığın hesap olması gerekir."
+          "İki yol da işe yaramazsa ekran görüntüleriyle birlikte bir {claimRequest} gönder, ekibimiz elle kontrol etsin."
         ],
         "steps": [
-          "Discord'da Kullanıcı Ayarları → Bağlantılar'ı aç ve Steam, PlayStation veya Xbox hesabını bağla.",
-          "{linkPage} sayfasını aç ve Discord ile giriş yap.",
-          "Oyun profilini seç. Hemen bağlanır."
+          "{linkPage} sayfasını aç ve giriş yap.",
+          "\"Arkadaşlık isteği\"ni seç ve Arkadaş Kodunu gir. Bu yol her platformda çalışır. Botumuzun arkadaşlık isteğini oyunda kabul et, sonra botu arkadaş listenden tekrar kaldır.",
+          "Ya da Steam, PlayStation veya Xbox hesabın Discord hesabına bağlıysa Discord bağlantılarını seç ve oyun profilini seç. Bu, oynadığın hesap olmalı."
         ],
-        "keywords": "bağla sahiplen doğrula giriş discord bağlan kendi profil"
+        "keywords": "bağla sahiplen doğrula giriş discord bağlan kendi profil arkadaşlık isteği arkadaş kodu steam playstation ps4 ps5 xbox switch"
       },
       "link-epic": {
         "q": "Epic Games'te oynuyorum. Profilimi bağlayabilir miyim?",
         "a": [
-          "Otomatik olarak bağlayamazsın, çünkü Discord hesabını doğrulamak için kullanabileceğimiz bir Epic Games bağlantısı sunmuyor. {discord} üzerinden bir destek talebi aç, profilini elle bağlayalım."
+          "Evet. Discord kullanabileceğimiz bir Epic Games bağlantısı sunmuyor, bu yüzden {linkPage} sayfasında \"Arkadaşlık isteği\"ni seç ve Arkadaş Kodunu gir. Botumuzun arkadaşlık isteğini oyunda kabul et ve botu tekrar kaldır. Profilin ardından bağlanır.",
+          "Bu işe yaramazsa ekran görüntüleriyle birlikte bir {claimRequest} gönder, ekibimiz elle kontrol etsin."
         ],
-        "keywords": "epic games bağla sahiplen destek talebi"
+        "keywords": "epic games bağla sahiplen arkadaşlık isteği arkadaş kodu"
       },
       "link-not-tracked": {
         "q": "Bağlamaya çalıştığımda profilim listede yok. Ne yapmalıyım?",
@@ -264,15 +268,15 @@
       "link-rules": {
         "q": "Birden fazla profil bağlayabilir ya da başka bir profile geçebilir miyim?",
         "a": [
-          "Her Discord hesabı bir oyun profili bağlayabilir ve her oyun profili yalnızca bir Discord hesabına bağlanabilir.",
-          "Geçiş yapmak için {settings} bölümünde Hesap altından mevcut profilin bağlantısını kaldır ve diğerini bağla. Profilini başka biri zaten bağladıysa {discord} üzerinden bize ulaş."
+          "Evet. Hesabına en fazla {max} oyun profili bağlayabilirsin. Her oyun profili yalnızca bir hesaba bağlanabilir.",
+          "{settings} bölümünde profil ekleyebilir, bağlantısını kaldırabilir ve ana profilini seçebilirsin. Ana profil, Discord botumuz ve menüdeki profil bağlantısı için kullanılır. Profilini başka biri zaten bağladıysa sana ait olduğunu gösteren kanıtlarla bir {claimRequest} gönder."
         ],
-        "keywords": "bağlantıyı kaldır geçiş değiştir birden fazla ikinci hesap alt"
+        "keywords": "bağlantıyı kaldır geçiş değiştir birden fazla profil ikinci hesap alt ana profil"
       },
       "customize-profile": {
         "q": "Profilimi özelleştirebilir miyim?",
         "a": [
-          "Evet. Profilin bağlandıktan sonra {settings} bölümünde Görünüm altından 16 profil arka planından birini seçebilir, Gizlilik altından hangi sekmelerin herkese açık olacağını belirleyebilirsin.",
+          "Evet. Profilin bağlandıktan sonra {settings} bölümünde Görünüm altından 20 profil arka planından birini seçebilir, Gizlilik altından hangi sekmelerin herkese açık olacağını belirleyebilirsin.",
           "Profilde gösterilen unvan rastgele seçilir ve değiştirilemez."
         ],
         "keywords": "arka plan afiş görünüm unvan özelleştir"
@@ -280,7 +284,7 @@
       "hide-profile": {
         "q": "Profilimi nasıl gizlerim?",
         "a": [
-          "Profilini bağla, {settings} bölümünü aç ve Gizlilik altında \"Profili Gizle\"yi aç. Gizli profiller aramadan ve sıralamalardan kaybolur, diğer oyuncular onları açamaz. Kendi profilini yine de görebilirsin.",
+          "Profilini bağla, {settings} bölümünü aç ve Gizlilik altında profilini \"Gizli\" olarak ayarla. Gizli profiller aramadan ve sıralamalardan kaybolur, diğer oyuncular onları açamaz. Kendi profilini yine de görebilirsin.",
           "İstediğin zaman tekrar görünür yapabilirsin."
         ],
         "keywords": "gizle gizli görünmez gizlilik kaldır arama sıralama"
@@ -302,8 +306,8 @@
       "delete-data": {
         "q": "Verilerimi nasıl silerim?",
         "a": [
-          "{settings} bölümünü aç, Hesap'a git ve \"Profil Verilerini Sil\"i seç. Silme işlemini aynı Discord hesabıyla bir kez daha giriş yaparak onaylarsın. Ardından silme işlemi planlanır ve 7 gün sonra gerçekleşir. Sonra şunları kaldırırız:",
-          "O zamana kadar silme işlemini ayarlarından iptal edebilirsin. Gerçekleştikten sonra geri alınamaz: profilin gizlenir ve veri işlemeyi kendin tekrar açana kadar veri toplamanın dışında tutulur. Discord girişin ve profil bağlantın kalır, böylece profil üzerindeki kontrol sende olur.",
+          "{settings} bölümünü aç ve \"Profil Verilerini Sil\"i seç. Silme işlemini aynı Discord hesabıyla bir kez daha giriş yaparak onaylarsın. Ardından silme işlemi planlanır ve 7 gün sonra gerçekleşir. Sonra şunları kaldırırız:",
+          "O zamana kadar silme işlemini ayarlarından iptal edebilirsin. Gerçekleştikten sonra geri alınamaz: profil hesabından kaldırılır, sitede artık görünmez ve verileri bir daha asla toplanmaz. Discord girişin kalır.",
           "Web sitesi hesabının da silinmesini istiyorsan şu soruya bak: {deleteAccount}"
         ],
         "bullets": [
@@ -318,8 +322,8 @@
       "delete-account": {
         "q": "Hesabımı nasıl silerim?",
         "a": [
-          "Giriş yap, {settings} bölümünü aç, Hesap'a git ve Tehlikeli Bölge'de \"Hesabı sil\"i seç. Silme işlemini aynı Discord hesabıyla bir kez daha giriş yaparak onaylarsın. Discord erişim belirteçlerin hemen silinir; geri kalan her şey 7 günlük bir bekleme süresinin ardından silinir. Şunları kaldırırız:",
-          "Bağlı bir oyun profili varsa ona ne olacağını sen seçersin; önceden seçili bir seçenek yoktur. \"Tut\", profili hesabı olmayan herhangi bir oyuncunun profili gibi, mevcut görünürlük ayarlarınla sitede bırakır; bunları daha sonra değiştirmek için profili tekrar bağlaman gerekir. \"Sil\" ise verilerini de temizler, profili gizli tutar ve veri toplamaya kapatır. Daha önce \"Profil Verilerini Sil\" talebinde bulunduysan \"Tut\" bu talebi iptal eder, \"Sil\" ise uygular.",
+          "Giriş yap, {settings} bölümünü aç, Hesap'a git ve \"Hesap ve Veriler\" altında \"Hesabı sil\"i seç. Silme işlemini aynı Discord hesabıyla bir kez daha giriş yaparak onaylarsın. Discord erişim belirteçlerin hemen silinir; geri kalan her şey 7 günlük bir bekleme süresinin ardından silinir. Şunları kaldırırız:",
+          "Bağlı bir oyun profili varsa ona ne olacağını sen seçersin; önceden seçili bir seçenek yoktur. \"Tut\", profili hesabı olmayan herhangi bir oyuncunun profili gibi, mevcut görünürlük ayarlarınla sitede bırakır; bunları daha sonra değiştirmek için profili tekrar bağlaman gerekir. \"Sil\" ise verilerini de siler, profili siteden kaldırır ve veri toplamaya kalıcı olarak kapatır. Daha önce \"Profil Verilerini Sil\" talebinde bulunduysan \"Tut\" bu talebi iptal eder, \"Sil\" ise uygular.",
           "Oturumun hemen kapatılır. 7 gün içinde tekrar giriş yaparsan silme işlemi iptal olur. Bundan sonra geri alınamaz ve Discord ile tekrar giriş yapmak yeni, boş bir hesap oluşturur. Ekip hesapları bu şekilde silinemez; önce bir yöneticinin ekip rolünü kaldırması gerekir."
         ],
         "bullets": [
@@ -340,9 +344,10 @@
       "opt-out-without-account": {
         "q": "Discord kullanmıyorum. Verilerimi nasıl kaldırtabilirim?",
         "a": [
-          "{email} adresine e-posta gönder ya da {discord} üzerinden bir destek talebi aç ve hangi profille ilgili olduğunu belirt. Profili gizler ve verilerini toplamayı durdururuz."
+          "Şunu kullan: {deletionForm}. Bunun için hesaba ihtiyacın yok. Profilini seç, sana nasıl ulaşabileceğimizi yaz ve oyundaki oyuncu kartının adını ve Arkadaş Kodunu gösteren bir ekran görüntüsünü ekle. Ekibimiz profilin sana ait olduğunu kontrol eder, bu birkaç gün sürebilir. Ardından verileri silinir, profil siteden kaybolur ve artık takip edilmez.",
+          "{email} adresine de yazabilirsin."
         ],
-        "keywords": "e-posta iletişim kaldır sil discord olmadan kvkk gdpr"
+        "keywords": "e-posta iletişim kaldır sil silme formu talep discord hesap olmadan kvkk gdpr"
       },
       "cookies": {
         "q": "Çerez ya da izleme kullanıyor musunuz?",
@@ -447,7 +452,8 @@
         "a": null,
         "keywords": null
       }
-    }
+    },
+    "resultCount": null
   },
   "home": {
     "hero": {
@@ -459,7 +465,8 @@
       "badges": "Rozetler",
       "compare": "Karşılaştır",
       "map": "Harita",
-      "skinStudio": "Reagent Studio"
+      "skinStudio": "Reagent Studio",
+      "replay": null
     },
     "featuredUsers": {
       "title": "Öne Çıkan Ayıraçlar"
@@ -469,6 +476,18 @@
       "subtitle": "Ayıraçların şu anda en çok giydiği kıyafetler.",
       "equipped": "Ayıraç",
       "viewAll": "Tümünü gör"
+    },
+    "replay": {
+      "eyebrow": null,
+      "title": null,
+      "desc": null,
+      "features": {
+        "firstPerson": null,
+        "freecam": null,
+        "players": null,
+        "outside": null
+      },
+      "cta": null
     },
     "map": {
       "eyebrow": "The Outlast Trials Haritası",
@@ -561,6 +580,7 @@
     "cosmeticFlagOnly": "Yalnızca",
     "cosmeticFlagHide": "Gizle",
     "subtitle": "Tüm Ayıraçlar arasında kaçıncı olduğunu gör",
+    "trialsPerDeathHint": null,
     "trialsProgram": "Program",
     "trialsTrial": "İmtihan",
     "trialsDifficulty": "Zorluk",
@@ -1074,6 +1094,14 @@
       "inventory": "Envanter",
       "history": null
     },
+    "works": {
+      "title": null,
+      "all": null,
+      "fewer": null,
+      "likes": null,
+      "loadError": null,
+      "more": null
+    },
     "moreTabs": {
       "completedTrials": "Tamamlanan İmtihanlar",
       "joinedEvents": "Katılınan Etkinlikler",
@@ -1379,6 +1407,8 @@
     "searchTextShort": "Ara...",
     "noResultsFound": "Sonuç bulunamadı",
     "clickToTrackAccount": "Hesabı takip etmek için buraya tıkla",
+    "trackAccount": "Hesabı takip et",
+    "trackAccountHint": "Henüz takip edilmiyor mu? Hesabı ekle, istatistikleri burada görünsün.",
     "enterSearchTerm": "Ayıraç bulmak için lütfen bir arama terimi gir",
     "searchResults": "Arama Sonuçları",
     "recentPlayers": "Son Oyuncular",
@@ -1405,6 +1435,11 @@
     "subtitle": "The Outlast Trials yol haritası",
     "noEntries": "Yol haritasında kayıt bulunamadı",
     "showDetails": "Ayrıntıları göster",
+    "hideDetails": "Ayrıntıları gizle",
+    "ends": "Bitiş: {when}",
+    "starts": "Başlangıç: {when}",
+    "assets": "Oyun varlıkları",
+    "openImage": "{title} görselini aç",
     "status": {
       "inProgress": "Devam Ediyor",
       "planned": "Planlandı"
@@ -1413,7 +1448,15 @@
       "official": "Resmî",
       "unofficial": "Sızıntı"
     },
-    "features": "Özellik Anahtarları:"
+    "features": "Özellik Anahtarları",
+    "groups": {
+      "program": "Program",
+      "tasks": "Vazifeler",
+      "catalog": "Katalog",
+      "news": "Haberler",
+      "other": "Diğer",
+      "reset": "Katılınca sıfırlanır"
+    }
   },
   "compare": {
     "title": "Karşılaştır",
@@ -1508,7 +1551,6 @@
     "unclaim_confirm": "Oyun profilinin bağlantısını kaldırmak istediğine emin misin? Daha sonra tekrar bağlayabilirsin.",
     "unclaim_success": "Profil bağlantısı başarıyla kaldırıldı!",
     "unclaim_failed": "Profil bağlantısı kaldırılamadı",
-    "account": "Hesap",
     "claim_success_title": "Profil Başarıyla Bağlandı!",
     "claim_success_description": "Oyun profilin artık Discord hesabına bağlı.",
     "already_linked_title": "Zaten Bağlı",
@@ -1522,14 +1564,12 @@
     "no_connections_claim": "Discord'a bağlı oyun platformu yok. Discord ayarlarından Steam, PlayStation veya Xbox hesabını bağla ya da kanıt olarak ekran görüntüleri göndererek elle kontrol talep et.",
     "claim_not_found_hint": "Profilin listede yok mu ya da bulunamıyor mu?",
     "page_title": "Hesap Bağla",
-    "page_subtitle": "Oyun profilini Discord hesabına bağla",
-    "step_1_title": "Platformu Discord'a bağla",
-    "step_1_desc": "Discord Ayarları → {connections} bölümünden Steam, PlayStation, Xbox veya Epic hesabını bağla.",
+    "page_subtitle": "Giriş yap ve oyun profilini bağla",
     "steps": {
       "discord_desc": "Discord hesabına bağlı platformları görebilmemiz için giriş yap.",
       "profile_desc": "Oyun profilini seç ya da arkadaş kodunla doğrula.",
       "done": "Tamamlandı",
-      "done_desc": "İstatistiklerin, rozetlerin ve ayarların hazır.",
+      "done_desc": "İstatistiklerine ve rozetlerine göz at, profilini özelleştir.",
       "login_title": null,
       "login_desc": null
     },
@@ -1606,16 +1646,59 @@
       "login": null,
       "account": null,
       "error_getting_url": null,
-      "denied": null
-    },
-    "step_1_email_hint": null
+      "discord_conflict": null,
+      "denied": null,
+      "signup": null
+    }
   },
   "settings": {
+    "identity": {
+      "title": null,
+      "description": null,
+      "picture": {
+        "title": null,
+        "upload": null,
+        "change": null,
+        "remove": null,
+        "own": null,
+        "discord": null,
+        "none": null,
+        "saved": null,
+        "removed": null
+      },
+      "name": {
+        "title": null,
+        "firstHint": null,
+        "changeHint": null,
+        "changeableAt": null,
+        "saved": null
+      },
+      "crop": {
+        "title": null,
+        "hint": null,
+        "label": null,
+        "zoom": null
+      },
+      "errors": {
+        "NAME_INVALID": null,
+        "NAME_RESERVED": null,
+        "NAME_TAKEN": null,
+        "NAME_CHANGE_TOO_EARLY": null,
+        "IMAGE_INVALID": null,
+        "IDENTITY_LOCKED": null,
+        "type": null,
+        "tooLarge": null,
+        "unreadable": null,
+        "tooManyRequests": null,
+        "generic": null
+      }
+    },
     "title": "Ayarlar",
     "subtitle": "Profilini ve gizlilik tercihlerini yönet",
     "tabs": {
       "appearance": "Görünüm",
-      "account": "Hesap"
+      "account": "Hesap",
+      "profile": "Oyun Profili"
     },
     "saving": "Kaydediliyor…",
     "saved": "Kaydedildi",
@@ -1634,11 +1717,11 @@
     },
     "processing": {
       "title": "Veri işleme",
-      "hint": "Profilin gizliyken kullanılabilir."
+      "hint": "Profilin gizliyken kullanılabilir.",
+      "freezeHint": "Profilin gizliyken istatistiklerini dondurmak için bunu kapat."
     },
     "accounts": {
       "title": "Oyun Profilleri",
-      "description": "Bu oyun profilleri Discord hesabına bağlı. Ana profilin; Discord botu, harita katkı listesi ve menüdeki profil bağlantısı için kullanılır.",
       "unknownName": "Bilinmeyen profil",
       "primaryBadge": "Ana profil",
       "makePrimary": "Ana profil yap",
@@ -1646,10 +1729,16 @@
       "primaryFailed": "Ana profil değiştirilemedi",
       "linkedOn": "{date} tarihinde bağlandı",
       "limitReached": "{max} bağlı profil sınırına ulaştın.",
-      "unlinkConfirm": "{name} profilinin Discord hesabınla bağlantısını kaldırmak istediğine emin misin? Daha sonra tekrar bağlayabilirsin.",
       "addChip": "Ekle",
       "actions": "Profil işlemleri",
-      "wipeScheduled": "Veri silme planlandı"
+      "wipeScheduled": "Veri silme planlandı",
+      "empty": "Henüz bağlı oyun profili yok. Gizlilik ve görünüm ayarlarını değiştirmek için bir profil bağla.",
+      "linkedDescription": "Bu oyun profilleri hesabına bağlı. Ana profilin; Discord botu, harita katkı listesi ve menüdeki profil bağlantısı için kullanılır.",
+      "unlinkText": "{name} profilinin hesabınla bağlantısını kaldırmak istediğine emin misin? Daha sonra tekrar bağlayabilirsin.",
+      "addProfile": "Profil ekle",
+      "primaryHint": "Discord botu, harita katkıları ve menüdeki profil bağlantısı için kullanılır.",
+      "unlinkHint": "Kaydedilen ilerleme geçmişini de siler. Profili daha sonra yeniden bağlayabilirsin.",
+      "unlinkCancelsWipeHint": "Planlanan veri silme işlemini de iptal eder ve kaydedilen ilerleme geçmişini siler."
     },
     "profileDetails": {
       "title": "Başkalarının gördükleri",
@@ -1661,7 +1750,12 @@
       "lastLogin": "Son giriş",
       "lastLoginHint": "Tam tarih, yaklaşık bir zaman aralığı ya da hiçbir şey.",
       "progressHistory": null,
-      "progressHistoryHint": null
+      "progressHistoryHint": null,
+      "hiddenHint": "Profilin gizli. Bu seçimler, profilini görünür yaptığında geçerli olur.",
+      "itemCollection": "Eşya koleksiyonu",
+      "itemCollectionHint": "Gizlersen koleksiyoncu sıralamasından ve sahip listelerinden de çıkarsın.",
+      "searchEngines": "Google ve diğer arama motorları",
+      "searchEnginesHint": "Bunu kapatırsan sonuçların kaybolması biraz zaman alabilir. TOTStats araması profilini bulmaya devam eder."
     },
     "lastLoginToggle": {
       "exact": "Tam",
@@ -1678,9 +1772,14 @@
         "title": "Discord Hesabı",
         "description": "Outlast Trials Stats'e bu Discord hesabıyla giriş yapıyorsun.",
         "signedIn": "Discord ile giriş yapıldı"
-      }
+      },
+      "signIn": {
+        "discord": "Discord ile giriş yapıyorsun.",
+        "email": "E-posta ile giriş yapıyorsun.",
+        "both": "Discord veya e-posta ile giriş yapıyorsun."
+      },
+      "yourData": "Verilerin"
     },
-    "no_linked_profile": "Bağlı oyun profili yok. Görünürlük ayarlarını yapmak için kullanıcı menüsünden bir profil bağla.",
     "privacy": {
       "title": "Gizlilik",
       "description": "Profilini kimin göreceğini ve verilerinin güncellenmeye devam edip etmeyeceğini belirle."
@@ -1699,6 +1798,10 @@
     "appearance": {
       "description": "Profilinin başkalarına nasıl görüneceğini özelleştir."
     },
+    "profileLayout": {
+      "title": null,
+      "hint": null
+    },
     "background": {
       "title": "Arka plan görseli",
       "description": "Profil sayfanda gösterilecek bir arka plan görseli seç.",
@@ -1708,7 +1811,8 @@
       "title": "Gece görüş gözlüğü",
       "description": "Ayıracının profilindeki 3D görünümde gözlüğü nasıl taktığı.",
       "up": "Yukarı kaldırılmış",
-      "down": "Gözlerin üzerinde"
+      "down": "Gözlerin üzerinde",
+      "hint": "Profilindeki 3D görünümde."
     },
     "profileAccent": {
       "title": "Ana renk",
@@ -1748,7 +1852,8 @@
       "description": "Profilinde simge olarak gösterilir. Bağlantı değil, yalnızca kullanıcı adını gir.",
       "placeholder": "kullanıcı adı",
       "discordPlaceholder": "Discord kullanıcı adı",
-      "invalid": "Geçerli bir {platform} adı değil"
+      "invalid": "Geçerli bir {platform} adı değil",
+      "hint": "Bağlantı değil, yalnızca kullanıcı adını gir."
     },
     "country": {
       "title": "Ülke",
@@ -1756,10 +1861,8 @@
       "none": "Ülke yok"
     },
     "deleteProfile": {
-      "sectionTitle": "Tehlikeli Bölge",
       "title": "Profil Verilerini Sil",
       "profileTitle": "{name} profilinin verilerini sil",
-      "hint": "outlasttrialsstats.com'da saklanan tüm oyun verilerini temizle. Oyununun kendisi etkilenmez; Discord girişin ve profil bağlantın olduğu gibi kalır.",
       "whatHeader": "Şunlar silinecek:",
       "whatItems": [
         "İmtihan istatistikleri ve imtihan geçmişi (Son İmtihanlar)",
@@ -1773,7 +1876,6 @@
       "button": "Tüm profil verilerini sil",
       "confirmTitle": "Tüm profil verileri silinsin mi?",
       "profileConfirmTitle": "{name} profilinin tüm verileri silinsin mi?",
-      "confirmText": "Tüm istatistiklerin, kozmetiklerin, rozetlerin, İstila verilerin, imtihanların ve mağaza paketlerin kalıcı olarak kaldırılacak. Veri işlemeyi tekrar açıp profilini kendin görünür yapana kadar profilin gizlenir ve veri toplamaya kapatılır. Discord hesabın ve profil bağlantın olduğu gibi kalır.",
       "gracePeriod": "Verilerin 7 gün sonra silinir. O zamana kadar silme işlemini ayarlarından iptal edebilirsin.",
       "understand": "Profil verilerimin 7 gün sonra kalıcı olarak silineceğini anlıyorum.",
       "scheduled": "Profil verilerin {date} tarihinde silinecek.",
@@ -1790,7 +1892,9 @@
       "error": "Profil verileri silinemedi",
       "emailReauthFailed": null,
       "emailReauthMismatch": null,
-      "emailReauthCancelled": null
+      "emailReauthCancelled": null,
+      "rowHint": "outlasttrialsstats.com'da saklanan tüm oyun verilerini sil ve profili siteden ve hesabından kaldır. Oyununun kendisi etkilenmez ve giriş yapmaya devam edebilirsin.",
+      "confirmBody": "Tüm istatistiklerin, kozmetiklerin, rozetlerin, İstila verilerin, imtihanların ve mağaza paketlerin kalıcı olarak kaldırılacak. Profil siteden ve hesabından kaybolur ve bir daha asla veri toplanmaz. Hesabın olduğu gibi kalır."
     },
     "reauth": {
       "hint": "Onaylamak için Discord hesabınla bir kez daha giriş yap.",
@@ -1800,8 +1904,6 @@
       "continueWithEmail": null
     },
     "accountData": {
-      "sectionTitle": "Verilerin",
-      "sectionDescription": "Verilerinin bir kopyasını indir ya da hesabını sil.",
       "exportTitle": "Verilerini indir",
       "exportDescription": "Hesabın ve bağlı profilin hakkında sakladığımız her şeyi HTML sayfası olarak indir.",
       "exportButton": "Verilerimi indir",
@@ -1838,13 +1940,16 @@
           "verifications": "Doğrulamalar",
           "pendingClaims": "Bekleyen sahiplenme talepleri",
           "claimRequests": "Sahiplenme talepleri",
+          "studioLooks": null,
+          "studioWorks": null,
+          "studioLikes": null,
+          "studioReports": null,
           "auditEntries": "Etkinlik günlüğü"
         }
       },
       "exportError": "Veri dışa aktarımın oluşturulamadı. Lütfen bir dakika sonra tekrar dene.",
       "exportRateLimited": "Verilerini kısa sürede birkaç kez istedin. Lütfen birkaç dakika sonra tekrar dene.",
       "deleteTitle": "Hesabı Sil",
-      "deleteHint": "Outlast Trials Stats hesabını sil ve Discord girişinin bağlantısını kes.",
       "deleteWhatItems": [
         "Discord kimliğin, adın, avatarın ve e-posta adresin",
         "Sakladığımız Discord erişim belirteçleri (onayladığın anda silinir, ayrıca Discord tarafında da iptal edilir)",
@@ -1856,11 +1961,10 @@
       "profileKeepHint": "Profilin, mevcut görünürlük ayarlarınla, hesabı olmayan herhangi bir oyuncunun profili gibi sitede kalır. Hakkımda metnin, ülken, favori imtihanın ve sosyal bağlantıların kaldırılır. Ayarları daha sonra değiştirmek için profili tekrar bağlaman gerekir.",
       "profileKeepCancelsWipe": "Bu seçenek, bekleyen tüm profil verilerini silme işlemini de iptal eder.",
       "profileWipe": "Oyun profili verilerimi de sil",
-      "profileWipeHint": "İstatistiklerin temizlenir; profil kalıcı olarak gizli kalır ve veri toplamaya kapatılır. Bunu yalnızca profili yeni bir hesapla tekrar bağlamak kaldırabilir.",
+      "profileWipeHint": "İstatistiklerin silinir, profil siteden kaldırılır ve veri toplamaya kalıcı olarak kapatılır.",
       "profileChoiceRequired": "Hesabına artık bir oyun profili bağlı. Ona ne olacağını seç.",
       "button": "Hesabı sil",
       "confirmTitle": "Hesabın silinsin mi?",
-      "confirmWarning": "Onayladığında oturumun kapatılır ve sakladığımız Discord erişim belirteçleri hemen silinip iptal edilir. 7 günlük bekleme süresinin ardından hesabın ve kişisel verilerin kalıcı olarak silinir. Bu 7 gün içinde tekrar giriş yapmak silme işlemini iptal eder; bundan sonra geri alınamaz.",
       "understand": "Hesabımın 7 gün sonra kalıcı olarak silineceğini anlıyorum.",
       "scheduled": "Hesabın silinmek üzere planlandı. İptal etmek için 7 gün içinde tekrar giriş yap.",
       "deletionCancelled": "Tekrar hoş geldin! Hesabının silinmesi iptal edildi.",
@@ -1873,7 +1977,12 @@
       "deleteEmailLoginItem": null,
       "emailReauthFailed": null,
       "emailReauthMismatch": null,
-      "emailReauthCancelled": null
+      "emailReauthCancelled": null,
+      "deleteRowHint": "Outlast Trials Stats hesabını giriş yöntemleriyle birlikte sil.",
+      "confirmBody": "Onayladığında oturumun hemen kapatılır. 7 günlük bekleme süresinin ardından hesabın ve kişisel verilerin kalıcı olarak silinir. Bu 7 gün içinde tekrar giriş yapmak silme işlemini iptal eder; bundan sonra geri alınamaz.",
+      "exportHint": "Hesabının ve bağlı profillerinin verilerinin HTML sayfası olarak bir kopyası.",
+      "deleteHint": "7 gün sonra kalıcı olarak silinir. Bu süre dolmadan yeniden giriş yaparsan iptal edilir.",
+      "deleteSentence": "Hesabını silersen ve 7 gün içinde yeniden giriş yapmazsan hesabın kalıcı olarak silinir."
     },
     "accountSection": {
       "title": "Hesap ve Veriler",
@@ -1889,7 +1998,6 @@
       "notLinked": null,
       "connect": null,
       "remove": null,
-      "manage": null,
       "signedIn": null,
       "removed": null,
       "cancelled": null,
@@ -1899,15 +2007,86 @@
       "removeDiscordText": null,
       "removeEmailTitle": null,
       "removeEmailText": null,
+      "emailLogin": {
+        "title": null,
+        "description": null,
+        "loading": null,
+        "loadFailed": null,
+        "retry": null,
+        "address": null,
+        "addressHint": null,
+        "addressUnverified": null,
+        "change": null,
+        "password": null,
+        "passwordChanged": null,
+        "passwordSet": null,
+        "noPassword": null,
+        "setPassword": null,
+        "securityTitle": null,
+        "passkeys": null,
+        "passkeysHint": null,
+        "noPasskeys": null,
+        "addPasskey": null,
+        "passkeyFallback": null,
+        "added": null,
+        "onlySignIn": null,
+        "authenticator": null,
+        "authenticatorHint": null,
+        "authenticatorActive": null,
+        "setUp": null,
+        "fallback": {
+          "OTP": null,
+          "SECURITY_KEY": null
+        },
+        "recoveryCodes": null,
+        "recoveryCodesHint": null,
+        "recoveryCodesNeedApp": null,
+        "recoveryCodesOnly": null,
+        "recoveryCodesCreated": null,
+        "recoveryCodesActive": null,
+        "generate": null,
+        "regenerate": null,
+        "cancelled": null,
+        "failed": null,
+        "unchanged": null,
+        "actionFailed": null,
+        "done": {
+          "UPDATE_PASSWORD": null,
+          "ADD_PASSKEY": null,
+          "CONFIGURE_TOTP": null,
+          "RECOVERY_CODES": null,
+          "UPDATE_EMAIL": null,
+          "DELETE_CREDENTIAL": null
+        }
+      },
       "errors": {
         "INVALID_REDIRECT_URI": null,
         "AUTH_FAILED": null,
         "LOGIN_NOT_FRESH": null,
         "IDENTITY_ALREADY_LINKED": null,
+        "EMAIL_LOGIN_DISCARDED": null,
         "LAST_LOGIN_METHOD": null,
         "IDP_UNAVAILABLE": null,
+        "IDP_NOT_LINKED": null,
+        "CREDENTIAL_NOT_FOUND": null,
+        "INVALID_ACCOUNT_ACTION": null,
+        "IDENTITY_MISMATCH": null,
         "generic": null
-      }
+      },
+      "keepOne": "En az bir yöntem bağlı kalmalıdır."
+    },
+    "profileVisibility": {
+      "title": "Profil görünürlüğü",
+      "hint": "Gizli bir profil aramada ve sıralamalarda görünmez; diğer oyuncular da onu açamaz."
+    },
+    "unsaved": {
+      "title": "Kaydedilmemiş değişiklikler atılsın mı?",
+      "text": "Hakkımda veya Sosyal bağlantılar bölümündeki değişikliklerini kaydetmedin. Devam edersen kaybolacaklar.",
+      "discard": "Değişiklikleri at"
+    },
+    "recordProgress": {
+      "title": "İlerlemeyi kaydet",
+      "hint": "İstatistiklerinin zamanla nasıl değiştiğini kaydeder. Kapatırsan daha önce kaydedilenler kalır."
     }
   },
   "profileDeletionRequest": {
@@ -1930,8 +2109,8 @@
       },
       "verified": {
         "title": "Profilini ayarlarından sil",
-        "desc": "Profilin bağlı olduğu için kendin silebilirsin. Ayarlar → Hesap bölümünde Tüm profil verilerini sil seçeneğini seç.",
-        "button": "Hesap ayarlarını aç"
+        "desc": "Profilin bağlı olduğu için kendin silebilirsin. Ayarlarını aç ve Tüm profil verilerini sil seçeneğini seç.",
+        "button": "Ayarları aç"
       },
       "signedOutAny": {
         "title": null,
@@ -2005,53 +2184,16 @@
   },
   "contribute": {
     "title": "TOTStatsMonitor",
-    "hero": {
-      "eyebrow": "Windows için masaüstü uygulaması"
-    },
     "flow": {
-      "eyebrow": "Topluluk",
       "meet": "Bir maçta başka oyuncularla karşılaşırsın",
       "send": "Profil kimlikleri bize gönderilir",
       "track": "Yeni oyuncular sitede görünür",
       "total": "Şimdiye kadar takip edilen profiller"
     },
-    "banner": {
-      "desc": "İçinde bulunduğun imtihanı Discord profilinde gösterir ve sen oynarken yeni oyuncular bulmamıza yardımcı olur"
-    },
     "howTo": {
-      "title": "Başla",
-      "step1Title": "İndir ve çalıştır",
-      "step1Desc": "Uygulama kendini kurar ve Windows ile birlikte başlar. Bunu istediğin zaman sistem tepsisi menüsünden kapatabilirsin.",
-      "step2Title": "Oyunu oyna",
-      "step2Desc": "Sistem tepsisinde çalışır ve oyunun zaten yazdığı kayıt dosyasını okur. Oyuna, oyunun belleğine ya da dosyalarına dokunmaz, başlatma seçeneği de gerektirmez.",
-      "step3Title": "Rozetini kazan",
-      "step3Desc": "Her katkıcı profilinde otomatik olarak özel bir Katkıcı rozeti alır.",
       "download": "Windows için indir",
       "viewSource": "GitHub'da Görüntüle",
       "smartScreenNote": "Uygulama dosyası imzalı olmadığı için Windows SmartScreen ilk seferde seni uyarır. Önce \"Ek bilgi\"ye, ardından \"Yine de çalıştır\"a tıkla."
-    },
-    "features": {
-      "presence": {
-        "title": "Discord Rich Presence",
-        "newTag": "Yeni",
-        "desc": "Discord profilin, doğrudan oyun kaydından okunan, içinde bulunduğun imtihanı gösterir.",
-        "statusTitle": "Canlı imtihan durumu",
-        "statusDesc": "Hangi imtihan, nerede geçtiği, hangi zorlukta olduğu, grubun ne kadar dolu olduğu ve ne zamandır içinde olduğun.",
-        "artworkTitle": "Görsel ve istatistik bağlantısı",
-        "artworkDesc": "İmtihanın görseli de gösterilir, ayrıca doğrudan istatistik sayfana giden bir buton bulunur."
-      },
-      "data": {
-        "title": "Oyuncu verisiyle katkıda bulun",
-        "desc": "Site yalnızca zaten bildiği oyuncuları takip edebilir. Yeni oyuncular bu şekilde bulunur.",
-        "discoverTitle": "Yeni oyuncuları keşfet",
-        "discoverDesc": "Sen bir maçtayken uygulama, karşılaştığın oyuncuların profil kimliklerini alır ve outlasttrialsstats.com'a gönderir.",
-        "privacyTitle": "Yalnızca profil kimlikleri",
-        "privacyDesc": "Sadece kimlikler: onlarınki ve katkıda bulunan olarak seninki. İsim yok, sohbet yok, kendi performansınla ilgili hiçbir şey yok."
-      }
-    },
-    "reward": {
-      "title": "Katkıcı Ödülü",
-      "desc": "Her katkı topluluğun büyümesine yardımcı olur. Aktif katkıcılar özel bir profil rozetiyle ödüllendirilir."
     },
     "personal": {
       "title": "Katkıların",
@@ -2060,22 +2202,35 @@
     },
     "leaderboard": {
       "title": "En Çok Katkı Yapanlar",
-      "totalProfiles": "Toplam {count} takip edilen profil",
       "profiles": "Profiller",
       "errorTitle": "Yüklenemedi",
       "errorMessage": "En çok katkı yapanlar yüklenemedi. Lütfen tekrar dene."
+    },
+    "intro": null,
+    "presence": {
+      "title": null,
+      "body": null,
+      "link": null
+    },
+    "discovery": {
+      "title": null,
+      "body": null,
+      "privacy": null
+    },
+    "setup": {
+      "title": null,
+      "install": null,
+      "play": null
+    },
+    "badge": {
+      "title": null,
+      "body": null
     }
   },
   "discordBot": {
     "title": "Futterman'ın Radyosu",
-    "hero": {
-      "eyebrow": "Discord Botu",
-      "rolesEyebrow": "Roller",
-      "leaderboardEyebrow": "Sıralamalar"
-    },
     "commands": {
       "title": "Komutlar",
-      "subtitle": "Başlamak için birkaç eğik çizgi komutu yeterli.",
       "admin": "Sadece yöneticiler",
       "setupStart": "Sunucun için temel rol kurulumunda sana adım adım yol gösterir.",
       "syncProfile": "Rollerini en güncel istatistiklerine göre günceller.",
@@ -2083,40 +2238,29 @@
       "setupLeaderboard": "Bir kanala her saat yenilenen bir sıralama gönderir."
     },
     "invite": {
-      "desc": "The Outlast Trials oyuncu istatistiklerine göre otomatik rol atayan, takma adları senkronize eden ve sıralamaları gösteren bir Discord botu.",
       "addBot": "Sunucuya Ekle",
       "viewSource": "GitHub'da Görüntüle"
     },
-    "features": {
-      "roles": {
-        "title": "Rol Atama",
-        "desc": "Bot, sunucu üyelerine Outlast Trials istatistiklerine göre otomatik olarak Discord rolleri atar. Oyuncular prestijlerine, seviyelerine, teçhizatlarına, İstila sıralamalarına ve daha fazlasına uygun roller alır. Roller, senkronize ettiklerinde ya da sunucuya katıldıklarında anında güncellenir.",
-        "categoriesTitle": "Desteklenen Kategoriler",
-        "autoTitle": "Otomatik katıl",
-        "autoDesc": "Doğrulanmış üyeler sunucuna katıldıklarında rollerini otomatik olarak alır.",
-        "syncTitle": "İstediğin zaman senkronize et",
-        "syncDesc": "Oyuncular rollerini istedikleri zaman güncelleyebilir ya da yöneticiler tüm üyeleri tek seferde senkronize edebilir.",
-        "customTitle": "Tamamen özelleştirilebilir",
-        "customDesc": "Kendi rollerini kategorilere eşleştir ya da botun senin için oluşturmasına izin ver. Bot mesajlarını kendi çevirilerinle özelleştir."
-      },
-      "leaderboard": {
-        "title": "Sıralama",
-        "desc": "Canlı istatistik sıralamalarını doğrudan Discord kanallarında göster. Her saat otomatik güncellenen kalıcı bir sıralama kur ya da oyuncuların sıralamalara istedikleri zaman bir eğik çizgi komutuyla bakmasını sağla.",
-        "autoTitle": "Otomatik güncellenen kanallar",
-        "autoDesc": "Herhangi bir kanala bir sıralama sabitle, en güncel verilerle her saat yenilensin.",
-        "onDemandTitle": "İstek üzerine sıralamalar",
-        "onDemandDesc": "Oyuncular herhangi bir sıralama kategorisine sayfalama desteğiyle bir eğik çizgi komutu üzerinden bakabilir."
-      },
-      "nameSync": {
-        "autoTitle": "İsim senkronizasyonu",
-        "autoDesc": "Outlast Trials profil adını Discord takma adınla otomatik olarak senkronize et."
-      }
-    },
     "selfHost": {
-      "title": "Kendi Sunucunda Barındırma ve Açık Kaynak",
-      "desc": "Bot tamamen açık kaynaklıdır ve Docker ile PostgreSQL kullanılarak kendi sunucunda barındırılabilir. Kurulum talimatları için GitHub deposuna göz at.",
-      "openSource": "Açık Kaynak",
       "viewDocs": "Belgeleri görüntüle"
+    },
+    "intro": null,
+    "roles": {
+      "title": null,
+      "body": null,
+      "sync": null,
+      "setup": null,
+      "categories": null
+    },
+    "board": {
+      "title": null,
+      "body": null,
+      "command": null,
+      "updated": null
+    },
+    "hosting": {
+      "title": null,
+      "body": null
     }
   },
   "common": {
@@ -2547,7 +2691,7 @@
       },
       "RUN_SUBMISSION_APPROVED": {
         "title": "Koşu onaylandı",
-        "body": "{map} ({difficulty}) için gönderdiğin koşu artık speedrun sıralamasında sayılıyor."
+        "body": "{map} ({difficulty}) koşun artık speedrun sıralamasında sayılıyor."
       },
       "RUN_SUBMISSION_REJECTED": {
         "title": "Koşu gönderimi reddedildi",
@@ -2568,6 +2712,10 @@
       "REQUEST_MESSAGE_FROM_STAFF": {
         "title": "Ekipten yeni mesaj",
         "body": "Ekip, taleplerinden biri hakkında sana yazdı. Yanıtlamak için talebi aç."
+      },
+      "STUDIO_WORK_REMOVED": {
+        "title": null,
+        "body": null
       }
     }
   },
@@ -2653,7 +2801,10 @@
       "submit": "Koşuyu gönder",
       "next": "Devam Et",
       "back": "Geri",
-      "privacyNote": "Kanıtını yalnızca ekip görür. Sıralama doğrulanabilir kalsın diye onu kalıcı olarak saklarız."
+      "privacyNote": "Kanıtını yalnızca ekip görür. Sıralama doğrulanabilir kalsın diye onu kalıcı olarak saklarız.",
+      "timeTooLong": "Bu süre {max} saatten fazla. Süreyi kontrol et.",
+      "proofIntro": "Video bağlantısı, ekran görüntüsü veya ikisini birden ekle.",
+      "pickMapFirst": "Önce bir harita seç"
     },
     "success": {
       "title": "Koşu gönderildi",
@@ -2698,13 +2849,13 @@
       "profilePlaceholder": "Profilini ara",
       "changeProfile": "Değiştir",
       "profileRequired": "Bağlamak istediğin profili seç.",
-      "proofLabel": "Kanıt",
       "proofHint": "Oyun içi profilinde adını ve arkadaş kodunu gösteren ekran görüntüleri. Platform profilinin ekran görüntüsü de işe yarar.",
       "proofRequired": "En az bir ekran görüntüsü ekle.",
       "messageLabel": "Mesaj (isteğe bağlı)",
       "messageHint": "İşe yarayabilecek her şey, ör. bağlamanın neden otomatik olarak çalışmadığı.",
       "privacyNote": "Kanıtını yalnızca yöneticiler görür. Talebi ve ekran görüntülerini bağlantının kanıtı olarak saklarız; profil verileri silinirse bunlar da silinir.",
-      "submit": "Sahiplenme talebi gönder"
+      "submit": "Sahiplenme talebi gönder",
+      "introShort": "Bir yönetici kanıtını kontrol eder ve profili hesabına bağlar."
     },
     "blocked": {
       "title": "Başka bir profil sahiplenemezsin",
@@ -2744,12 +2895,12 @@
     },
     "sections": {
       "new": "Yeni talep",
-      "mine": "Taleplerin"
+      "mine": "Taleplerin",
+      "handled": "Sonuçlananlar"
     },
     "empty": "Henüz hiç talep göndermedin.",
     "signInHint": "Koşu gönderimlerini ve sahiplenme taleplerini burada görmek için giriş yap.",
     "signIn": "Giriş yap",
-    "loadError": "Taleplerin yüklenemedi. Lütfen daha sonra tekrar dene.",
     "types": {
       "run": "Koşu",
       "claim": "Sahiplenme",
@@ -2768,7 +2919,9 @@
       "title": "Silme: {name}",
       "titleUnknown": "Profil silme",
       "sentOn": "{date} tarihinde gönderildi",
-      "forget": "Bu listeden kaldır"
+      "forget": "Bu listeden kaldır",
+      "forgotten": "Bu listeden kaldırıldı.",
+      "undo": "Geri al"
     },
     "states": {
       "PENDING": "İncelemede",
@@ -2791,7 +2944,8 @@
       "titles": {
         "run": "Koşu Gönderimi",
         "claim": "Sahiplenme Talebi",
-        "deletion": "Silme Talebi"
+        "deletion": "Silme Talebi",
+        "report": null
       },
       "played": "Oynanma tarihi",
       "team": "Takım",
@@ -2807,7 +2961,8 @@
         "PENDING": "Ekip, profilin sana ait olduğunu kontrol ediyor. Bu birkaç gün sürebilir.",
         "APPROVED": "Profil hesabına bağlı.",
         "REJECTED": "Profil bağlanmadı. Bunun yanlış olduğunu düşünüyorsan daha iyi bir kanıtla yeni bir talep gönder."
-      }
+      },
+      "awaitingReply": "Ekip sana yazdı. Talebinin devam edebilmesi için aşağıdan yanıtla."
     },
     "awaiting": {
       "REQUESTER": "Yanıtın bekleniyor",
@@ -2832,7 +2987,12 @@
       "attachClose": "Kapat",
       "attachImage": "Görsel {n}",
       "attachShow": "{n}. görseli göster"
-    }
+    },
+    "errorTitle": "Yüklenemedi",
+    "loadErrorPartial": "Taleplerinin bazıları yüklenemedi.",
+    "showAll": "Tümünü göster ({count})",
+    "staffImage": "Ekip bir görsel gönderdi",
+    "emptyHere": "Burada gösterilecek talep yok. Silme talepleri yalnızca gönderdiğin tarayıcıda görünür."
   },
   "evaluation": {
     "title": "Murkoff Değerlendirmesi",
@@ -3017,11 +3177,14 @@
         "back": null,
         "caseFile": null,
         "index": null,
-        "jumpTo": null,
-        "fieldSample": null
+        "jumpTo": null
       },
       "chapters": {
         "cover": {
+          "label": null,
+          "summary": null
+        },
+        "activity": {
           "label": null,
           "summary": null
         },
@@ -3085,12 +3248,29 @@
       "you": {
         "title": null,
         "you": null,
-        "top": null,
-        "median": null,
         "community": null,
-        "profile": null,
         "pickProfile": null,
-        "todayVsCommunity": null
+        "redacted": null,
+        "open": null,
+        "rank": null,
+        "unranked": null,
+        "milestones": {
+          "typical": null,
+          "top10": null,
+          "top1": null
+        },
+        "standing": {
+          "typical": null,
+          "behind": null,
+          "more": {
+            "all": null,
+            "active": null
+          }
+        },
+        "todayVs": {
+          "all": null,
+          "active": null
+        }
       },
       "states": {
         "guest": {
@@ -3150,15 +3330,15 @@
         "states": {
           "title": null,
           "hours": null,
-          "note": null
+          "note": null,
+          "years": null
         },
         "recreation": {
           "title": null,
           "text": null,
           "wins": null,
-          "losses": null,
-          "winRate": null,
-          "chessNote": null
+          "topRating": null,
+          "losses": null
         },
         "oddities": {
           "title": null,
@@ -3170,45 +3350,15 @@
           "crouch": null,
           "revives": null
         },
-        "actions": {
-          "revivedWithDeath": null,
-          "revivedWithoutDeath": null,
-          "revivedOrHelpFriend": null,
-          "performCoopMoves": null,
-          "helpTeammatesByKickingEnemies": null,
-          "headshotsEnemie": null,
-          "hitEnemiesByThrowable": null,
-          "distractEnemiesByThrowable": null,
-          "hideInSpot": null,
-          "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null
-        },
-        "archetype": {
-          "title": null,
-          "legend": null,
-          "scores": null
-        },
         "you": {
           "notEnoughHours": null,
-          "noteTitle": null,
           "allRates": null,
-          "notes": {
-            "more": null,
-            "less": null,
-            "never": null,
-            "typical": null
-          }
+          "archetype": null,
+          "archetypeNote": null,
+          "perHour": null,
+          "factor": null,
+          "share": null,
+          "typical": null
         }
       },
       "wardrobe": {
@@ -3229,7 +3379,8 @@
           "title": null,
           "type": null,
           "count": null,
-          "empty": null
+          "empty": null,
+          "text": null
         },
         "rarest": {
           "title": null,
@@ -3239,7 +3390,10 @@
         "board": {
           "title": null,
           "current": null,
-          "q1": null,
+          "q1": {
+            "all": null,
+            "active": null
+          },
           "rigs": null,
           "amps": null,
           "then": null,
@@ -3253,7 +3407,10 @@
         },
         "treasury": {
           "title": null,
-          "text": null,
+          "text": {
+            "all": null,
+            "active": null
+          },
           "murkoffCoins": null,
           "stamps": null,
           "vouchers": null,
@@ -3264,11 +3421,9 @@
         "you": {
           "owned": null,
           "rarest": null,
-          "rarestEmpty": null,
           "share": null,
           "rig": null,
-          "rigShare": null,
-          "rigNone": null
+          "rigShare": null
         }
       },
       "chronology": {
@@ -3277,58 +3432,27 @@
           "trackingSince": null,
           "empty": null,
           "firstSeen": null,
-          "websiteUsers": null,
           "suppressed": null,
           "q1Marker": null,
           "caveatFirstSeen": null,
-          "caveatAccounts": null,
           "caveatSmall": null
-        },
-        "you": {
-          "stamp": null,
-          "linked": null,
-          "era": null,
-          "onFile": null,
-          "days": null,
-          "recordsBegin": null,
-          "note": null
         }
       },
       "intake": {
-        "ofProfiles": null,
-        "empty": null,
-        "unknown": null,
-        "ledger": {
-          "profiles": null,
-          "withStats": null,
-          "afterQ1": null
-        },
-        "platforms": {
-          "title": null,
-          "caption": null
-        },
         "veterans": {
           "title": null,
           "closedBeta": null,
           "earlyAccess": null,
-          "caption": null
+          "closedBetaText": null,
+          "earlyAccessText": null
         },
-        "you": {
-          "title": null,
-          "subject": null,
-          "platform": null,
-          "platformShare": null,
-          "linked": null,
-          "linkedCount": null,
-          "clearance": null,
-          "noClearance": null
-        }
+        "total": null,
+        "afterQ1": null,
+        "platforms": null,
+        "activeTotal": null
       },
       "escalation": {
         "ladderTitle": null,
-        "ladderNote": null,
-        "fewer": null,
-        "emptyLadder": null,
         "hours": null,
         "completedTitle": null,
         "completedAxis": null,
@@ -3351,18 +3475,15 @@
           "floor": null,
           "floorValue": null,
           "noFloor": null,
-          "floorStrip": null,
-          "role": null,
-          "roleValue": null,
           "noMatches": null,
-          "winRateStrip": null,
           "fewMatches": null,
           "rank": null,
-          "noRank": null
-        }
+          "winRate": null
+        },
+        "ladderNote": null,
+        "yourFloor": null
       },
       "fieldSample": {
-        "stamp": null,
         "empty": null,
         "heatmapTitle": null,
         "heatmapNote": null,
@@ -3379,11 +3500,6 @@
         "variatorRuns": null,
         "showAll": null,
         "showLess": null,
-        "deadliestTitle": null,
-        "deadliestNote": null,
-        "rank": null,
-        "meanDeaths": null,
-        "runs": null,
         "you": {
           "team": null,
           "success": null,
@@ -3391,20 +3507,18 @@
           "variator": null,
           "noVariator": null,
           "variatorRuns": null,
-          "basis": null,
-          "exclusionNote": null
-        }
+          "basis": null
+        },
+        "zone": null,
+        "zoneLocal": null
       },
       "evaluation": {
         "provisional": null,
         "retry": null,
         "tabs": null,
-        "envelope": null,
         "ledger": {
           "votersLabel": null,
-          "shareLabel": null,
           "duelsLabel": null,
-          "sentence": null,
           "ballotsTitle": null,
           "dropOff": null
         },
@@ -3424,7 +3538,10 @@
         "board": {
           "open": null,
           "differenceHint": null,
-          "unplaced": null
+          "unplaced": null,
+          "more": null,
+          "expand": null,
+          "collapse": null
         },
         "card": {
           "votes": null,
@@ -3465,7 +3582,6 @@
           "noDuels": null
         },
         "dossier": {
-          "coverage": null,
           "filed": null,
           "notFiled": null,
           "agreement": null,
@@ -3497,13 +3613,15 @@
             "text": null,
             "closed": null,
             "action": null
-          }
+          },
+          "more": null,
+          "filedLabel": null,
+          "filedCount": null,
+          "take": null,
+          "agreementLabel": null
         }
       },
       "cover": {
-        "eyebrow": null,
-        "period": null,
-        "byline": null,
         "openFile": null,
         "viewerLabel": null
       },
@@ -3524,108 +3642,67 @@
           "population": null,
           "lifetime": null,
           "trackingSince": null,
-          "queries": null,
-          "liveTag": null,
-          "live": null,
           "sign": null
-        },
-        "method": {
-          "title": null,
-          "tracked": null,
-          "excluded": null,
-          "refresh": null,
-          "firstSeen": null,
-          "sample": null,
-          "privacy": null
         },
         "ledger": {
           "title": null,
           "profiles": null,
           "hours": null,
           "completed": null,
-          "releases": null
-        },
-        "you": {
-          "attached": null,
-          "redacted": null,
-          "open": null
+          "releases": null,
+          "activeProfiles": null
         }
       },
       "closing": {
         "stamp": null,
-        "closedOn": null,
-        "querySet": null,
-        "atCommit": null,
         "thanksTitle": null,
         "thanksTranslators": null,
         "thanksContributors": null,
         "thanksSubjects": null,
         "nextReview": null,
-        "allReports": null,
-        "backToCover": null
+        "allReports": null
       },
       "output": {
-        "ledgerTitle": null,
         "totals": {
           "completedTrials": null,
           "failedTrials": null,
           "deaths": null,
           "reagentReleases": null,
           "trialsInHours": null,
-          "distanceTraveled": null
-        },
-        "distanceNote": null,
-        "ratios": {
-          "failureRatio": null,
-          "failureRatioHint": null,
-          "deathsPerCompletion": null,
-          "deathsPerCompletionHint": null,
-          "noDamageShare": null,
-          "noDamageShareHint": null
+          "noDamage": null
         },
         "strips": {
           "title": null,
-          "caption": null,
           "trialsInHours": null,
           "completedTrials": null,
           "reagentReleases": null,
-          "deathsPerTrial": null,
-          "failureRatio": null
+          "caption": null,
+          "trialsPerDeath": null,
+          "successRate": null
         },
-        "you": {
-          "intro": null,
-          "rank": null,
-          "unranked": null
+        "ledger": {
+          "title": null,
+          "caption": null,
+          "perHundred": null
         }
       },
       "advancement": {
-        "ring": {
-          "label": null,
-          "guest": null
-        },
-        "prestigeMean": null,
-        "prestigeZero": null,
-        "mean": null,
-        "empty": null,
-        "readoutHint": null,
-        "histogramHint": null,
-        "suppressed": null,
+        "never": null,
+        "from": null,
+        "ladder": null,
+        "yourStep": null,
         "you": {
           "prestige": null,
-          "rank": null
+          "level": null
         },
-        "totalLevel": {
+        "level": {
           "title": null,
-          "axis": null,
-          "readout": null,
-          "tailReadout": null,
-          "tick": null,
-          "tail": null
+          "note": null,
+          "label": null
         }
       },
       "subjectFile": {
         "unnamed": null,
-        "none": null,
         "polaroid": {
           "withheld": null
         },
@@ -3633,34 +3710,14 @@
           "approved": null,
           "required": null
         },
-        "id": {
-          "subject": null,
-          "platform": null,
-          "level": null,
-          "fileNo": null
-        },
-        "ledger": {
-          "signature": null,
-          "archetype": null,
-          "trials": null,
-          "record": null,
-          "invasion": null,
-          "evaluation": null
-        },
         "signature": {
-          "detail": null,
           "perHour": null
-        },
-        "trials": {
-          "value": null
         },
         "record": {
           "gap": null,
           "holder": null,
-          "passed": null
-        },
-        "invasion": {
-          "season": null
+          "passed": null,
+          "of": null
         },
         "evaluation": {
           "filed": null,
@@ -3668,21 +3725,14 @@
           "hottest": null,
           "link": null
         },
-        "seals": {
-          "label": null
-        },
         "stats": {
           "trialsInHours": null,
           "completedTrials": null,
           "reagentReleases": null,
-          "level": null,
           "prestigeLevel": null,
-          "badges": null,
           "ownedItems": null,
           "escalationTrialsHighestTrialReached": null,
-          "invasionMatches": null,
           "invasionWinRate": null,
-          "revivedWithDeath": null,
           "revivedWithoutDeath": null,
           "revivedOrHelpFriend": null,
           "performCoopMoves": null,
@@ -3692,24 +3742,28 @@
           "distractEnemiesByThrowable": null,
           "hideInSpot": null,
           "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null,
-          "distanceTraveled": null,
           "chessWins": null,
-          "noDamageDuringTrial": null,
           "deaths": null,
-          "armWrestlingWins": null
-        }
+          "armWrestlingWins": null,
+          "trialsPerDeath": null,
+          "successRate": null
+        },
+        "id": {
+          "level": null,
+          "prestige": null,
+          "fileNo": null
+        },
+        "sections": {
+          "classification": null,
+          "comparison": null,
+          "strength": null,
+          "record": null,
+          "evaluation": null,
+          "rarest": null
+        },
+        "scores": null,
+        "typical": null,
+        "minHours": null
       },
       "trials": {
         "profilesWithTrials": null,
@@ -3732,19 +3786,25 @@
           "slower": null,
           "n": null,
           "empty": null,
-          "asOf": null,
-          "mine": {
-            "title": null,
-            "note": null
-          }
+          "asOf": null
         },
         "you": {
           "onFile": null,
           "onFileLabel": null,
           "mostPlayed": null,
           "completions": null,
-          "posterBest": null,
-          "hint": null
+          "missing": null,
+          "communityRank": null,
+          "rankedBy": {
+            "completions": null,
+            "reach": null
+          }
+        },
+        "deadliest": {
+          "title": null,
+          "note": null,
+          "meanDeaths": null,
+          "runs": null
         }
       },
       "records": {
@@ -3762,30 +3822,34 @@
           "escalationTrialsHighestTrialReached": null,
           "armWrestlingWins": null
         },
-        "speedrunTitle": null,
-        "speedrunNote": null,
-        "speedrunEmpty": null,
-        "program": null,
-        "difficulty": null,
-        "allDifficulties": null,
-        "trial": null,
-        "time": null,
-        "holders": null,
-        "holdersMore": null,
-        "holdersCount": null,
         "withheld": null,
-        "showAll": null,
-        "showLess": null,
-        "submissions": null,
         "you": {
-          "closest": null,
-          "gap": null,
           "beaten": null,
-          "ofRecord": null,
-          "rankToday": null
+          "ofRecord": null
+        }
+      },
+      "audience": {
+        "label": null,
+        "all": null,
+        "active": null,
+        "hint": null,
+        "error": null,
+        "scope": {
+          "active": null,
+          "all": null
+        }
+      },
+      "activity": {
+        "headline": null,
+        "rows": {
+          "days30": null,
+          "days90": null,
+          "days180": null,
+          "days365": null,
+          "days730": null,
+          "older": null
         },
-        "showHolders": null,
-        "holdersFailed": null
+        "note": null
       }
     }
   }

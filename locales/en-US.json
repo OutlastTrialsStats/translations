@@ -2,6 +2,7 @@
   "stats": {
     "COMPLETED_TRIALS": "Completed Trials",
     "DEATHS": "Deaths",
+    "TRIALS_PER_DEATH": "Trials per death",
     "PRESTIGE": "Prestige",
     "REAGENTS_RELEASED": "Reagents Released",
     "FAILED_TRIALS": "Failed Trials",
@@ -50,7 +51,7 @@
     "discord": "Discord Server",
     "contribute": "TOTStatsMonitor",
     "dataLegal": "Privacy Policy",
-    "imprint": "Impressum",
+    "imprint": "Legal Notice",
     "terms": "Terms of Use",
     "reporting": "Reporting",
     "explore": "Explore",
@@ -116,7 +117,9 @@
       "discordBot": "Discord Bot",
       "compare": "Compare",
       "maps": "Interactive Map",
-      "skinStudio": "Reagent Studio"
+      "skinStudio": "Reagent Studio",
+      "claimRequest": "claim request",
+      "deletionForm": "deletion form"
     },
     "items": {
       "what-is-totstats": {
@@ -139,7 +142,7 @@
         "a": [
           "No. The site is a non-commercial community project. You can browse profiles, leaderboards and badges without an account. You only need to sign in with Discord if you want to link and manage your own profile."
         ],
-        "keywords": "price paid money account required"
+        "keywords": "price paid money account required free"
       },
       "data-source": {
         "q": "Where does the data come from?",
@@ -152,17 +155,17 @@
       "languages": {
         "q": "Is the site available in my language?",
         "a": [
-          "The site is available in 9 languages and picks one based on your browser. You can switch at any time with the language selector in the footer.",
+          "The site is available in {languages} languages and picks one based on your browser. You can switch at any time with the language selector in the footer.",
           "Translations are made by the community. If your language is missing or something reads odd, you can help out on {github}."
         ],
-        "keywords": "translation translate language german french spanish russian polish italian chinese arabic"
+        "keywords": "translation translate language german french spanish russian polish italian chinese arabic turkish change language switch"
       },
       "report-bug": {
         "q": "Where can I report a bug or suggest a feature?",
         "a": [
           "Join our {discord} and post it in the support or feedback channel. A screenshot and the link to the affected profile or page help us a lot."
         ],
-        "keywords": "bug error broken idea suggestion feedback contact"
+        "keywords": "bug error broken idea suggestion feedback contact support help"
       },
       "add-account": {
         "q": "How do I get my account tracked?",
@@ -216,7 +219,7 @@
           "Most of the time the update simply hasn't happened yet: stats are only refreshed after you log in again and your profile has gone through the queue. You can also request an update on your profile.",
           "Some values, especially from lobby games, are not provided by the game services at all, so we can't show them. If a number stays clearly wrong, let us know on our {discord}."
         ],
-        "keywords": "wrong old outdated incorrect missing stats lobby"
+        "keywords": "wrong old outdated incorrect missing stats lobby profile not updating not updated stuck"
       },
       "inactive-label": {
         "q": "What does the \"Inactive\" label on a profile mean?",
@@ -237,21 +240,22 @@
         "q": "How do I link my game profile to my account?",
         "a": [
           "Linking proves that a profile is yours. Afterwards you can hide it, choose which tabs are public, pick a background, get roles from our Discord bot and request updates more often.",
-          "We verify ownership by matching the platform ID of your Discord connection with the game profile, so the connection has to be the account you play on."
+          "If neither way works, send a {claimRequest} with screenshots and our team checks it by hand."
         ],
         "steps": [
-          "In Discord, open User Settings → Connections and connect your Steam, PlayStation or Xbox account.",
-          "Open the {linkPage} page and sign in with Discord.",
-          "Select your game profile. It is linked right away."
+          "Open the {linkPage} page and sign in.",
+          "Choose \"Friend request\" and enter your Friend Code. This works on every platform. Accept the friend request from our bot in the game, then remove the bot from your friends list again.",
+          "Or choose \"Discord connections\" if your Steam, PlayStation or Xbox account is connected to your Discord account, and select your game profile. It has to be the account you play on."
         ],
-        "keywords": "link claim verify login discord connect own profile"
+        "keywords": "link claim verify login discord connect own profile friend request friend code steam playstation ps4 ps5 xbox switch"
       },
       "link-epic": {
         "q": "I play on Epic Games. Can I link my profile?",
         "a": [
-          "Not automatically, because Discord doesn't offer an Epic Games connection we can use to verify your account. Open a support ticket on our {discord} and we'll link your profile manually."
+          "Yes. Discord has no Epic Games connection we can use, so choose \"Friend request\" on the {linkPage} page and enter your Friend Code. Accept the friend request from our bot in the game and remove the bot again. Your profile is then linked.",
+          "If that doesn't work, send a {claimRequest} with screenshots and our team checks it by hand."
         ],
-        "keywords": "epic games link claim ticket"
+        "keywords": "epic games link claim friend request friend code"
       },
       "link-not-tracked": {
         "q": "My profile isn't listed when I try to link it. What now?",
@@ -264,15 +268,15 @@
       "link-rules": {
         "q": "Can I link more than one profile, or switch to another one?",
         "a": [
-          "Each Discord account can link one game profile, and each game profile can only be linked to one Discord account.",
-          "To switch, unlink the current profile in your {settings} under Account and link the other one. If someone else has already linked your profile, contact us on our {discord}."
+          "Yes. You can link up to {max} game profiles to your account. Each game profile can only be linked to one account.",
+          "In your {settings} you can add and unlink profiles and choose your main profile. The main profile is used for our Discord bot and the profile link in the menu. If someone else has already linked your profile, send a {claimRequest} with proof that it is yours."
         ],
-        "keywords": "unlink switch change multiple second account alt"
+        "keywords": "unlink switch change multiple profiles second account alt main profile two accounts"
       },
       "customize-profile": {
         "q": "Can I customize my profile?",
         "a": [
-          "Yes. Once your profile is linked, you can pick one of 16 profile backgrounds in your {settings} under Appearance and choose which tabs are public under Privacy.",
+          "Yes. Once your profile is linked, you can pick one of 20 profile backgrounds in your {settings} under Appearance and choose which tabs are public under Privacy.",
           "The title shown on a profile is picked at random and can't be chosen."
         ],
         "keywords": "background banner appearance title customize"
@@ -280,7 +284,7 @@
       "hide-profile": {
         "q": "How do I hide my profile?",
         "a": [
-          "Link your profile, open your {settings} and turn on \"Hide Profile\" under Privacy. Hidden profiles disappear from search and leaderboards, and other players can't open them. You can still see your own profile.",
+          "Link your profile, open your {settings} and set your profile to \"Hidden\" under Privacy. Hidden profiles disappear from search and leaderboards, and other players can't open them. You can still see your own profile.",
           "You can make it visible again at any time."
         ],
         "keywords": "hide private invisible privacy remove search leaderboard"
@@ -302,7 +306,7 @@
       "delete-data": {
         "q": "How do I delete my data?",
         "a": [
-          "Open your {settings}, go to Account and choose \"Delete Profile Data\". You confirm the deletion by signing in with the same Discord account once more. The deletion is then scheduled and runs 7 days later. Then we remove:",
+          "Open your {settings} and choose \"Delete Profile Data\". You confirm the deletion by signing in with the same Discord account once more. The deletion is then scheduled and runs 7 days later. Then we remove:",
           "Until then you can cancel the deletion in your settings. Once it has run, it can't be undone: the profile is removed from your account, no longer shows up on the site and is never collected again. Your Discord login stays.",
           "If you want your website account gone as well, see {deleteAccount}."
         ],
@@ -318,7 +322,7 @@
       "delete-account": {
         "q": "How do I delete my account?",
         "a": [
-          "Sign in, open your {settings}, go to Account and choose \"Delete account\" in the Danger Zone. You confirm the deletion by signing in with the same Discord account once more. Your Discord access tokens are deleted right away; everything else follows after a 7-day grace period. We remove:",
+          "Sign in, open your {settings}, go to Account and choose \"Delete account\" under \"Account & Data\". You confirm the deletion by signing in with the same Discord account once more. Your Discord access tokens are deleted right away; everything else follows after a 7-day grace period. We remove:",
           "If a game profile is linked, you choose what happens to it; nothing is preselected. \"Keep\" leaves it on the site like the profile of any player without an account, with your current visibility settings; to change them later, you have to link the profile again. \"Delete\" also deletes its data, removes it from the site and blocks it from further collection for good. If you already requested \"Delete Profile Data\", \"Keep\" cancels that request and \"Delete\" carries it out.",
           "You are signed out right away. Signing in again within the 7 days cancels the deletion. After that it can't be undone, and signing in with Discord again creates a new, empty account. Staff accounts can't be deleted this way; an admin has to remove the staff role first."
         ],
@@ -340,9 +344,10 @@
       "opt-out-without-account": {
         "q": "I don't use Discord. How can I have my data removed?",
         "a": [
-          "Send an email to {email} or open a ticket on our {discord} and tell us which profile it is about. We'll hide it and stop collecting its data."
+          "Use the {deletionForm}. You don't need an account for it. Choose your profile, tell us how to reach you and add a screenshot of your in-game player card with your name and Friend Code. Our team checks that the profile is yours, which can take a few days. Then its data is deleted, it disappears from the site and is no longer tracked.",
+          "You can also write to {email}."
         ],
-        "keywords": "email contact remove delete without discord gdpr"
+        "keywords": "email contact remove delete deletion request form without discord account gdpr"
       },
       "cookies": {
         "q": "Do you use cookies or tracking?",
@@ -451,7 +456,8 @@
         ],
         "keywords": "email password passkey 2fa two factor without discord russia china login sign in register"
       }
-    }
+    },
+    "resultCount": "{count} result | {count} results"
   },
   "home": {
     "hero": {
@@ -463,7 +469,8 @@
       "badges": "Badges",
       "compare": "Compare",
       "map": "Map",
-      "skinStudio": "Reagent Studio"
+      "skinStudio": "Reagent Studio",
+      "replay": "Replay"
     },
     "featuredUsers": {
       "title": "Featured Reagents"
@@ -473,6 +480,18 @@
       "subtitle": "The outfits Reagents wear the most right now.",
       "equipped": "Reagents",
       "viewAll": "View all"
+    },
+    "replay": {
+      "eyebrow": "Replay",
+      "title": "Watch your trial again",
+      "desc": "Record a trial and play it back in 3D, right in your browser. See it through your own eyes, through a teammate's, or fly through the rooms with a free camera.",
+      "features": {
+        "firstPerson": "First person",
+        "freecam": "Free camera",
+        "players": "Every player's view",
+        "outside": "Runs outside the game"
+      },
+      "cta": "Open Replay"
     },
     "map": {
       "eyebrow": "The Outlast Trials Map",
@@ -565,6 +584,7 @@
     "cosmeticFlagOnly": "Only",
     "cosmeticFlagHide": "Hide",
     "subtitle": "See how you rank among all reagents",
+    "trialsPerDeathHint": "Completed trials divided by deaths. Only reagents with at least 10 hours of playtime in trials are ranked.",
     "trialsProgram": "Program",
     "trialsTrial": "Trial",
     "trialsDifficulty": "Difficulty",
@@ -1078,6 +1098,14 @@
       "inventory": "Inventory",
       "history": "History"
     },
+    "works": {
+      "title": "Studio works",
+      "all": "Show all ({count})",
+      "fewer": "Show fewer",
+      "likes": "Likes: {count}",
+      "loadError": "Could not load more works.",
+      "more": "Show more"
+    },
     "moreTabs": {
       "completedTrials": "Completed Trials",
       "joinedEvents": "Joined Events",
@@ -1383,6 +1411,8 @@
     "searchTextShort": "Search...",
     "noResultsFound": "No results found",
     "clickToTrackAccount": "Click here to track account",
+    "trackAccount": "Track account",
+    "trackAccountHint": "Not tracked yet? Add the account and its stats will show up here.",
     "enterSearchTerm": "Please enter a search term to find reagents",
     "searchResults": "Search Results",
     "recentPlayers": "Recent Players",
@@ -1409,6 +1439,11 @@
     "subtitle": "Roadmap for The Outlast Trials Game",
     "noEntries": "No roadmap entries found",
     "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "ends": "Ends {when}",
+    "starts": "Starts {when}",
+    "assets": "Game assets",
+    "openImage": "Open the image for {title}",
     "status": {
       "inProgress": "Currently Running",
       "planned": "Planned"
@@ -1417,7 +1452,15 @@
       "official": "Official",
       "unofficial": "Leak"
     },
-    "features": "Feature Toggles:"
+    "features": "Feature toggles",
+    "groups": {
+      "program": "Program",
+      "tasks": "Tasks",
+      "catalog": "Catalog",
+      "news": "News",
+      "other": "Other",
+      "reset": "Reset on joining"
+    }
   },
   "compare": {
     "title": "Compare",
@@ -1512,7 +1555,6 @@
     "unclaim_confirm": "Are you sure you want to unlink your game profile? You can link it again later.",
     "unclaim_success": "Profile successfully unlinked!",
     "unclaim_failed": "Failed to unlink profile",
-    "account": "Account",
     "claim_success_title": "Profile Successfully Linked!",
     "claim_success_description": "Your game profile is now linked to your Discord account.",
     "already_linked_title": "Already Linked",
@@ -1526,14 +1568,12 @@
     "no_connections_claim": "No gaming platforms linked to Discord. Connect Steam, PlayStation, or Xbox in your Discord settings, or request a manual check with screenshots as proof.",
     "claim_not_found_hint": "Your profile isn't listed or can't be found?",
     "page_title": "Link Account",
-    "page_subtitle": "Connect your game profile to your Discord account",
-    "step_1_title": "Link platform to Discord",
-    "step_1_desc": "In Discord Settings → {connections}, link your Steam, PlayStation, Xbox, or Epic account.",
+    "page_subtitle": "Sign in and connect your game profile",
     "steps": {
       "discord_desc": "Sign in so we can see the platforms linked to your Discord.",
       "profile_desc": "Pick your game profile or verify it with your friend code.",
       "done": "Done",
-      "done_desc": "Your stats, badges and settings are ready.",
+      "done_desc": "See your stats and badges and customize your profile.",
       "login_title": "Sign in",
       "login_desc": "Sign in with Discord, or with your email address or a passkey."
     },
@@ -1610,16 +1650,59 @@
       "login": "Sign in with email or passkey",
       "account": "Email account",
       "error_getting_url": "Failed to get the sign-in URL",
-      "denied": "The sign-in was cancelled"
-    },
-    "step_1_email_hint": "Signing in with email instead? Then you verify your profile with a friend request in game."
+      "discord_conflict": "This email address belongs to an account with a Discord login. Sign in with the Discord account connected to it.",
+      "denied": "The sign-in was cancelled",
+      "signup": "Create an account with email"
+    }
   },
   "settings": {
+    "identity": {
+      "title": "Name and picture",
+      "description": "Only you and our team can see them for now.",
+      "picture": {
+        "title": "Profile picture",
+        "upload": "Upload",
+        "change": "Change",
+        "remove": "Remove",
+        "own": "Your own picture.",
+        "discord": "Your Discord picture. Upload your own to replace it.",
+        "none": "JPEG, PNG or WebP.",
+        "saved": "Picture saved",
+        "removed": "Picture removed"
+      },
+      "name": {
+        "title": "Name",
+        "firstHint": "3 to 20 letters, digits, dots, hyphens or underscores. Every name exists only once.",
+        "changeHint": "You can change your name every 30 days.",
+        "changeableAt": "You can change your name again on {date}.",
+        "saved": "Name saved"
+      },
+      "crop": {
+        "title": "Crop picture",
+        "hint": "Drag the picture and set the zoom.",
+        "label": "Picture section, move it with the arrow keys",
+        "zoom": "Zoom"
+      },
+      "errors": {
+        "NAME_INVALID": "Use 3 to 20 letters, digits, dots, hyphens or underscores, with a letter or digit at the start and end.",
+        "NAME_RESERVED": "This name is reserved. Please choose another one.",
+        "NAME_TAKEN": "This name is already taken.",
+        "NAME_CHANGE_TOO_EARLY": "You can only change your name every 30 days.",
+        "IMAGE_INVALID": "This picture could not be used. Please try another one.",
+        "IDENTITY_LOCKED": "Our team has locked the name and picture of this account. Contact us if you have questions.",
+        "type": "Please choose a JPEG, PNG or WebP picture.",
+        "tooLarge": "This file is too large.",
+        "unreadable": "This picture could not be read.",
+        "tooManyRequests": "Too many attempts. Please wait a few minutes.",
+        "generic": "That did not work. Please try again."
+      }
+    },
     "title": "Settings",
     "subtitle": "Manage your profile and privacy preferences",
     "tabs": {
       "appearance": "Appearance",
-      "account": "Account"
+      "account": "Account",
+      "profile": "Game Profile"
     },
     "saving": "Saving…",
     "saved": "Saved",
@@ -1630,19 +1713,19 @@
     "visibleTabsHint": "Only applies while your profile is visible.",
     "visibleTabItems": {
       "lastTrials": "Last Trials",
-      "lastTrialsHint": "Your most recent trial runs.",
+      "lastTrialsHint": "The trials you played most recently.",
       "shopPacks": "Shop Packs",
       "shopPacksHint": "The shop packs you have bought.",
       "currency": "Murkoff-Coins",
-      "currencyHint": "Your Murkoff-Coins balance and history."
+      "currencyHint": "How many Murkoff-Coins you have."
     },
     "processing": {
       "title": "Data processing",
-      "hint": "Available while your profile is hidden."
+      "hint": "Available while your profile is hidden.",
+      "freezeHint": "Turn this off to freeze your stats while your profile is hidden."
     },
     "accounts": {
       "title": "Game Profiles",
-      "description": "These game profiles are linked to your Discord account. Your main profile is used for the Discord bot, map credits and the profile link in the menu.",
       "unknownName": "Unknown profile",
       "primaryBadge": "Main profile",
       "makePrimary": "Set as main",
@@ -1650,22 +1733,33 @@
       "primaryFailed": "Failed to change the main profile",
       "linkedOn": "Linked on {date}",
       "limitReached": "You have reached the limit of {max} linked profiles.",
-      "unlinkConfirm": "Are you sure you want to unlink {name} from your Discord account? You can link it again later.",
       "addChip": "Add",
       "actions": "Profile actions",
-      "wipeScheduled": "Data deletion scheduled"
+      "wipeScheduled": "Data deletion scheduled",
+      "empty": "No game profile linked yet. Link one to change its privacy and appearance.",
+      "linkedDescription": "These game profiles are linked to your account. Your main profile is used for the Discord bot, map credits and the profile link in the menu.",
+      "unlinkText": "Are you sure you want to unlink {name} from your account? You can link it again later.",
+      "addProfile": "Add profile",
+      "primaryHint": "Used for the Discord bot, map credits and the profile link in the menu.",
+      "unlinkHint": "This also deletes the recorded progress history.",
+      "unlinkCancelsWipeHint": "This also cancels the scheduled data deletion and deletes the recorded progress history."
     },
     "profileDetails": {
       "title": "What others see",
       "description": "Choose which parts of your profile are visible to other players.",
-      "platformLink": "Platform link",
-      "platformLinkHint": "Link to your Steam, PlayStation or Xbox page.",
+      "platformLink": "Platform profile",
+      "platformLinkHint": "The link to your Steam, PlayStation or Xbox profile.",
       "badges": "Badges",
-      "badgesHint": "Your collected badges below your name.",
+      "badgesHint": "The badges you have earned on this site.",
       "lastLogin": "Last login",
-      "lastLoginHint": "The exact date, a rough period or nothing.",
-      "progressHistory": "Progress history",
-      "progressHistoryHint": "The History tab with your progress chart and timeline."
+      "lastLoginHint": "How precisely others see when you were last in the game.",
+      "progressHistory": "History tab",
+      "progressHistoryHint": "The chart and timeline of your recorded progress.",
+      "hiddenHint": "Your profile is hidden. These choices apply once you make it visible.",
+      "itemCollection": "Item collection",
+      "itemCollectionHint": "Your owned and missing items; hiding them also removes you from the collectors leaderboard and the owner lists.",
+      "searchEngines": "Search engines",
+      "searchEnginesHint": "Whether Google and others may list your profile; it can take a while until they remove it."
     },
     "lastLoginToggle": {
       "exact": "Exact",
@@ -1682,9 +1776,14 @@
         "title": "Discord Account",
         "description": "You sign in to Outlast Trials Stats with this Discord account.",
         "signedIn": "Signed in with Discord"
-      }
+      },
+      "signIn": {
+        "discord": "You sign in with Discord.",
+        "email": "You sign in with email.",
+        "both": "You sign in with Discord or email."
+      },
+      "yourData": "Your data"
     },
-    "no_linked_profile": "No game profile linked. Link a profile via the user menu to configure visibility settings.",
     "privacy": {
       "title": "Privacy",
       "description": "Control who sees your profile and whether its data keeps updating."
@@ -1703,6 +1802,10 @@
     "appearance": {
       "description": "Customize how your profile looks to others."
     },
+    "profileLayout": {
+      "title": "Profile layout",
+      "hint": "Arrange the cards on your profile."
+    },
     "background": {
       "title": "Background image",
       "description": "Choose a background image that will be shown on your profile page.",
@@ -1712,7 +1815,8 @@
       "title": "Night vision goggles",
       "description": "How your Reagent wears the goggles in the 3D view on your profile.",
       "up": "Flipped up",
-      "down": "Over the eyes"
+      "down": "Over the eyes",
+      "hint": "In the 3D view on your profile."
     },
     "profileAccent": {
       "title": "Primary color",
@@ -1752,7 +1856,8 @@
       "description": "Shown as icons on your profile. Enter only your username, not a link.",
       "placeholder": "username",
       "discordPlaceholder": "Discord username",
-      "invalid": "Not a valid {platform} name"
+      "invalid": "Not a valid {platform} name",
+      "hint": "Enter only your username, not a link."
     },
     "country": {
       "title": "Country",
@@ -1760,10 +1865,8 @@
       "none": "No country"
     },
     "deleteProfile": {
-      "sectionTitle": "Danger Zone",
       "title": "Delete Profile Data",
       "profileTitle": "Delete data of {name}",
-      "hint": "Delete all game data stored on outlasttrialsstats.com and remove the profile from the site and from your account. Your game itself is not affected, and your Discord login stays.",
       "whatHeader": "The following will be deleted:",
       "whatItems": [
         "Trial statistics and trial history (Last Trials)",
@@ -1777,7 +1880,6 @@
       "button": "Delete all profile data",
       "confirmTitle": "Delete all profile data?",
       "profileConfirmTitle": "Delete all data of {name}?",
-      "confirmText": "All your statistics, cosmetics, badges, invasion data, trials and shop packs will be removed for good. The profile disappears from the site and from your account and is never collected again. Your Discord account stays.",
       "gracePeriod": "Your data is deleted after 7 days. Until then you can cancel the deletion in your settings.",
       "understand": "I understand that my profile data will be deleted for good after 7 days.",
       "scheduled": "Your profile data will be deleted on {date}.",
@@ -1794,7 +1896,9 @@
       "error": "Failed to delete profile data",
       "emailReauthFailed": "We could not confirm your sign-in. Your profile data was not deleted, please try again.",
       "emailReauthMismatch": "You signed in with a different email login. Your profile data was not deleted. Sign in with the email login of this account.",
-      "emailReauthCancelled": "The sign-in was cancelled. Your profile data was not deleted."
+      "emailReauthCancelled": "The sign-in was cancelled. Your profile data was not deleted.",
+      "rowHint": "Delete all game data stored on outlasttrialsstats.com and remove the profile from the site and from your account. Your game itself is not affected, and you can still sign in.",
+      "confirmBody": "All your statistics, cosmetics, badges, invasion data, trials and shop packs will be removed for good. The profile disappears from the site and from your account and is never collected again. Your account stays."
     },
     "reauth": {
       "hint": "To confirm, sign in with your Discord account once more.",
@@ -1804,8 +1908,6 @@
       "continueWithEmail": "Continue with email"
     },
     "accountData": {
-      "sectionTitle": "Your Data",
-      "sectionDescription": "Download a copy of your data or delete your account.",
       "exportTitle": "Download your data",
       "exportDescription": "Download everything we store about your account and linked profile as an HTML page.",
       "exportButton": "Download my data",
@@ -1842,13 +1944,16 @@
           "verifications": "Verifications",
           "pendingClaims": "Pending claims",
           "claimRequests": "Claim requests",
+          "studioLooks": "Reagent Studio scenes",
+          "studioWorks": "Reagent Studio published works",
+          "studioLikes": "Reagent Studio likes",
+          "studioReports": "Reagent Studio reports",
           "auditEntries": "Activity log"
         }
       },
       "exportError": "Could not create your data export. Please try again in a minute.",
       "exportRateLimited": "You requested your data several times in a short period. Please try again in a few minutes.",
       "deleteTitle": "Delete Account",
-      "deleteHint": "Delete your Outlast Trials Stats account and disconnect your Discord login.",
       "deleteWhatItems": [
         "Your Discord ID, name, avatar and email address",
         "The Discord access tokens we stored (right away when you confirm; we also revoke them at Discord)",
@@ -1864,7 +1969,6 @@
       "profileChoiceRequired": "A game profile is now linked to your account. Choose what should happen to it.",
       "button": "Delete account",
       "confirmTitle": "Delete your account?",
-      "confirmWarning": "When you confirm, you are signed out and the Discord access tokens we stored are deleted and revoked right away. After a 7-day grace period, your account and personal data will be deleted for good. Signing in again within these 7 days cancels the deletion; after that it cannot be undone.",
       "understand": "I understand that my account will be deleted for good after 7 days.",
       "scheduled": "Your account is scheduled for deletion. Sign in again within 7 days to cancel it.",
       "deletionCancelled": "Welcome back! The deletion of your account has been cancelled.",
@@ -1877,7 +1981,12 @@
       "deleteEmailLoginItem": "Your email login with email address, password, passkeys and two-factor settings",
       "emailReauthFailed": "We could not confirm your sign-in. Your account was not deleted, please try again.",
       "emailReauthMismatch": "You signed in with a different email login. Your account was not deleted. Sign in with the email login of this account.",
-      "emailReauthCancelled": "The sign-in was cancelled. Your account was not deleted."
+      "emailReauthCancelled": "The sign-in was cancelled. Your account was not deleted.",
+      "deleteRowHint": "Delete your Outlast Trials Stats account together with its sign-in methods.",
+      "confirmBody": "When you confirm, you are signed out right away. After a 7-day grace period, your account and personal data will be deleted for good. Signing in again within these 7 days cancels the deletion; after that it cannot be undone.",
+      "exportHint": "A copy of your account and linked profile data, as an HTML page.",
+      "deleteHint": "Deleted for good after 7 days. Signing in again before then cancels it.",
+      "deleteSentence": "If you delete your account, it is gone for good after 7 days unless you sign in again before then."
     },
     "accountSection": {
       "title": "Account & Data",
@@ -1889,11 +1998,10 @@
       "discord": "Discord",
       "email": "Email and passkey",
       "emailHint": "Sign in with your email address and a password or a passkey, without Discord.",
-      "emailLinked": "Connected. Password, passkeys and two-factor authentication are managed on our sign-in page.",
+      "emailLinked": "Connected. Manage your password, passkeys and two-factor authentication below.",
       "notLinked": "Not connected",
       "connect": "Connect",
       "remove": "Remove",
-      "manage": "Manage password, 2FA & passkeys",
       "signedIn": "You are signed in with this account.",
       "removed": "The sign-in method was removed.",
       "cancelled": "The sign-in was cancelled. Nothing was changed.",
@@ -1903,15 +2011,86 @@
       "removeDiscordText": "You can no longer sign in with Discord, and profiles can no longer be linked through your Discord connections. You can connect Discord again at any time.",
       "removeEmailTitle": "Remove email sign-in?",
       "removeEmailText": "Your email login is deleted together with its password, passkeys and two-factor settings. You can no longer sign in with it.",
+      "emailLogin": {
+        "title": "Email login",
+        "description": "Each change opens our sign-in page. Confirm it there with your password or a passkey, then you come right back here. Only a new email address takes one more step.",
+        "loading": "Loading your email login",
+        "loadFailed": "Your email login could not be loaded",
+        "retry": "Try again",
+        "address": "Email address",
+        "addressHint": "{email} · A new address only applies once you open the link we send to it.",
+        "addressUnverified": "{email} · not confirmed yet",
+        "change": "Change",
+        "password": "Password",
+        "passwordChanged": "Last changed on {date}",
+        "passwordSet": "Set",
+        "noPassword": "No password set. You sign in with a passkey.",
+        "setPassword": "Set password",
+        "securityTitle": "Passkeys and two-factor authentication",
+        "passkeys": "Passkeys",
+        "passkeysHint": "Sign in with your fingerprint, your face or your device PIN.",
+        "noPasskeys": "No passkey yet. With one you sign in with your fingerprint, your face or your device PIN instead of a password.",
+        "addPasskey": "Add passkey",
+        "passkeyFallback": "Passkey",
+        "added": "Added on {date}",
+        "onlySignIn": "Your only way to sign in. Add a password or another passkey before you remove it.",
+        "authenticator": "Authenticator app",
+        "authenticatorHint": "Not set up. After your password, you also enter a code from an app like Google Authenticator.",
+        "authenticatorActive": "Two-factor authentication is on.",
+        "setUp": "Set up",
+        "fallback": {
+          "OTP": "Authenticator app",
+          "SECURITY_KEY": "Security key"
+        },
+        "recoveryCodes": "Recovery codes",
+        "recoveryCodesHint": "One-time codes for when you can't use your authenticator app.",
+        "recoveryCodesNeedApp": "Available once you have set up an authenticator app.",
+        "recoveryCodesOnly": "Without an authenticator app, you need one of these codes every time you sign in with your password. Set up the app or remove the codes.",
+        "recoveryCodesCreated": "Created on {date}",
+        "recoveryCodesActive": "Set up",
+        "generate": "Create",
+        "regenerate": "Create new codes",
+        "cancelled": "The change was cancelled. Nothing was changed.",
+        "failed": "The change could not be confirmed. Please try again.",
+        "unchanged": "Nothing was changed.",
+        "actionFailed": "The change could not be saved. Please try again.",
+        "done": {
+          "UPDATE_PASSWORD": "Your password was saved.",
+          "ADD_PASSKEY": "Your passkey was added.",
+          "CONFIGURE_TOTP": "Your authenticator app is set up.",
+          "RECOVERY_CODES": "Your new recovery codes are active. Keep them somewhere safe.",
+          "UPDATE_EMAIL": "Your email address stays the same. To change it, enter a new address there and open the link we send to it.",
+          "DELETE_CREDENTIAL": "It was removed from your email login."
+        }
+      },
       "errors": {
         "INVALID_REDIRECT_URI": "Something went wrong. Please try again.",
         "AUTH_FAILED": "The sign-in could not be confirmed. Please try again.",
         "LOGIN_NOT_FRESH": "For your security, please sign in again first. Then connect the new sign-in method within 10 minutes.",
         "IDENTITY_ALREADY_LINKED": "This sign-in already belongs to another Outlast Trials Stats account. Accounts can't be merged: sign in with it and remove it there or delete that account, or use a different sign-in.",
+        "EMAIL_LOGIN_DISCARDED": "Someone had already started a sign-in with this email address. For your security we removed it. Please create your email login again.",
         "LAST_LOGIN_METHOD": "You can't remove your only sign-in method.",
         "IDP_UNAVAILABLE": "Our sign-in service is unavailable right now. Please try again later.",
+        "IDP_NOT_LINKED": "No email login is connected to this account.",
+        "CREDENTIAL_NOT_FOUND": "This entry no longer exists. Reload the page and try again.",
+        "INVALID_ACCOUNT_ACTION": "Something went wrong. Please try again.",
+        "IDENTITY_MISMATCH": "You signed in with a different email login than the one connected to this account. Please use the connected one.",
         "generic": "Something went wrong. Please try again."
-      }
+      },
+      "keepOne": "At least one method has to stay connected."
+    },
+    "profileVisibility": {
+      "title": "Profile visibility",
+      "hint": "A hidden profile does not appear in search or on leaderboards, and other players cannot open it."
+    },
+    "unsaved": {
+      "title": "Discard unsaved changes?",
+      "text": "You have not saved your changes to About me or Social links. If you continue, they are lost.",
+      "discard": "Discard changes"
+    },
+    "recordProgress": {
+      "title": "Record progress",
+      "hint": "Saves how your stats change over time. Turning it off keeps what was already saved."
     }
   },
   "profileDeletionRequest": {
@@ -1934,8 +2113,8 @@
       },
       "verified": {
         "title": "Delete your profile in your settings",
-        "desc": "Your profile is linked, so you can delete it yourself. In Settings → Account, choose Delete all profile data.",
-        "button": "Open account settings"
+        "desc": "Your profile is linked, so you can delete it yourself. Open your settings and choose Delete all profile data.",
+        "button": "Open settings"
       },
       "signedOutAny": {
         "title": "Delete it yourself",
@@ -2009,53 +2188,16 @@
   },
   "contribute": {
     "title": "TOTStatsMonitor",
-    "hero": {
-      "eyebrow": "Desktop app for Windows"
-    },
     "flow": {
-      "eyebrow": "Community",
       "meet": "You meet other players in a match",
       "send": "Their profile IDs are sent to us",
       "track": "New players show up on the site",
       "total": "Profiles tracked so far"
     },
-    "banner": {
-      "desc": "Puts the trial you are currently in on your Discord profile, and helps us find new players while you play"
-    },
     "howTo": {
-      "title": "Get Started",
-      "step1Title": "Download and run it",
-      "step1Desc": "The app installs itself and starts with Windows. You can untick that in the tray menu at any time.",
-      "step2Title": "Play the game",
-      "step2Desc": "It sits in the system tray and reads the log file the game already writes. It does not touch the game, its memory or its files, and it needs no launch options.",
-      "step3Title": "Earn your badge",
-      "step3Desc": "Every contributor automatically receives an exclusive Contributor badge on their profile.",
       "download": "Download for Windows",
       "viewSource": "View on GitHub",
       "smartScreenNote": "The executable is not signed, so Windows SmartScreen warns you the first time. Click \"More info\", then \"Run anyway\"."
-    },
-    "features": {
-      "presence": {
-        "title": "Discord Rich Presence",
-        "newTag": "New",
-        "desc": "Your Discord profile shows the trial you are currently in, read straight from the game log.",
-        "statusTitle": "Live trial status",
-        "statusDesc": "Which trial, where it takes place, which difficulty, how full the party is and how long you have been in there.",
-        "artworkTitle": "Artwork and stats link",
-        "artworkDesc": "The trial artwork comes along with it, plus a button that links straight to your stats page."
-      },
-      "data": {
-        "title": "Contribute player data",
-        "desc": "The site can only track players it already knows about. This is how new ones get found.",
-        "discoverTitle": "Discover new players",
-        "discoverDesc": "While you are in a match, the app picks up the profile IDs of the players you meet and sends them to outlasttrialsstats.com.",
-        "privacyTitle": "Only profile IDs",
-        "privacyDesc": "Just the IDs, theirs and yours as the contributor. No names, no chat, nothing about your own performance."
-      }
-    },
-    "reward": {
-      "title": "Contributor Reward",
-      "desc": "Every contribution helps the community grow. Active contributors are recognized with an exclusive profile badge."
     },
     "personal": {
       "title": "Your Contributions",
@@ -2064,22 +2206,35 @@
     },
     "leaderboard": {
       "title": "Top Contributors",
-      "totalProfiles": "{count} total tracked profiles",
       "profiles": "Profiles",
       "errorTitle": "Failed to Load",
       "errorMessage": "Could not load the top contributors. Please try again."
+    },
+    "intro": "A Windows app that shows your current trial on your Discord profile and tells us the profile IDs of the players you meet.",
+    "presence": {
+      "title": "Your trial on Discord",
+      "body": "Your Discord profile shows which trial you are in, the map, the difficulty, how full the party is and how long you have been playing. The app reads this from the game log.",
+      "link": "The trial artwork is shown next to it, and a button leads to your stats page."
+    },
+    "discovery": {
+      "title": "How new players get found",
+      "body": "The site can only track players it already knows about. While you are in a match, the app sends us the profile IDs of the players you meet.",
+      "privacy": "Your own profile ID is sent along as the contributor. No names, no chat and nothing about how you played."
+    },
+    "setup": {
+      "title": "Setup",
+      "install": "Download the app and run it. It installs itself and starts with Windows. You can turn that off in the tray menu.",
+      "play": "Play as usual. The app sits in the system tray and reads the log file the game already writes. It does not touch the game, its memory or its files, and it needs no launch options."
+    },
+    "badge": {
+      "title": "The Contributor badge",
+      "body": "Everyone who contributes gets this badge on their profile."
     }
   },
   "discordBot": {
     "title": "Futterman's Radio",
-    "hero": {
-      "eyebrow": "Discord Bot",
-      "rolesEyebrow": "Roles",
-      "leaderboardEyebrow": "Rankings"
-    },
     "commands": {
       "title": "Commands",
-      "subtitle": "A few slash commands are all it takes to get going.",
       "admin": "Admins only",
       "setupStart": "Walks you through the basic role setup for your server.",
       "syncProfile": "Updates your own roles to match your latest stats.",
@@ -2087,40 +2242,29 @@
       "setupLeaderboard": "Posts a leaderboard in a channel that refreshes every hour."
     },
     "invite": {
-      "desc": "A Discord bot that automatically assigns roles, syncs nicknames, and displays leaderboards based on player stats from The Outlast Trials.",
       "addBot": "Add to Server",
       "viewSource": "View on GitHub"
     },
-    "features": {
-      "roles": {
-        "title": "Role Assignment",
-        "desc": "The bot automatically assigns Discord roles to your server members based on their Outlast Trials stats. Players get roles matching their prestige, level, rig, invasion ranking, and more — updated in real-time when they sync or join the server.",
-        "categoriesTitle": "Supported Categories",
-        "autoTitle": "Automatic on join",
-        "autoDesc": "Verified members receive their roles automatically when they join your server.",
-        "syncTitle": "Sync on demand",
-        "syncDesc": "Players can update their roles anytime, or admins can sync all members at once.",
-        "customTitle": "Fully customizable",
-        "customDesc": "Map your own roles to categories, or let the bot create them for you. Customize bot messages with your own translations."
-      },
-      "leaderboard": {
-        "title": "Leaderboard",
-        "desc": "Display live stat leaderboards directly in your Discord channels. Set up a permanent leaderboard that updates automatically every hour, or let players check rankings on demand with a slash command.",
-        "autoTitle": "Auto-updating channels",
-        "autoDesc": "Pin a leaderboard to any channel — it refreshes hourly with the latest data.",
-        "onDemandTitle": "On-demand rankings",
-        "onDemandDesc": "Players can check any leaderboard category with a slash command, with pagination support."
-      },
-      "nameSync": {
-        "autoTitle": "Name sync",
-        "autoDesc": "Automatically synchronize your Outlast Trials profile name with your Discord nickname."
-      }
-    },
     "selfHost": {
-      "title": "Self-Hosting & Open Source",
-      "desc": "The bot is fully open-source and can be self-hosted with Docker and PostgreSQL. Check the GitHub repository for setup instructions.",
-      "openSource": "Open Source",
       "viewDocs": "View documentation"
+    },
+    "intro": "A Discord bot that gives your members roles and nicknames from their Outlast Trials profile and posts leaderboards in your channels.",
+    "roles": {
+      "title": "Roles and nicknames",
+      "body": "When a verified member joins your server, the bot gives them the roles that match their profile. It also sets their nickname to their profile name in the game.",
+      "sync": "Members update their own roles with {command}. Admins can sync the whole server at once.",
+      "setup": "You choose which of your roles stands for which category, or let the bot create them. You can also replace its messages with your own translations.",
+      "categories": "Supported categories"
+    },
+    "board": {
+      "title": "Leaderboards in your channels",
+      "body": "Post a leaderboard in any channel and the bot refreshes it every hour.",
+      "command": "With {command}, members look up any stat category themselves and page through the ranks.",
+      "updated": "Updates every hour"
+    },
+    "hosting": {
+      "title": "Host it yourself",
+      "body": "The bot is open source. It runs with Docker and stores its data in PostgreSQL. The setup is described on GitHub."
     }
   },
   "common": {
@@ -2551,7 +2695,7 @@
       },
       "RUN_SUBMISSION_APPROVED": {
         "title": "Run approved",
-        "body": "Your submitted run on {map} ({difficulty}) now counts on the speedrun leaderboard."
+        "body": "Your run on {map} ({difficulty}) now counts on the speedrun leaderboard."
       },
       "RUN_SUBMISSION_REJECTED": {
         "title": "Run submission rejected",
@@ -2572,6 +2716,10 @@
       "REQUEST_MESSAGE_FROM_STAFF": {
         "title": "New message from staff",
         "body": "Staff wrote to you about one of your requests. Open it to reply."
+      },
+      "STUDIO_WORK_REMOVED": {
+        "title": "Work taken down",
+        "body": "Our team removed “{title}” from the Reagent Studio gallery. Contact us if you think this is a mistake."
       }
     }
   },
@@ -2657,7 +2805,10 @@
       "submit": "Submit run",
       "next": "Continue",
       "back": "Back",
-      "privacyNote": "Only staff see your proof. We keep it for good so the leaderboard stays verifiable."
+      "privacyNote": "Only staff see your proof. We keep it for good so the leaderboard stays verifiable.",
+      "timeTooLong": "That is over {max} hours. Check the time.",
+      "proofIntro": "Add a video link, screenshots or both.",
+      "pickMapFirst": "Pick a map first"
     },
     "success": {
       "title": "Run submitted",
@@ -2702,13 +2853,13 @@
       "profilePlaceholder": "Search for your profile",
       "changeProfile": "Change",
       "profileRequired": "Pick the profile you want to link.",
-      "proofLabel": "Proof",
       "proofHint": "Screenshots of your in-game profile showing your name and friend code. A screenshot of your platform profile helps too.",
       "proofRequired": "Add at least one screenshot.",
       "messageLabel": "Message (optional)",
       "messageHint": "Anything that helps, e.g. why linking doesn't work automatically.",
       "privacyNote": "Only admins see your proof. We keep the request and the screenshots as proof of the link; they are deleted if the profile data is deleted.",
-      "submit": "Send claim request"
+      "submit": "Send claim request",
+      "introShort": "An admin checks your proof and links the profile to your account."
     },
     "blocked": {
       "title": "You can't claim another profile",
@@ -2748,12 +2899,12 @@
     },
     "sections": {
       "new": "New request",
-      "mine": "Your requests"
+      "mine": "Your requests",
+      "handled": "Handled"
     },
     "empty": "You haven't sent any requests yet.",
     "signInHint": "Sign in to see your run submissions and claim requests here.",
     "signIn": "Sign in",
-    "loadError": "Your requests couldn't be loaded. Please try again later.",
     "types": {
       "run": "Run",
       "claim": "Claim",
@@ -2772,7 +2923,9 @@
       "title": "Delete {name}",
       "titleUnknown": "Profile deletion",
       "sentOn": "Sent on {date}",
-      "forget": "Remove from this list"
+      "forget": "Remove from this list",
+      "forgotten": "Removed from this list.",
+      "undo": "Undo"
     },
     "states": {
       "PENDING": "In review",
@@ -2795,7 +2948,8 @@
       "titles": {
         "run": "Run Submission",
         "claim": "Claim Request",
-        "deletion": "Deletion Request"
+        "deletion": "Deletion Request",
+        "report": "Reported Work"
       },
       "played": "Played",
       "team": "Team",
@@ -2811,7 +2965,8 @@
         "PENDING": "Staff is checking that the profile is yours. This can take a few days.",
         "APPROVED": "The profile is linked to your account.",
         "REJECTED": "The profile was not linked. If you think this is wrong, send a new request with better proof."
-      }
+      },
+      "awaitingReply": "Staff has written to you. Answer below so your request can continue."
     },
     "awaiting": {
       "REQUESTER": "Waiting for your reply",
@@ -2836,7 +2991,12 @@
       "attachClose": "Close",
       "attachImage": "Image {n}",
       "attachShow": "Show image {n}"
-    }
+    },
+    "errorTitle": "Loading failed",
+    "loadErrorPartial": "Some of your requests couldn't be loaded.",
+    "showAll": "Show all ({count})",
+    "staffImage": "Staff sent an image",
+    "emptyHere": "No requests to show here. Deletion requests only show up in the browser you sent them from."
   },
   "evaluation": {
     "title": "Murkoff Evaluation",
@@ -3021,25 +3181,28 @@
         "back": "Reporting",
         "caseFile": "Case file {number}",
         "index": "Case files",
-        "jumpTo": "Jump to case file",
-        "fieldSample": "Field sample"
+        "jumpTo": "Jump to case file"
       },
       "chapters": {
         "cover": {
           "label": "Cover",
           "summary": "The Program, reviewed from its first intake to the day this file was sealed."
         },
+        "activity": {
+          "label": "Roll call",
+          "summary": "Who still reports to the facility, counted by the last time each subject was online."
+        },
         "foreword": {
           "label": "Memorandum",
-          "summary": "A note from the Overseer on what this file contains, where the figures come from and what was left out."
+          "summary": "A note from the Overseer on what this file contains and where the figures come from."
         },
         "chronology": {
           "label": "Chronicle",
-          "summary": "Every season, every event and every new subject, entered into the record in the order Murkoff received them."
+          "summary": "Every new subject, entered into the record in the month Murkoff first laid eyes on them."
         },
         "intake": {
           "label": "Intake",
-          "summary": "A census of the subjects on file: which platform they report from, how they came to our attention and how long they have served."
+          "summary": "A census of the subjects on file: which platform they report from, and who has been here since the very first intake."
         },
         "output": {
           "label": "Output",
@@ -3055,7 +3218,7 @@
         },
         "records": {
           "label": "Records",
-          "summary": "The subjects who pushed furthest, entered into evidence by name, and the fastest runs the Program has on file."
+          "summary": "The subjects who pushed furthest, entered into evidence by name."
         },
         "escalation": {
           "label": "Escalation & Invasion",
@@ -3071,7 +3234,7 @@
         },
         "fieldSample": {
           "label": "Field Sample",
-          "summary": "A partial, non-random field sample of recent runs: when subjects report for duty, in what numbers, and which trials send them home in pieces."
+          "summary": "A partial, non-random field sample of recent runs: when subjects report for duty, in what numbers, and under which variators."
         },
         "evaluation": {
           "label": "Murkoff Evaluation",
@@ -3083,18 +3246,35 @@
         },
         "closing": {
           "label": "End of Review",
-          "summary": "The review is complete. The file is sealed and returned to the archive until next year."
+          "summary": "The review is complete. The file returns to the archive until next year."
         }
       },
       "you": {
         "title": "Your file",
         "you": "You",
-        "top": "Top {share}",
-        "median": "Median",
         "community": "Community",
-        "profile": "Subject",
         "pickProfile": "Choose profile",
-        "todayVsCommunity": "Your value today vs. the community on {date}"
+        "redacted": "Your own file waits, still redacted, at Case File {number}.",
+        "open": "Go to your file",
+        "rank": "#{rank} today",
+        "unranked": "Not ranked",
+        "milestones": {
+          "typical": "Typical player",
+          "top10": "Top 10%",
+          "top1": "Top 1%"
+        },
+        "standing": {
+          "typical": "the same as the typical player",
+          "behind": "behind the typical player",
+          "more": {
+            "all": "more than {share} of all players",
+            "active": "more than {share} of active players"
+          }
+        },
+        "todayVs": {
+          "all": "Your value today vs. the community on {date}",
+          "active": "Your value today vs. active players on {date}"
+        }
       },
       "states": {
         "guest": {
@@ -3154,15 +3334,15 @@
         "states": {
           "title": "Hours in altered states",
           "hours": "{value} h",
-          "note": "States overlap: a subject can crouch in night vision while the psychosis sets in, so these hours do not add up."
+          "note": "States overlap: a subject can crouch in night vision while the psychosis sets in, so these hours do not add up.",
+          "years": "{years} years without a break"
         },
         "recreation": {
           "title": "Recreation hall",
           "text": "Supervised leisure between trials, as logged by the lobby terminals.",
           "wins": "wins",
-          "losses": "losses",
-          "winRate": "{rate} recorded win rate",
-          "chessNote": "Chess losses are not recorded."
+          "topRating": "highest rating",
+          "losses": "{count} losses, {share} won"
         },
         "oddities": {
           "title": "Margin notes",
@@ -3174,45 +3354,15 @@
           "crouch": "{crouched} h spent crouching, {sliding} h spent sliding.",
           "revives": "Revives with a death on record: {withDeath}. Without one: {withoutDeath}."
         },
-        "actions": {
-          "revivedWithDeath": "revives with a death",
-          "revivedWithoutDeath": "revives without a death",
-          "revivedOrHelpFriend": "reviving or helping teammates",
-          "performCoopMoves": "co-op moves",
-          "helpTeammatesByKickingEnemies": "kicking enemies off teammates",
-          "headshotsEnemie": "headshots",
-          "hitEnemiesByThrowable": "hitting enemies with throwables",
-          "distractEnemiesByThrowable": "distracting enemies with throwables",
-          "hideInSpot": "hiding",
-          "disarmDoorTrap": "disarming door traps",
-          "breakLockedDoors": "breaking locked doors",
-          "knockedDown": "being knocked down",
-          "lostHealthPoints": "health loss",
-          "useAdrenaline": "adrenaline use",
-          "useBatteryBooster": "battery booster use",
-          "useLargeBattery": "large battery use",
-          "useSmallBattery": "small battery use",
-          "useLargeMedicine": "large medicine use",
-          "useSmallMedicine": "small medicine use",
-          "useAntidote": "antidote use",
-          "useRig": "rig use",
-          "useRigRecharges": "rig recharges"
-        },
-        "archetype": {
-          "title": "Behavioural profile",
-          "legend": "Murkoff files every subject under one of five profiles, scored from their habits per trial.",
-          "scores": "Profile scores"
-        },
         "you": {
           "notEnoughHours": "Rates need at least {min} h on file. This subject has {hours} h so far.",
-          "noteTitle": "Clinical note",
-          "allRates": "All other rates ({count})",
-          "notes": {
-            "more": "Subject shows {factor}× the median rate of {action}.",
-            "less": "Subject shows only {share} of the median rate of {action}.",
-            "never": "No instance of {action} on record for this subject.",
-            "typical": "No marked deviation. Subject stays close to the median on every rate."
-          }
+          "allRates": "Compare all {count} rates",
+          "archetype": "Your classification",
+          "archetypeNote": "Based on your habits per Trial",
+          "perHour": "{value} per hour",
+          "factor": "{factor}× the typical player",
+          "share": "{share} of the typical rate",
+          "typical": "Typical player: {value} per hour"
         }
       },
       "wardrobe": {
@@ -3232,8 +3382,9 @@
         "equipped": {
           "title": "Most worn",
           "type": "Slot",
-          "count": "{count} wearing",
-          "empty": "No item in this slot is worn by ten or more subjects."
+          "count": "{count} · {share}",
+          "empty": "No item in this slot is worn by ten or more subjects.",
+          "text": "What subjects have equipped right now, with the share of subjects."
         },
         "rarest": {
           "title": "Rarest specimens",
@@ -3243,7 +3394,10 @@
         "board": {
           "title": "Rig and amp selection",
           "current": "Current selection",
-          "q1": "Q1 report, {date}",
+          "q1": {
+            "all": "Q1 report, {date}",
+            "active": "Q1 report, {date}, all subjects"
+          },
           "rigs": "Rigs",
           "amps": "Amps",
           "then": "Q1: {share}",
@@ -3257,7 +3411,10 @@
         },
         "treasury": {
           "title": "Treasury",
-          "text": "Currency currently held by subjects who do not hide it, against the Q1 totals.",
+          "text": {
+            "all": "Currency currently held by subjects who do not hide it, against the Q1 totals.",
+            "active": "Currency currently held by active subjects who do not hide it."
+          },
           "murkoffCoins": "Murkoff Coins",
           "stamps": "Stamps",
           "vouchers": "Vouchers",
@@ -3267,12 +3424,10 @@
         },
         "you": {
           "owned": "Items owned",
-          "rarest": "Your rarest items",
-          "rarestEmpty": "None of your items is on the rarity list yet.",
+          "rarest": "Your rarest item",
           "share": "{share} own it",
           "rig": "Your rig",
-          "rigShare": "{share} of subjects carry the same rig.",
-          "rigNone": "No reagent loadout on file."
+          "rigShare": "{share} of subjects carry the same rig."
         }
       },
       "chronology": {
@@ -3281,58 +3436,27 @@
           "trackingSince": "Records begin {date}",
           "empty": "No month reached the reporting minimum.",
           "firstSeen": "Subjects first seen",
-          "websiteUsers": "Website accounts created",
           "suppressed": "under the minimum",
           "q1Marker": "Q1 report",
           "caveatFirstSeen": "First seen is when Outlast Trials Stats first observed a profile, not when the player started. Profiles re-created after a platform migration count again.",
-          "caveatAccounts": "Website accounts that were deleted are no longer counted.",
           "caveatSmall": "Months with fewer than {min} entries are left out."
-        },
-        "you": {
-          "stamp": "Linked",
-          "linked": "You linked {name} on {date}.",
-          "era": "Linked during",
-          "onFile": "On file for",
-          "days": "{count} day | {count} days",
-          "recordsBegin": "Our records begin",
-          "note": "This is the day the profile was linked to your account on Outlast Trials Stats. When we first saw a profile is not shown per subject."
         }
       },
       "intake": {
-        "ofProfiles": "{share} of tracked subjects",
-        "empty": "No group reached the reporting minimum.",
-        "unknown": "Unknown",
-        "ledger": {
-          "profiles": "Tracked subjects",
-          "withStats": "With stats on file",
-          "afterQ1": "First seen after the Q1 report"
-        },
-        "platforms": {
-          "title": "Platform",
-          "caption": "Platform as reported by the game. Each square is one percent of the subjects shown."
-        },
         "veterans": {
           "title": "Veteran clearance",
           "closedBeta": "Closed beta",
           "earlyAccess": "Early access",
-          "caption": "Share of the subjects who show their badges and hold the account badge. Profiles that hide their badges are left out of both counts."
+          "closedBetaText": "Played in the closed beta, before the doors opened to anyone else.",
+          "earlyAccessText": "Signed up during early access, before the full release."
         },
-        "you": {
-          "title": "Intake slip",
-          "subject": "Subject",
-          "platform": "Platform",
-          "platformShare": "Shared with {share} of tracked subjects",
-          "linked": "Linked profiles",
-          "linkedCount": "{count} of {max} on your account",
-          "clearance": "Veteran clearance",
-          "noClearance": "No early clearance on record"
-        }
+        "total": "Tracked subjects",
+        "afterQ1": "New since the Q1 report of {date}",
+        "platforms": "Subjects by platform",
+        "activeTotal": "Active subjects"
       },
       "escalation": {
         "ladderTitle": "The descent",
-        "ladderNote": "Highest floor reached per subject, n = {n}",
-        "fewer": "under 10",
-        "emptyLadder": "No floor was reached by 10 or more subjects.",
         "hours": "hours spent descending",
         "completedTitle": "Completed runs per subject",
         "completedAxis": "Completed escalation runs, subjects per count",
@@ -3349,28 +3473,25 @@
         "lost": "Lost",
         "winRate": "won",
         "seasonTitle": "Season {season} standings",
-        "seasonNote": "{profiles} subjects ranked during the season",
+        "seasonNote": "{ranked} subjects with a rank, {unranked} without",
         "gradeXpMedian": "Median grade XP",
         "you": {
           "floor": "Your highest floor",
           "floorValue": "Floor {floor}",
           "noFloor": "No floor on record",
-          "floorStrip": "Highest floor",
-          "role": "Your role split",
-          "roleValue": "{reagent} Reagent, {imposter} Imposter",
           "noMatches": "No invasion matches on record",
-          "winRateStrip": "Invasion win rate",
           "fewMatches": "Fewer than 10 invasion matches on record, so there is no win-rate comparison yet.",
           "rank": "Your season {season} rank",
-          "noRank": "Not ranked"
-        }
+          "winRate": "Your Invasion win rate"
+        },
+        "ladderNote": "Share of subjects who got at least this deep, n = {n}",
+        "yourFloor": "You reached floor {floor}"
       },
       "fieldSample": {
-        "stamp": "FIELD SAMPLE · n = {profiles} profiles · {runs} runs · since {since}",
         "empty": "Too few observations for this figure.",
         "heatmapTitle": "When subjects report for duty",
-        "heatmapNote": "Runs per weekday and hour, in UTC.",
-        "heatmapTooltip": "{day} {hour}:00 UTC: {runs} runs",
+        "heatmapNote": "Runs per weekday and hour, time zone: {zone}.",
+        "heatmapTooltip": "{day} {hour}:00 ({zone}): {runs} runs",
         "fewer": "Fewer runs",
         "more": "More runs",
         "teamTitle": "Team size",
@@ -3383,11 +3504,6 @@
         "variatorRuns": "{runs} runs",
         "showAll": "Show all {count}",
         "showLess": "Show fewer",
-        "deadliestTitle": "The deadliest trials",
-        "deadliestNote": "Highest average deaths per run, at least 10 runs each.",
-        "rank": "No. {rank}",
-        "meanDeaths": "{deaths} deaths per run",
-        "runs": "{runs} runs",
         "you": {
           "team": "Your usual team size",
           "success": "Your success rate",
@@ -3395,20 +3511,18 @@
           "variator": "Your most frequent variator",
           "noVariator": "No variators on record",
           "variatorRuns": "In {count} of {total} runs",
-          "basis": "Based on your last {count} recorded runs.",
-          "exclusionNote": "Succeeded runs without a score are left out, like in the sample. Runs excluded by staff are not visible here and still count."
-        }
+          "basis": "Based on your last {count} recorded runs."
+        },
+        "zone": "Time zone",
+        "zoneLocal": "Your time"
       },
       "evaluation": {
         "provisional": "Evaluation still open, results are provisional",
         "retry": "Try again",
         "tabs": "Evaluation categories",
-        "envelope": "Your dossier is sealed",
         "ledger": {
           "votersLabel": "evaluators",
-          "shareLabel": "of site accounts",
           "duelsLabel": "duels",
-          "sentence": "{voters} filed, {share} of all site accounts, with {duels} on record.",
           "ballotsTitle": "Ballots filed per category",
           "dropOff": "Each category is counted on its own. How many evaluators stopped between categories is not recorded."
         },
@@ -3428,7 +3542,10 @@
         "board": {
           "open": "Open the file on {name}",
           "differenceHint": "Arrows count the tiers between your stamp and the community verdict.",
-          "unplaced": "{count} subject you did not stamp is left off this board. | {count} subjects you did not stamp are left off this board."
+          "unplaced": "{count} subject you did not stamp is left off this board. | {count} subjects you did not stamp are left off this board.",
+          "more": "+{count} more",
+          "expand": "Show the full board",
+          "collapse": "Show the short board"
         },
         "card": {
           "votes": "n = {count}",
@@ -3469,7 +3586,6 @@
           "noDuels": "Never drawn into a duel"
         },
         "dossier": {
-          "coverage": "Filed {filed} of {total} categories",
           "filed": "Filed {date}",
           "notFiled": "Not filed",
           "agreement": "{value}%",
@@ -3501,13 +3617,15 @@
             "text": "You filed no ballots for the {edition} evaluation.",
             "closed": "The evaluation is closed. You filed no ballots, so there is nothing to compare.",
             "action": "Open the evaluation"
-          }
+          },
+          "more": "Compare every category",
+          "filedLabel": "Categories filed",
+          "filedCount": "{filed} of {total}",
+          "take": "Your hottest take",
+          "agreementLabel": "Agreement with the community"
         }
       },
       "cover": {
-        "eyebrow": "Murkoff Psychiatric Research · Reagent Program · {file}",
-        "period": "Since release → {date}",
-        "byline": "Stats Reporting 2026 Q4, a community report by Outlast Trials Stats.",
         "openFile": "Open the file",
         "viewerLabel": "Live render of the Murkoff main menu scene"
       },
@@ -3528,108 +3646,67 @@
           "population": "This review covers {profiles} subjects, {withStats} of them with full lifetime records.",
           "lifetime": "Lifetime figures are the game's own counters for each profile, so they reach back to release even for subjects we first observed later.",
           "trackingSince": "The first subject entered our files on {date}.",
-          "queries": "The queries were run once, read-only, on {date}. They are published in the repository under {path}, so every figure can be checked.",
-          "liveTag": "Live",
-          "live": "The Murkoff Evaluation and every panel marked \"Your file\" are not part of the snapshot. They show today's data.",
           "sign": "Office of the Overseer, Murkoff Psychiatric Research"
-        },
-        "method": {
-          "title": "Methodology",
-          "tracked": "Only profiles tracked by Outlast Trials Stats are counted. Tracked subjects lean towards active and leaderboard players.",
-          "excluded": "Hidden, wiped and blocked profiles are left out everywhere. Records also follow the leaderboard exclusions. A profile that hides one section is left out of that chapter only.",
-          "refresh": "Lifetime values are as of each profile's last refresh before the review date.",
-          "firstSeen": "\"First seen\" is the day we first observed a profile, not the day the player started.",
-          "sample": "Figures marked Field sample come from a partial, non-random sample of recent trials.",
-          "privacy": "Groups under {min} subjects are suppressed. Rates only count profiles with at least {hours} hours in trials. Percentiles stop at the 1st and 99th."
         },
         "ledger": {
           "title": "The Program in four figures",
           "profiles": "Subjects on file",
           "hours": "Hours in trials",
           "completed": "Trials completed",
-          "releases": "Reagents released"
-        },
-        "you": {
-          "attached": "Your file is attached at Case File {number}.",
-          "redacted": "Your own file waits, still redacted, at Case File {number}.",
-          "open": "Go to your file"
+          "releases": "Reagents released",
+          "activeProfiles": "Active subjects"
         }
       },
       "closing": {
         "stamp": "End of review",
-        "closedOn": "File sealed",
-        "querySet": "Query set",
-        "atCommit": "at commit",
         "thanksTitle": "Acknowledgements",
         "thanksTranslators": "To the translators who carry every page of this site into their own language: thank you.",
         "thanksContributors": "To everyone who submits runs, reports bugs, shares ideas and runs the Monitor: this file exists because of you.",
         "thanksSubjects": "And to every Reagent in these pages: the Program is grateful for your continued participation.",
         "nextReview": "Next review: {year}",
-        "allReports": "All reports",
-        "backToCover": "Back to the cover"
+        "allReports": "All reports"
       },
       "output": {
-        "ledgerTitle": "Lifetime ledger",
         "totals": {
           "completedTrials": "Trials completed",
           "failedTrials": "Trials failed",
           "deaths": "Deaths",
           "reagentReleases": "Reagents released",
           "trialsInHours": "Hours inside the Trials",
-          "distanceTraveled": "Distance travelled"
-        },
-        "distanceNote": "in the game's own units",
-        "ratios": {
-          "failureRatio": "Failure ratio",
-          "failureRatioHint": "Failed Trials out of all completed and failed ones.",
-          "deathsPerCompletion": "Deaths per completion",
-          "deathsPerCompletionHint": "Deaths for every completed Trial.",
-          "noDamageShare": "Untouched runs",
-          "noDamageShareHint": "Trials finished without taking damage, out of all completed and failed ones."
+          "noDamage": "Without taking damage"
         },
         "strips": {
           "title": "Where the subjects stand",
-          "caption": "Light band p10 to p90, dark band p25 to p75, the bold tick is the median. Profiles with no values are part of the count.",
           "trialsInHours": "Hours inside the Trials",
           "completedTrials": "Trials completed",
           "reagentReleases": "Reagents released",
-          "deathsPerTrial": "Deaths per Trial",
-          "failureRatio": "Failure ratio"
+          "caption": "Half of the players are below the typical player, half are above. The other two marks show what it takes to be in the top 10% and the top 1%. Trials per death and success rate only count players with at least {hours} hours.",
+          "trialsPerDeath": "Trials per death",
+          "successRate": "Success rate"
         },
-        "you": {
-          "intro": "Your lifetime counters and your place on today's leaderboards. Your pins sit on the strips above.",
-          "rank": "#{rank} today",
-          "unranked": "Not ranked"
+        "ledger": {
+          "title": "Out of 100 Trials",
+          "caption": "{trials} finished Trials in {hours} hours, about {minutes} minutes each. The bars show what happens in every 100 of them.",
+          "perHundred": "{value} per 100 Trials"
         }
       },
       "advancement": {
-        "ring": {
-          "label": "Above prestige {prestige}",
-          "guest": "Share of the community above prestige 1. Sign in to measure from your own prestige."
-        },
-        "prestigeMean": "Mean prestige",
-        "prestigeZero": "Never prestiged",
-        "mean": "Mean {value}",
-        "empty": "No group in this file reached 10 subjects.",
-        "readoutHint": "Point at a bar, or focus the chart and use the arrow keys.",
-        "histogramHint": "{name}: use the arrow keys to read each bar",
-        "suppressed": "fewer than 10",
+        "never": "of players have never prestiged",
+        "from": "from prestige {prestige}",
+        "ladder": "The prestige ladder",
+        "yourStep": "You are here",
         "you": {
-          "prestige": "Your prestige: {prestige}",
-          "rank": "#{rank} on today's prestige leaderboard"
+          "prestige": "Your prestige",
+          "level": "Your level"
         },
-        "totalLevel": {
-          "title": "Total level",
-          "axis": "total level = prestige × 100 + level, in steps of 10",
-          "readout": "Total level {from} to {to}: {count} subjects ({share})",
-          "tailReadout": "Total level {from} and above: {count} subjects ({share})",
-          "tick": "P{prestige}",
-          "tail": "P{prestige}+"
+        "level": {
+          "title": "Level",
+          "note": "The level starts over with every prestige, so this is the climb the subjects are on right now.",
+          "label": "Current level"
         }
       },
       "subjectFile": {
         "unnamed": "Unnamed subject",
-        "none": "Nothing completed on record",
         "polaroid": {
           "withheld": "Subject withheld"
         },
@@ -3637,34 +3714,14 @@
           "approved": "Approved for continuation",
           "required": "Authorisation required"
         },
-        "id": {
-          "subject": "Subject",
-          "platform": "Platform",
-          "level": "Level",
-          "fileNo": "File no."
-        },
-        "ledger": {
-          "signature": "Signature trait",
-          "archetype": "Classification",
-          "trials": "Trials on file",
-          "record": "Closest record",
-          "invasion": "Invasion rank",
-          "evaluation": "Murkoff Evaluation"
-        },
         "signature": {
-          "detail": "Top {share} of subjects, at {value}",
           "perHour": "{stat} per hour"
-        },
-        "trials": {
-          "value": "{n} of {total} trials completed"
         },
         "record": {
           "gap": "{share} short of the record on {date}",
           "holder": "Rank {rank} on this record board",
-          "passed": "Past the record filed on {date}"
-        },
-        "invasion": {
-          "season": "Season {season}"
+          "passed": "Past the record filed on {date}",
+          "of": "of {value}"
         },
         "evaluation": {
           "filed": "Filed {n} of {total} categories",
@@ -3672,21 +3729,14 @@
           "hottest": "Hottest take: {item}, you said {mine}, the community said {community}",
           "link": "Open your evaluation dossier"
         },
-        "seals": {
-          "label": "Your seals against the community"
-        },
         "stats": {
           "trialsInHours": "Hours in trials",
           "completedTrials": "Completed trials",
           "reagentReleases": "Reagent releases",
-          "level": "Level",
           "prestigeLevel": "Prestige",
-          "badges": "Badges",
           "ownedItems": "Owned items",
           "escalationTrialsHighestTrialReached": "Highest Escalation trial",
-          "invasionMatches": "Invasion matches",
           "invasionWinRate": "Invasion win rate",
-          "revivedWithDeath": "Revived with death",
           "revivedWithoutDeath": "Revived without death",
           "revivedOrHelpFriend": "Revives and assists",
           "performCoopMoves": "Co-op moves",
@@ -3696,24 +3746,28 @@
           "distractEnemiesByThrowable": "Throwable distractions",
           "hideInSpot": "Times hidden",
           "disarmDoorTrap": "Door traps disarmed",
-          "breakLockedDoors": "Locked doors broken",
-          "knockedDown": "Times knocked down",
-          "lostHealthPoints": "Health lost",
-          "useAdrenaline": "Adrenaline used",
-          "useBatteryBooster": "Battery boosters used",
-          "useLargeBattery": "Large batteries used",
-          "useSmallBattery": "Small batteries used",
-          "useLargeMedicine": "Large medicine used",
-          "useSmallMedicine": "Small medicine used",
-          "useAntidote": "Antidotes used",
-          "useRig": "Rig uses",
-          "useRigRecharges": "Rig recharges",
-          "distanceTraveled": "Distance travelled",
           "chessWins": "Chess wins",
-          "noDamageDuringTrial": "Trials without damage",
           "deaths": "Deaths",
-          "armWrestlingWins": "Arm wrestling wins"
-        }
+          "armWrestlingWins": "Arm wrestling wins",
+          "trialsPerDeath": "Trials per death",
+          "successRate": "Success rate"
+        },
+        "id": {
+          "level": "Level {level}",
+          "prestige": "Prestige {prestige}",
+          "fileNo": "File no. {number}"
+        },
+        "sections": {
+          "classification": "Classification",
+          "comparison": "You and the typical player",
+          "strength": "Your biggest strength",
+          "record": "Your closest record",
+          "evaluation": "Murkoff Evaluation",
+          "rarest": "Your rarest item"
+        },
+        "scores": "Profile scores",
+        "typical": "Typical: {value}",
+        "minHours": "counts from {hours} h on file"
       },
       "trials": {
         "profilesWithTrials": "{count} subjects have completed at least one trial. Reach is the share of them who completed a given trial.",
@@ -3736,19 +3790,25 @@
           "slower": "Slower",
           "n": "n = {n}",
           "empty": "Fewer than 10 subjects logged a best time on this trial.",
-          "asOf": "Community best times as of {date}",
-          "mine": {
-            "title": "Your game-reported best",
-            "note": "Taken from the game's own record, which also counts runs the leaderboard leaves out, so it is not placed on the community scale."
-          }
+          "asOf": "Community best times as of {date}"
         },
         "you": {
           "onFile": "{count} of {total}",
-          "onFileLabel": "trials completed at least once",
+          "onFileLabel": "Trials completed at least once",
           "mostPlayed": "Most played",
           "completions": "{count} completion | {count} completions",
-          "posterBest": "Game-reported best {time}",
-          "hint": "Grey posters are trials you have not completed yet. Open a poster for the community's best times and your game-reported best."
+          "missing": "The grey posters are still open",
+          "communityRank": "Its place in the ranking",
+          "rankedBy": {
+            "completions": "by completions",
+            "reach": "by reach"
+          }
+        },
+        "deadliest": {
+          "title": "The deadliest trials",
+          "note": "Highest average deaths per run, recorded since {date}.",
+          "meanDeaths": "{deaths} deaths per run",
+          "runs": "{runs} runs"
         }
       },
       "records": {
@@ -3766,30 +3826,34 @@
           "escalationTrialsHighestTrialReached": "Highest Escalation trial",
           "armWrestlingWins": "Arm wrestling wins"
         },
-        "speedrunTitle": "Speedrun ledger",
-        "speedrunNote": "The fastest recorded run per trial and difficulty, from tracked runs and approved run submissions. Open a row to see the holders who are still on the live leaderboard.",
-        "speedrunEmpty": "No speedrun records in this selection.",
-        "program": "Program",
-        "difficulty": "Difficulty",
-        "allDifficulties": "All difficulties",
-        "trial": "Trial",
-        "time": "Time",
-        "holders": "Holders",
-        "holdersMore": "+{count}",
-        "holdersCount": "{count} subjects share this time",
         "withheld": "Subject withheld",
-        "showAll": "Show all {count} entries",
-        "showLess": "Show fewer entries",
-        "submissions": "{count} approved run submissions entered into evidence",
         "you": {
-          "closest": "Your closest record",
-          "gap": "{gap} short of the record, {share} of the way there.",
-          "beaten": "You have matched or passed the record from the snapshot.",
-          "ofRecord": "{share} of the record",
-          "rankToday": "#{rank} today"
+          "beaten": "You have matched or passed the record",
+          "ofRecord": "{share} of the record"
+        }
+      },
+      "audience": {
+        "label": "Subjects shown",
+        "all": "All",
+        "active": "Active",
+        "hint": "Active subjects were online in the last {days} days. The choice applies to every case file that depends on it.",
+        "error": "The figures for active subjects could not be loaded.",
+        "scope": {
+          "active": "Active subjects only",
+          "all": "All subjects, active or not"
+        }
+      },
+      "activity": {
+        "headline": "of all subjects were online in the last {days} days",
+        "rows": {
+          "days30": "Last month",
+          "days90": "Last 3 months",
+          "days180": "Last 6 months",
+          "days365": "Last 12 months",
+          "days730": "Last 24 months",
+          "older": "More than 24 months ago"
         },
-        "showHolders": "Show {count} holder | Show {count} holders",
-        "holdersFailed": "Could not load, try again"
+        "note": "Each period includes the shorter ones. Counted back from {date}: 30, 90, 180, 365 and 730 days."
       }
     }
   }

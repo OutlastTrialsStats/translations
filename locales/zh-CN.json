@@ -2,6 +2,7 @@
   "stats": {
     "COMPLETED_TRIALS": "完成的试验",
     "DEATHS": "死亡次数",
+    "TRIALS_PER_DEATH": null,
     "PRESTIGE": "声望",
     "REAGENTS_RELEASED": "放出的试剂",
     "FAILED_TRIALS": "失败的试验",
@@ -116,7 +117,9 @@
       "discordBot": "Discord 机器人",
       "compare": "比较",
       "maps": "交互式地图",
-      "skinStudio": "试剂工作室"
+      "skinStudio": "试剂工作室",
+      "claimRequest": "认领请求",
+      "deletionForm": "删除申请表"
     },
     "items": {
       "what-is-totstats": {
@@ -139,7 +142,7 @@
         "a": [
           "不。本站是一个非商业性的社区项目。无需账号即可浏览个人资料、排行榜和徽章。只有当你想要关联和管理自己的个人资料时，才需要使用 Discord 登录。"
         ],
-        "keywords": "价格 资金 账户 必填 price paid money account required jiage zijin zhanghu bitian"
+        "keywords": "价格 资金 账户 必填 price paid money account required jiage zijin zhanghu bitian 免费 free"
       },
       "data-source": {
         "q": "数据来自哪里？",
@@ -152,17 +155,17 @@
       "languages": {
         "q": "网站有我的语言版本吗？",
         "a": [
-          "网站支持 9 种语言，会根据你的浏览器自动选择。你可以随时通过页脚的语言选择器切换。",
+          "网站支持 {languages} 种语言，会根据你的浏览器自动选择。你可以随时通过页脚的语言选择器切换。",
           "翻译由社区完成。如果你的语言缺失，或发现译文有误，可以在 {github} 上帮忙改进。"
         ],
-        "keywords": "翻译 语言 德语 法语 西班牙语 俄语 波兰语 意大利语 中文 阿拉伯语 translation translate language german french spanish russian polish italian chinese arabic fanyi yuyan zhongwen"
+        "keywords": "翻译 语言 德语 法语 西班牙语 俄语 波兰语 意大利语 中文 阿拉伯语 translation translate language german french spanish russian polish italian chinese arabic fanyi yuyan zhongwen 土耳其语 turkish"
       },
       "report-bug": {
         "q": "在哪里可以报告 Bug 或提出功能建议？",
         "a": [
           "加入我们的 {discord}，并在支持或反馈频道中发布。附上截图以及受影响个人主页或页面的链接，对我们帮助很大。"
         ],
-        "keywords": "缺陷 错误 故障 想法 建议 反馈 联系 bug error broken idea suggestion feedback contact cuowu fankui jianyi lianxi"
+        "keywords": "缺陷 错误 故障 想法 建议 反馈 联系 bug error broken idea suggestion feedback contact cuowu fankui jianyi lianxi 支持 帮助 support help"
       },
       "add-account": {
         "q": "如何让我的账户被追踪？",
@@ -216,7 +219,7 @@
           "大多数情况下，更新只是还没有发生：统计数据只会在你重新登录并且你的个人资料经过队列处理后才会刷新。你也可以在个人资料中请求更新。",
           "部分数值，尤其是来自大厅游戏的数值，游戏服务根本不提供，所以我们无法显示。如果某个数字一直明显有误，请在我们的 {discord} 上告知我们。"
         ],
-        "keywords": "错误 旧 过时 不正确 缺失 统计 大厅 wrong old outdated incorrect missing stats lobby cuowu jiu guoshi buzhengque queshi tongji dating"
+        "keywords": "错误 旧 过时 不正确 缺失 统计 大厅 wrong old outdated incorrect missing stats lobby cuowu jiu guoshi buzhengque queshi tongji dating 个人资料 没有更新 profile not updating not updated stuck meiyou gengxin"
       },
       "inactive-label": {
         "q": "个人资料上的“不活跃”标签是什么意思？",
@@ -237,21 +240,22 @@
         "q": "如何将我的游戏档案关联到我的账户？",
         "a": [
           "绑定即可证明该个人资料归你所有。之后你可以将其隐藏、选择哪些标签页公开、挑选背景、通过我们的 Discord 机器人获取身份组，并更频繁地请求更新。",
-          "我们通过将你的 Discord 连接中的平台 ID 与游戏档案进行匹配来验证所有权，因此该连接必须是你用于游戏的账号。"
+          "如果两种方式都不行，请附上截图提交{claimRequest}，我们的团队会人工审核。"
         ],
         "steps": [
-          "在 Discord 中，打开用户设置 → 连接，然后关联你的 Steam、PlayStation 或 Xbox 账号。",
-          "打开 {linkPage} 页面并使用 Discord 登录。",
-          "选择你的游戏档案，即刻关联。"
+          "打开 {linkPage} 页面并登录。",
+          "选择“好友请求”并输入你的好友代码。此方式适用于所有平台。在游戏中接受我们机器人的好友请求，然后再将机器人从好友列表中移除。",
+          "如果你的 Steam、PlayStation 或 Xbox 账号已连接到 Discord 账号，也可以选择 Discord 连接，然后选择你的游戏档案。该账号必须是你用于游戏的账号。"
         ],
-        "keywords": "关联 领取 验证 登录 discord 连接 自己 个人 资料 link claim verify login connect own profile guanlian lingqu yanzheng denglu lianjie ziji geren ziliao"
+        "keywords": "关联 领取 验证 登录 discord 连接 自己 个人 资料 好友 请求 代码 link claim verify login connect own profile friend request code steam playstation ps4 ps5 xbox switch guanlian lingqu yanzheng denglu lianjie ziji geren ziliao haoyou"
       },
       "link-epic": {
         "q": "我在 Epic Games 上玩。我可以关联我的个人资料吗？",
         "a": [
-          "无法自动完成，因为 Discord 不提供可用于验证你账户的 Epic Games 连接。请在我们的 {discord} 上提交支持工单，我们会手动关联你的个人资料。"
+          "可以。Discord 不提供我们可以使用的 Epic Games 连接，因此请在 {linkPage} 页面选择“好友请求”并输入你的好友代码。在游戏中接受我们机器人的好友请求，然后再移除该机器人，你的个人资料就会完成关联。",
+          "如果这样不行，请附上截图提交{claimRequest}，我们的团队会人工审核。"
         ],
-        "keywords": "epic games link claim ticket 关联 领取 验证 登录 连接 自己 个人 资料 link claim verify login connect own profile guanlian lingqu yanzheng denglu lianjie ziji geren ziliao 工单 gongdan"
+        "keywords": "epic games 关联 领取 验证 好友 请求 代码 link claim verify friend request code guanlian lingqu yanzheng haoyou"
       },
       "link-not-tracked": {
         "q": "尝试关联时，我的个人资料没有列出。怎么办？",
@@ -264,15 +268,15 @@
       "link-rules": {
         "q": "我可以关联多个个人资料，或切换到另一个吗？",
         "a": [
-          "每个 Discord 账号可关联一个游戏档案，每个游戏档案只能关联一个 Discord 账号。",
-          "要切换，请在{settings}的“账户”下取消关联当前个人资料，然后关联另一个。如果其他人已经关联了你的个人资料，请通过我们的{discord}联系我们。"
+          "可以。你的账号最多可关联 {max} 个游戏档案，每个游戏档案只能关联一个账号。",
+          "在{settings}中，你可以添加或取消关联个人资料，并选择主档案。主档案用于我们的 Discord 机器人和菜单中的个人资料链接。如果其他人已经关联了你的个人资料，请提交{claimRequest}并附上归属证明。"
         ],
-        "keywords": "取消 关联 切换 更改 多个 账户 小号 unlink switch change multiple second account alt quxiao guanlian zhanghu xiaohao"
+        "keywords": "取消 关联 切换 更改 多个 账户 小号 主档案 unlink switch change multiple profiles second account alt main quxiao guanlian zhanghu xiaohao"
       },
       "customize-profile": {
         "q": "我可以自定义我的个人资料吗？",
         "a": [
-          "可以。个人资料关联后，你可以在{settings}的“外观”中选择16种个人资料背景之一，并在“隐私”中选择哪些标签页公开。",
+          "可以。个人资料关联后，你可以在{settings}的“外观”中选择20种个人资料背景之一，并在“隐私”中选择哪些标签页公开。",
           "个人资料上显示的称号是随机选取的，无法自行选择。"
         ],
         "keywords": "背景 横幅 外观 标题 自定义 background banner appearance title customize beijing hengfu waiguan biaoti zidingyi"
@@ -280,7 +284,7 @@
       "hide-profile": {
         "q": "如何隐藏我的个人资料？",
         "a": [
-          "关联你的个人资料，打开你的{settings}，然后在隐私中开启隐藏个人资料。隐藏的个人资料会从搜索和排行榜中消失，其他玩家也无法打开。你仍然可以查看自己的个人资料。",
+          "关联你的个人资料，打开你的{settings}，然后在“隐私”中将个人资料设为“隐藏”。隐藏的个人资料会从搜索和排行榜中消失，其他玩家也无法打开。你仍然可以查看自己的个人资料。",
           "你可以随时让它重新可见。"
         ],
         "keywords": "隐藏 私密 隐身 隐私 移除 搜索 排行榜 hide private invisible privacy remove search leaderboard yincang simi yinshen yinsi yichu sousuo paihangbang"
@@ -302,8 +306,8 @@
       "delete-data": {
         "q": "如何删除我的数据？",
         "a": [
-          "打开 {settings}，进入“账户”，选择“删除个人资料数据”。你需要再次使用同一个 Discord 账户登录以确认删除。删除随即会被安排，并在 7 天后执行。届时我们会移除：",
-          "在此之前，你可以在设置中取消删除。删除一旦执行，就无法撤销：你的个人资料会被隐藏，并排除在后续收集之外，直到你自行重新开启处理。你的 Discord 登录信息和资料链接会保留，因此你仍可掌控它。",
+          "打开 {settings}，选择“删除个人资料数据”。你需要再次使用同一个 Discord 账户登录以确认删除。删除随即会被安排，并在 7 天后执行。届时我们会移除：",
+          "在此之前，你可以在设置中取消删除。删除一旦执行，就无法撤销：该个人资料会从你的账户中移除，不再显示在网站上，也不会再被采集。你的 Discord 登录会保留。",
           "如果你还想删除网站账号，请参阅 {deleteAccount}。"
         ],
         "bullets": [
@@ -318,8 +322,8 @@
       "delete-account": {
         "q": "如何删除我的账户？",
         "a": [
-          "登录，打开你的 {settings}，前往“账户”，并在“危险区域”中选择“删除账户”。再次使用同一 Discord 账号登录即可确认删除。你的 Discord 访问令牌会立即删除；其他所有内容将在 7 天宽限期后处理。我们会移除：",
-          "如果关联了游戏个人资料，如何处理它由你选择；系统不会预选任何选项。“保留”会让它像任何没有账户的玩家资料一样留在网站上，并沿用你当前的可见性设置；之后若要更改这些设置，你需要重新关联该资料。“删除”还会清除其数据，并使其保持隐藏且阻止进一步收集。如果你已请求“删除个人资料数据”，“保留”会取消该请求，“删除”则会执行该请求。",
+          "登录，打开你的 {settings}，前往“账户”，并在“账号与数据”中选择“删除账户”。再次使用同一 Discord 账号登录即可确认删除。你的 Discord 访问令牌会立即删除；其他所有内容将在 7 天宽限期后处理。我们会移除：",
+          "如果关联了游戏个人资料，如何处理它由你选择；系统不会预选任何选项。“保留”会让它像任何没有账户的玩家资料一样留在网站上，并沿用你当前的可见性设置；之后若要更改这些设置，你需要重新关联该资料。“删除”还会删除其数据，将其从网站移除，并永久阻止继续采集。如果你已请求“删除个人资料数据”，“保留”会取消该请求，“删除”则会执行该请求。",
           "你会立即退出登录。7 天内再次登录即可取消删除。逾期后将无法撤销，再次使用 Discord 登录会创建一个新的空白账号。工作人员账号无法通过此方式删除，需由管理员先移除工作人员身份组。"
         ],
         "bullets": [
@@ -340,7 +344,8 @@
       "opt-out-without-account": {
         "q": "我不用 Discord。怎样才能删除我的数据？",
         "a": [
-          "请发送邮件至 {email}，或通过我们的 {discord} 提交工单，并告知涉及的是哪个个人资料。我们会将其隐藏并停止收集其数据。"
+          "请使用{deletionForm}，无需账号。选择你的个人资料，填写联系方式，并附上一张游戏内玩家卡片的截图，截图需显示你的名称和好友代码。我们的团队会核实该个人资料是否属于你，这可能需要几天时间。之后其数据会被删除，个人资料将从网站上消失，也不再被追踪。",
+          "你也可以发送邮件至 {email}。"
         ],
         "keywords": "删除 移除 账户 关闭 清除 取消 关联 delete remove erase gdpr data wipe shan chu guan tui 退出 邮件 没有 mei you youjian"
       },
@@ -451,7 +456,8 @@
         ],
         "keywords": "邮箱 电子邮件 密码 通行密钥 passkey 双重验证 2fa 不用 discord 中国 登录 注册"
       }
-    }
+    },
+    "resultCount": null
   },
   "home": {
     "hero": {
@@ -463,7 +469,8 @@
       "badges": "徽章",
       "compare": "比较",
       "map": "地图",
-      "skinStudio": "试剂工作室"
+      "skinStudio": "试剂工作室",
+      "replay": null
     },
     "featuredUsers": {
       "title": "精选试剂"
@@ -473,6 +480,18 @@
       "subtitle": "Reagents 目前最常穿的套装。",
       "equipped": "试剂",
       "viewAll": "查看全部"
+    },
+    "replay": {
+      "eyebrow": null,
+      "title": null,
+      "desc": null,
+      "features": {
+        "firstPerson": null,
+        "freecam": null,
+        "players": null,
+        "outside": null
+      },
+      "cta": null
     },
     "map": {
       "eyebrow": "试炼地图",
@@ -565,6 +584,7 @@
     "cosmeticFlagOnly": "仅",
     "cosmeticFlagHide": "隐藏",
     "subtitle": "查看你在所有试剂中的排名方式",
+    "trialsPerDeathHint": null,
     "trialsProgram": "项目",
     "trialsTrial": "试炼",
     "trialsDifficulty": "难度",
@@ -1078,6 +1098,14 @@
       "inventory": "物品",
       "history": null
     },
+    "works": {
+      "title": "工作室作品",
+      "all": "显示全部（{count}）",
+      "fewer": "收起",
+      "likes": "{count} 个赞",
+      "loadError": "无法加载更多作品。",
+      "more": "显示更多"
+    },
     "moreTabs": {
       "completedTrials": "完成的试炼",
       "joinedEvents": "已加入的活动",
@@ -1383,6 +1411,8 @@
     "searchTextShort": "搜索……",
     "noResultsFound": "未找到结果",
     "clickToTrackAccount": "点击这里追踪账户",
+    "trackAccount": "追踪账户",
+    "trackAccountHint": "尚未追踪？添加该账户后，其统计数据就会显示在这里。",
     "enterSearchTerm": "请输入搜索关键词以查找试剂",
     "searchResults": "搜索结果",
     "recentPlayers": "最近玩家",
@@ -1409,6 +1439,11 @@
     "subtitle": "The Outlast Trials 路线图",
     "noEntries": "未找到路线图条目",
     "showDetails": "显示详情",
+    "hideDetails": "隐藏详情",
+    "ends": "结束：{when}",
+    "starts": "开始：{when}",
+    "assets": "游戏素材",
+    "openImage": "打开图片：{title}",
     "status": {
       "inProgress": "进行中",
       "planned": "已计划"
@@ -1417,7 +1452,15 @@
       "official": "官方",
       "unofficial": "泄露"
     },
-    "features": "功能："
+    "features": "功能",
+    "groups": {
+      "program": "计划",
+      "tasks": "任务",
+      "catalog": "目录",
+      "news": "新闻",
+      "other": "其他",
+      "reset": "加入时重置"
+    }
   },
   "compare": {
     "title": "比较",
@@ -1512,7 +1555,6 @@
     "unclaim_confirm": "您确定要取消关联游戏资料吗？您可以稍后重新关联。",
     "unclaim_success": "资料取消关联成功！",
     "unclaim_failed": "取消关联资料失败",
-    "account": "账户",
     "claim_success_title": "档案关联成功！",
     "claim_success_description": "您的游戏档案现在已与Discord账户关联。",
     "already_linked_title": "已关联",
@@ -1526,14 +1568,12 @@
     "no_connections_claim": "Discord 未关联任何游戏平台。请在 Discord 设置中关联 Steam、PlayStation 或 Xbox，或提交截图作为证明申请人工审核。",
     "claim_not_found_hint": "你的个人资料未列出或找不到？",
     "page_title": "关联账户",
-    "page_subtitle": "将您的游戏资料与Discord账户连接",
-    "step_1_title": "将平台关联到Discord",
-    "step_1_desc": "在 Discord 设置 → {connections} 中，关联您的 Steam、PlayStation、Xbox 或 Epic 账户。",
+    "page_subtitle": "登录并关联您的游戏档案",
     "steps": {
       "discord_desc": "登录，以便我们查看你的 Discord 已关联的平台。",
       "profile_desc": "选择你的游戏档案，或通过好友代码验证。",
       "done": "完成",
-      "done_desc": "你的统计数据、徽章和设置已就绪。",
+      "done_desc": "查看你的统计数据和徽章，并自定义你的档案。",
       "login_title": "登录",
       "login_desc": "使用 Discord、邮箱地址或通行密钥登录。"
     },
@@ -1610,16 +1650,59 @@
       "login": "使用邮箱或通行密钥登录",
       "account": "邮箱账号",
       "error_getting_url": "无法获取登录链接",
-      "denied": "登录已取消"
-    },
-    "step_1_email_hint": "使用邮箱登录？那么你需要在游戏中通过好友请求来验证你的个人资料。"
+      "discord_conflict": "此邮箱地址属于一个使用 Discord 登录的账号。请使用与其关联的 Discord 账号登录。",
+      "denied": "登录已取消",
+      "signup": null
+    }
   },
   "settings": {
+    "identity": {
+      "title": "名称和头像",
+      "description": "目前只有你和我们的团队可以看到。",
+      "picture": {
+        "title": "头像",
+        "upload": "上传",
+        "change": "更换",
+        "remove": "移除",
+        "own": "你自己的头像。",
+        "discord": "你的 Discord 头像。上传自己的图片即可替换。",
+        "none": "JPEG、PNG 或 WebP。",
+        "saved": "头像已保存",
+        "removed": "头像已移除"
+      },
+      "name": {
+        "title": "名称",
+        "firstHint": "3 到 20 个英文字母、数字、点、连字符或下划线。每个名称只能使用一次。",
+        "changeHint": "你每 30 天可以更改一次名称。",
+        "changeableAt": "你可以在 {date} 再次更改名称。",
+        "saved": "名称已保存"
+      },
+      "crop": {
+        "title": "裁剪图片",
+        "hint": "拖动图片并调整缩放。",
+        "label": "图片区域，可用方向键移动",
+        "zoom": "缩放"
+      },
+      "errors": {
+        "NAME_INVALID": "请使用 3 到 20 个英文字母、数字、点、连字符或下划线，开头和结尾必须是字母或数字。",
+        "NAME_RESERVED": "此名称已被保留，请选择其他名称。",
+        "NAME_TAKEN": "此名称已被使用。",
+        "NAME_CHANGE_TOO_EARLY": "每 30 天只能更改一次名称。",
+        "IMAGE_INVALID": "无法使用此图片，请尝试其他图片。",
+        "IDENTITY_LOCKED": "我们的团队已锁定此账号的名称和头像。如有疑问，请联系我们。",
+        "type": "请选择 JPEG、PNG 或 WebP 图片。",
+        "tooLarge": "文件过大。",
+        "unreadable": "无法读取此图片。",
+        "tooManyRequests": "尝试次数过多，请等待几分钟。",
+        "generic": "操作失败，请重试。"
+      }
+    },
     "title": "设置",
     "subtitle": "管理您的个人资料和隐私设置",
     "tabs": {
       "appearance": "外观",
-      "account": "账户"
+      "account": "账户",
+      "profile": "游戏档案"
     },
     "saving": "保存中…",
     "saved": "已保存",
@@ -1638,11 +1721,11 @@
     },
     "processing": {
       "title": "数据处理",
-      "hint": "当您隐藏个人资料时可用。"
+      "hint": "当您隐藏个人资料时可用。",
+      "freezeHint": "关闭后，个人资料隐藏期间你的统计数据将被冻结。"
     },
     "accounts": {
       "title": "游戏档案",
-      "description": "这些游戏档案已关联到你的 Discord 账号。主档案用于 Discord 机器人、地图署名以及菜单中的个人资料链接。",
       "unknownName": "未知档案",
       "primaryBadge": "主档案",
       "makePrimary": "设为主档案",
@@ -1650,10 +1733,16 @@
       "primaryFailed": "无法更改主档案",
       "linkedOn": "关联于 {date}",
       "limitReached": "你已达到 {max} 个关联档案的上限。",
-      "unlinkConfirm": "确定要将 {name} 从你的 Discord 账号取消关联吗？你可以稍后重新关联。",
       "addChip": "添加",
       "actions": "档案操作",
-      "wipeScheduled": "已安排删除数据"
+      "wipeScheduled": "已安排删除数据",
+      "empty": "尚未关联游戏档案。关联一个档案即可更改其隐私和外观设置。",
+      "linkedDescription": "这些游戏档案已关联到你的账号。主档案用于 Discord 机器人、地图署名以及菜单中的个人资料链接。",
+      "unlinkText": "确定要将 {name} 从你的账号取消关联吗？你可以稍后重新关联。",
+      "addProfile": "添加档案",
+      "primaryHint": "用于 Discord 机器人、地图署名和菜单中的个人资料链接。",
+      "unlinkHint": "同时会删除已记录的进度历史。之后你可以重新关联该档案。",
+      "unlinkCancelsWipeHint": "同时会取消已安排的数据删除，并删除已记录的进度历史。"
     },
     "profileDetails": {
       "title": "他人看到的内容",
@@ -1665,7 +1754,12 @@
       "lastLogin": "上次登录",
       "lastLoginHint": "确切日期、大致时间段或留空。",
       "progressHistory": null,
-      "progressHistoryHint": null
+      "progressHistoryHint": null,
+      "hiddenHint": "你的个人资料已隐藏。将其设为可见后，这些选项才会生效。",
+      "itemCollection": "物品收藏",
+      "itemCollectionHint": "隐藏后，你也会从收藏者排行榜和拥有者名单中消失。",
+      "searchEngines": "Google 和其他搜索引擎",
+      "searchEnginesHint": "关闭后，搜索结果可能需要一段时间才会消失。TOTStats 的站内搜索仍能找到你的个人资料。"
     },
     "lastLoginToggle": {
       "exact": "精确",
@@ -1682,9 +1776,14 @@
         "title": "Discord 账号",
         "description": "你将使用此 Discord 账号登录 Outlast Trials Stats。",
         "signedIn": "已通过 Discord 登录"
-      }
+      },
+      "signIn": {
+        "discord": "你使用 Discord 登录。",
+        "email": "你使用邮箱登录。",
+        "both": "你使用 Discord 或邮箱登录。"
+      },
+      "yourData": "你的数据"
     },
-    "no_linked_profile": "未关联游戏资料。通过用户菜单关联资料以配置可见性设置。",
     "privacy": {
       "title": "隐私",
       "description": "控制谁能看到您的个人资料，以及资料是否更新。"
@@ -1703,6 +1802,10 @@
     "appearance": {
       "description": "自定义他人看到的个人资料外观。"
     },
+    "profileLayout": {
+      "title": null,
+      "hint": null
+    },
     "background": {
       "title": "个人资料背景",
       "description": "选择您的个人资料页面展示的背景图像。",
@@ -1712,7 +1815,8 @@
       "title": "夜视仪",
       "description": "您的试剂在个人资料 3D 视图中佩戴夜视仪的方式。",
       "up": "翻起",
-      "down": "罩在眼前"
+      "down": "罩在眼前",
+      "hint": "在你个人资料的 3D 视图中。"
     },
     "profileAccent": {
       "title": "主色",
@@ -1752,7 +1856,8 @@
       "description": "在你的个人资料中显示为图标。仅输入你的用户名，而不是链接。",
       "placeholder": "用户名",
       "discordPlaceholder": "Discord 用户名",
-      "invalid": "{platform} 名称无效"
+      "invalid": "{platform} 名称无效",
+      "hint": "仅输入你的用户名，而不是链接。"
     },
     "country": {
       "title": "国家",
@@ -1760,10 +1865,8 @@
       "none": "无国家"
     },
     "deleteProfile": {
-      "sectionTitle": "危险操作区",
       "title": "删除个人资料数据",
       "profileTitle": "删除 {name} 的数据",
-      "hint": "清除存储在 outlasttrialsstats.com 上的所有游戏数据。你的游戏本身不会受到影响，你的 Discord 登录信息和个人资料链接将保持不变。",
       "whatHeader": "以下内容将被删除：",
       "whatItems": [
         "试炼统计和试炼历史记录",
@@ -1777,7 +1880,6 @@
       "button": "删除所有个人资料数据",
       "confirmTitle": "删除所有个人资料数据？",
       "profileConfirmTitle": "删除 {name} 的所有数据？",
-      "confirmText": "你的所有统计数据、外观、徽章、入侵数据、试炼和商店礼包都将被永久移除。你的个人资料将被隐藏，并在你自行重新启用处理并再次将其设为可见之前，被阻止进行任何进一步收集。你的 Discord 账号和个人资料链接保持不变。",
       "gracePeriod": "您的数据将在 7 天后删除。在此之前，您可以在设置中取消删除。",
       "understand": "我了解我的个人资料数据将在 7 天后被永久删除。",
       "scheduled": "您的个人资料数据将于 {date} 删除。",
@@ -1794,7 +1896,9 @@
       "error": "删除个人资料数据失败",
       "emailReauthFailed": "无法确认你的登录。你的个人资料数据未被删除，请重试。",
       "emailReauthMismatch": "你使用了其他邮箱登录。你的个人资料数据未被删除。请使用此账号的邮箱登录。",
-      "emailReauthCancelled": "登录已取消。你的个人资料数据未被删除。"
+      "emailReauthCancelled": "登录已取消。你的个人资料数据未被删除。",
+      "rowHint": "删除存储在 outlasttrialsstats.com 上的所有游戏数据，并将该个人资料从网站和你的账号中移除。你的游戏本身不会受到影响，你仍然可以登录。",
+      "confirmBody": "你的所有统计数据、外观、徽章、入侵数据、试炼和商店礼包都将被永久移除。该个人资料会从网站和你的账号中消失，并且永远不会再被收集。你的账号会保留。"
     },
     "reauth": {
       "hint": "为确认，请再次使用您的 Discord 账号登录。",
@@ -1804,8 +1908,6 @@
       "continueWithEmail": "使用邮箱继续"
     },
     "accountData": {
-      "sectionTitle": "您的数据",
-      "sectionDescription": "下载您的数据副本或删除您的账户。",
       "exportTitle": "下载您的数据",
       "exportDescription": "以 HTML 页面形式下载我们存储的关于你账户和关联资料的所有内容。",
       "exportButton": "下载我的数据",
@@ -1842,13 +1944,16 @@
           "verifications": "验证记录",
           "pendingClaims": "待处理领取",
           "claimRequests": "认领请求",
+          "studioLooks": "Reagent Studio 场景",
+          "studioWorks": "Reagent Studio 已发布作品",
+          "studioLikes": "Reagent Studio 点赞",
+          "studioReports": "Reagent Studio 举报",
           "auditEntries": "活动日志"
         }
       },
       "exportError": "无法创建你的数据导出。请稍后一分钟再试。",
       "exportRateLimited": "您在短时间内多次请求了数据。请过几分钟再试。",
       "deleteTitle": "删除账户",
-      "deleteHint": "删除你的 Outlast Trials Stats 账户并断开 Discord 登录连接。",
       "deleteWhatItems": [
         "你的 Discord ID、名称、头像和电子邮箱地址",
         "我们存储的 Discord 访问令牌（你确认后立即存储；我们也会在 Discord 端撤销它们）",
@@ -1860,11 +1965,10 @@
       "profileKeepHint": "你的个人资料会像任何没有账号的玩家一样保留在网站上，并沿用你当前的可见性设置。你的“关于我”、国家、最喜欢的试炼和社交链接会被移除。之后若要更改设置，你需要重新关联该个人资料。",
       "profileKeepCancelsWipe": "这也会取消您待处理的所有个人资料数据删除操作。",
       "profileWipe": "同时删除我的游戏档案数据",
-      "profileWipeHint": "你的统计数据已被清除，个人资料将永久保持隐藏，并被禁止继续采集。只有用新账号重新关联该个人资料，才能解除这一限制。",
+      "profileWipeHint": "你的统计数据会被删除，个人资料将从网站上消失，并被永久禁止继续采集。",
       "profileChoiceRequired": "游戏档案现已关联至你的账户。请选择要如何处理它。",
       "button": "删除账户",
       "confirmTitle": "确定要删除你的账户吗？",
-      "confirmWarning": "确认后，你将退出登录，我们存储的 Discord 访问令牌会立即被删除并撤销。经过 7 天宽限期后，你的账号和个人数据将被永久删除。在这 7 天内再次登录可取消删除；超过此期限则无法撤销。",
       "understand": "我了解我的账户将在 7 天后被永久删除。",
       "scheduled": "你的账户已计划删除。请在 7 天内重新登录以取消。",
       "deletionCancelled": "欢迎回来！您的账号删除已取消。",
@@ -1877,7 +1981,12 @@
       "deleteEmailLoginItem": "你的邮箱登录，包括邮箱地址、密码、通行密钥和双重验证设置",
       "emailReauthFailed": "无法确认你的登录。你的账号未被删除，请重试。",
       "emailReauthMismatch": "你使用了其他邮箱登录。你的账号未被删除。请使用此账号的邮箱登录。",
-      "emailReauthCancelled": "登录已取消。你的账号未被删除。"
+      "emailReauthCancelled": "登录已取消。你的账号未被删除。",
+      "deleteRowHint": "删除你的 Outlast Trials Stats 账户及其登录方式。",
+      "confirmBody": "确认后，你将立即退出登录。经过 7 天宽限期后，你的账号和个人数据将被永久删除。在这 7 天内再次登录可取消删除；超过此期限则无法撤销。",
+      "exportHint": "你的账户和已关联档案数据的副本，以 HTML 页面形式提供。",
+      "deleteHint": "7 天后永久删除。在此之前重新登录即可取消。",
+      "deleteSentence": "如果你删除账户，它将在 7 天后永久删除，除非你在此之前重新登录。"
     },
     "accountSection": {
       "title": "账号与数据",
@@ -1893,7 +2002,6 @@
       "notLinked": "未连接",
       "connect": "连接",
       "remove": "移除",
-      "manage": "管理密码、双重验证和通行密钥",
       "signedIn": "你已登录此账号。",
       "removed": "登录方式已移除。",
       "cancelled": "登录已取消，未做任何更改。",
@@ -1903,15 +2011,86 @@
       "removeDiscordText": "你将无法再通过 Discord 登录，也无法再通过 Discord 连接绑定个人资料。你可以随时重新连接 Discord。",
       "removeEmailTitle": "移除邮箱登录？",
       "removeEmailText": "你的邮箱登录及其密码、通行密钥和双重验证设置将被删除。你将无法再使用它登录。",
+      "emailLogin": {
+        "title": null,
+        "description": null,
+        "loading": null,
+        "loadFailed": null,
+        "retry": null,
+        "address": null,
+        "addressHint": null,
+        "addressUnverified": null,
+        "change": null,
+        "password": null,
+        "passwordChanged": null,
+        "passwordSet": null,
+        "noPassword": null,
+        "setPassword": null,
+        "securityTitle": null,
+        "passkeys": null,
+        "passkeysHint": null,
+        "noPasskeys": null,
+        "addPasskey": null,
+        "passkeyFallback": null,
+        "added": null,
+        "onlySignIn": null,
+        "authenticator": null,
+        "authenticatorHint": null,
+        "authenticatorActive": null,
+        "setUp": null,
+        "fallback": {
+          "OTP": null,
+          "SECURITY_KEY": null
+        },
+        "recoveryCodes": null,
+        "recoveryCodesHint": null,
+        "recoveryCodesNeedApp": null,
+        "recoveryCodesOnly": null,
+        "recoveryCodesCreated": null,
+        "recoveryCodesActive": null,
+        "generate": null,
+        "regenerate": null,
+        "cancelled": null,
+        "failed": null,
+        "unchanged": null,
+        "actionFailed": null,
+        "done": {
+          "UPDATE_PASSWORD": null,
+          "ADD_PASSKEY": null,
+          "CONFIGURE_TOTP": null,
+          "RECOVERY_CODES": null,
+          "UPDATE_EMAIL": null,
+          "DELETE_CREDENTIAL": null
+        }
+      },
       "errors": {
         "INVALID_REDIRECT_URI": "出了点问题，请重试。",
         "AUTH_FAILED": "无法确认登录，请重试。",
         "LOGIN_NOT_FRESH": "为了你的安全，请先重新登录，然后在 10 分钟内连接新的登录方式。",
         "IDENTITY_ALREADY_LINKED": "此登录方式已属于另一个 Outlast Trials Stats 账号。账号无法合并：请用它登录并在那里移除它或删除该账号，或者使用其他登录方式。",
+        "EMAIL_LOGIN_DISCARDED": "已有人用此邮箱地址开始过登录。为了你的安全，我们已将其移除。请重新创建邮箱登录。",
         "LAST_LOGIN_METHOD": "无法移除你唯一的登录方式。",
         "IDP_UNAVAILABLE": "我们的登录服务暂时不可用，请稍后再试。",
+        "IDP_NOT_LINKED": null,
+        "CREDENTIAL_NOT_FOUND": null,
+        "INVALID_ACCOUNT_ACTION": null,
+        "IDENTITY_MISMATCH": null,
         "generic": "出了点问题，请重试。"
-      }
+      },
+      "keepOne": "至少须保留一种已连接的登录方式。"
+    },
+    "profileVisibility": {
+      "title": "个人资料可见性",
+      "hint": "隐藏的个人资料不会出现在搜索结果或排行榜中，其他玩家也无法打开它。"
+    },
+    "unsaved": {
+      "title": "放弃未保存的更改？",
+      "text": "你对“关于我”或“社交链接”所做的更改尚未保存。如果继续，这些更改将会丢失。",
+      "discard": "放弃更改"
+    },
+    "recordProgress": {
+      "title": "记录进度",
+      "hint": "保存你的统计数据随时间的变化。关闭后，已保存的内容会保留。"
     }
   },
   "profileDeletionRequest": {
@@ -1934,8 +2113,8 @@
       },
       "verified": {
         "title": "在设置中删除你的个人资料",
-        "desc": "你的个人资料已关联，你可以自行删除。在“设置”→“账户”中，选择“删除所有个人资料数据”。",
-        "button": "打开账户设置"
+        "desc": "你的个人资料已关联，你可以自行删除。打开设置，选择“删除所有个人资料数据”。",
+        "button": "打开设置"
       },
       "signedOutAny": {
         "title": "自行删除",
@@ -2008,54 +2187,17 @@
     "privacyPolicy": "隐私政策"
   },
   "contribute": {
-    "title": "贡献",
-    "hero": {
-      "eyebrow": "Windows 桌面应用"
-    },
+    "title": "TOTStatsMonitor",
     "flow": {
-      "eyebrow": "社群",
       "meet": "在比赛中遇到其他玩家",
       "send": "他们的个人资料 ID 会发送给我们",
       "track": "新玩家出现在网站上",
       "total": "目前已跟踪的配置文件"
     },
-    "banner": {
-      "desc": "在您游戏时运行我们的后台工具，即可获得独家徽章"
-    },
     "howTo": {
-      "title": "如何贡献",
-      "step1Title": "下载工具",
-      "step1Desc": "下载并运行贡献工具。它将自动安装并随Windows启动。",
-      "step2Title": "游玩游戏",
-      "step2Desc": "工具会在后台监控您的游戏日志，并将新的玩家ID发送到我们的系统。",
-      "step3Title": "获得您的徽章",
-      "step3Desc": "活跃的贡献者会在其个人资料上获得独家贡献者徽章。",
       "download": "下载",
       "viewSource": "在GitHub上查看",
       "smartScreenNote": "可执行文件未签名，所以Windows安全机制可能会在第一次运行时警告您。请您点击“更多”，然后点击“仍然运行”。"
-    },
-    "features": {
-      "presence": {
-        "title": "Discord 活动状态",
-        "newTag": "新",
-        "desc": "您的 Discord 个人资料将显示您目前正在进行的试炼，从游戏日志中直接读取。",
-        "statusTitle": "实时试炼状态",
-        "statusDesc": "哪个试炼、哪个地图、哪个难度、队伍是否满员以及你在试炼里呆了多久。",
-        "artworkTitle": "美术和状态链接",
-        "artworkDesc": "附带精美试炼美图，外加一键直达您的个人资料。"
-      },
-      "data": {
-        "title": "贡献玩家数据",
-        "desc": "网站只能跟踪已知玩家。这是我们追加新玩家的方式。",
-        "discoverTitle": "发现新玩家",
-        "discoverDesc": "当您处于局内时，应用会收集您遇到的玩家的个人资料ID并将它们发送到outlasttrialsstats.com。",
-        "privacyTitle": "仅个人资料 ID",
-        "privacyDesc": "只上传作为贡献者的你和他们的ID。没有名字，没有聊天内容，不影响表现。"
-      }
-    },
-    "reward": {
-      "title": "贡献者奖励",
-      "desc": "每一次贡献都有助于社区成长。活跃的贡献者将获得独家的个人资料徽章。"
     },
     "personal": {
       "title": "您的贡献",
@@ -2064,22 +2206,35 @@
     },
     "leaderboard": {
       "title": "顶尖贡献者",
-      "totalProfiles": "共追踪 {count} 个资料",
       "profiles": "资料",
       "errorTitle": "加载失败",
       "errorMessage": "无法加载贡献者排行榜。请再试一次。"
+    },
+    "intro": null,
+    "presence": {
+      "title": null,
+      "body": null,
+      "link": null
+    },
+    "discovery": {
+      "title": null,
+      "body": null,
+      "privacy": null
+    },
+    "setup": {
+      "title": null,
+      "install": null,
+      "play": null
+    },
+    "badge": {
+      "title": null,
+      "body": null
     }
   },
   "discordBot": {
     "title": "福特曼电台",
-    "hero": {
-      "eyebrow": "Discord 机器人",
-      "rolesEyebrow": "角色",
-      "leaderboardEyebrow": "排行榜"
-    },
     "commands": {
       "title": "命令",
-      "subtitle": "只需几个斜杠命令即可开始。",
       "admin": "仅限管理员",
       "setupStart": "引导你完成服务器的基本角色设置。",
       "syncProfile": "将你自己的角色更新至与最新属性匹配。",
@@ -2087,40 +2242,29 @@
       "setupLeaderboard": "在频道中发布排行榜，每小时刷新一次。"
     },
     "invite": {
-      "desc": "一个Discord机器人，能够根据The Outlast Trials的玩家统计数据自动分配身份组、同步昵称并显示排行榜。",
       "addBot": "添加到服务器",
       "viewSource": "在GitHub上查看"
     },
-    "features": {
-      "roles": {
-        "title": "身份组分配",
-        "desc": "机器人会根据您的服务器成员在 Outlast Trials 中的统计数据自动分配 Discord 身份组。玩家会获得与其声望、等级、装备、入侵排名等相匹配的身份组——在他们同步或加入服务器时实时更新。",
-        "categoriesTitle": "支持的类别",
-        "autoTitle": "加入时自动分配",
-        "autoDesc": "已验证的成员在加入您的服务器时会自动获得他们的身份组。",
-        "syncTitle": "按需同步",
-        "syncDesc": "玩家可以随时更新自己的身份组，管理员也可以一次性同步所有成员。",
-        "customTitle": "完全可自定义",
-        "customDesc": "将您自己的身份组映射到类别，或让机器人为您创建。使用您自己的翻译自定义机器人消息。"
-      },
-      "leaderboard": {
-        "title": "排行榜",
-        "desc": "直接在您的 Discord 频道中显示实时统计排行榜。设置一个每小时自动更新的永久排行榜，或让玩家通过斜杠命令按需查看排名。",
-        "autoTitle": "自动更新频道",
-        "autoDesc": "将排行榜固定到任意频道——每小时刷新最新数据。",
-        "onDemandTitle": "按需排名",
-        "onDemandDesc": "玩家可以通过斜杠命令查看任意排行榜类别，并支持分页。"
-      },
-      "nameSync": {
-        "autoTitle": "名称同步",
-        "autoDesc": "自动将您的 Outlast Trials 资料名称与您的 Discord 昵称同步。"
-      }
-    },
     "selfHost": {
-      "title": "自托管与开源",
-      "desc": "该机器人完全开源，可以使用 Docker 和 PostgreSQL 进行自托管。请查看 GitHub 仓库了解安装说明。",
-      "openSource": "开源",
       "viewDocs": "查看文档"
+    },
+    "intro": null,
+    "roles": {
+      "title": null,
+      "body": null,
+      "sync": null,
+      "setup": null,
+      "categories": null
+    },
+    "board": {
+      "title": null,
+      "body": null,
+      "command": null,
+      "updated": null
+    },
+    "hosting": {
+      "title": null,
+      "body": null
     }
   },
   "common": {
@@ -2551,7 +2695,7 @@
       },
       "RUN_SUBMISSION_APPROVED": {
         "title": "速通记录已通过",
-        "body": "你提交的 {map}（{difficulty}）速通记录现已在速通排行榜中生效。"
+        "body": "你的 {map}（{difficulty}）速通记录现已在速通排行榜中生效。"
       },
       "RUN_SUBMISSION_REJECTED": {
         "title": "速通记录提交被拒",
@@ -2572,6 +2716,10 @@
       "REQUEST_MESSAGE_FROM_STAFF": {
         "title": "工作人员发来新消息",
         "body": "工作人员就你的某个请求给你留言。请打开查看并回复。"
+      },
+      "STUDIO_WORK_REMOVED": {
+        "title": "作品已下架",
+        "body": "我们的团队已将“{title}”从 Reagent Studio 画廊中移除。如有异议，请联系我们。"
       }
     }
   },
@@ -2657,7 +2805,10 @@
       "submit": "提交记录",
       "next": "继续",
       "back": "返回",
-      "privacyNote": "只有工作人员能查看你的证明。我们会永久保留，以便排行榜保持可验证。"
+      "privacyNote": "只有工作人员能查看你的证明。我们会永久保留，以便排行榜保持可验证。",
+      "timeTooLong": "该时间超过了 {max} 小时。请检查时间。",
+      "proofIntro": "添加视频链接、截图，或两者都添加。",
+      "pickMapFirst": "请先选择地图"
     },
     "success": {
       "title": "记录已提交",
@@ -2702,13 +2853,13 @@
       "profilePlaceholder": "搜索你的个人资料",
       "changeProfile": "更改",
       "profileRequired": "请选择你想关联的个人资料。",
-      "proofLabel": "证明",
       "proofHint": "显示你的名字和好友代码的游戏内个人资料截图。平台个人资料的截图也会有帮助。",
       "proofRequired": "请至少添加一张截图。",
       "messageLabel": "留言（可选）",
       "messageHint": "任何有帮助的信息，例如为什么无法自动关联。",
       "privacyNote": "只有管理员能查看你的证明。我们会将请求和截图作为关联证明保留；如果该档案数据被删除，它们也会被删除。",
-      "submit": "发送认领请求"
+      "submit": "发送认领请求",
+      "introShort": "管理员会审核你的证明，并将该档案关联到你的账号。"
     },
     "blocked": {
       "title": "你无法认领其他个人资料",
@@ -2748,12 +2899,12 @@
     },
     "sections": {
       "new": "新建请求",
-      "mine": "你的请求"
+      "mine": "你的请求",
+      "handled": "已处理"
     },
     "empty": "你还没有发送任何请求。",
     "signInHint": "登录后可在此查看你的速通提交和认领请求。",
     "signIn": "登录",
-    "loadError": "无法加载你的请求。请稍后再试。",
     "types": {
       "run": "速通记录",
       "claim": "认领",
@@ -2772,7 +2923,9 @@
       "title": "删除 {name}",
       "titleUnknown": "个人资料删除",
       "sentOn": "发送于 {date}",
-      "forget": "从此列表移除"
+      "forget": "从此列表移除",
+      "forgotten": "已从此列表移除。",
+      "undo": "撤销"
     },
     "states": {
       "PENDING": "审核中",
@@ -2795,7 +2948,8 @@
       "titles": {
         "run": "速通记录提交",
         "claim": "认领请求",
-        "deletion": "删除请求"
+        "deletion": "删除请求",
+        "report": null
       },
       "played": "游玩时间",
       "team": "队伍",
@@ -2811,7 +2965,8 @@
         "PENDING": "工作人员正在确认该个人资料属于你。这可能需要几天时间。",
         "APPROVED": "该个人资料已关联到你的账号。",
         "REJECTED": "该个人资料未被关联。如果你认为有误，请提交带有更好证明的新请求。"
-      }
+      },
+      "awaitingReply": "工作人员给你发了消息。请在下方回复，以便继续处理你的请求。"
     },
     "awaiting": {
       "REQUESTER": "等待你的回复",
@@ -2836,7 +2991,12 @@
       "attachClose": "关闭",
       "attachImage": "图片 {n}",
       "attachShow": "显示图片 {n}"
-    }
+    },
+    "errorTitle": "加载失败",
+    "loadErrorPartial": "无法加载你的部分请求。",
+    "showAll": "显示全部（{count}）",
+    "staffImage": "工作人员发送了一张图片",
+    "emptyHere": "这里没有可显示的请求。删除请求只会显示在你发送请求时使用的浏览器中。"
   },
   "evaluation": {
     "title": "Murkoff 评估",
@@ -3021,11 +3181,14 @@
         "back": null,
         "caseFile": null,
         "index": null,
-        "jumpTo": null,
-        "fieldSample": null
+        "jumpTo": null
       },
       "chapters": {
         "cover": {
+          "label": null,
+          "summary": null
+        },
+        "activity": {
           "label": null,
           "summary": null
         },
@@ -3089,12 +3252,29 @@
       "you": {
         "title": null,
         "you": null,
-        "top": null,
-        "median": null,
         "community": null,
-        "profile": null,
         "pickProfile": null,
-        "todayVsCommunity": null
+        "redacted": null,
+        "open": null,
+        "rank": null,
+        "unranked": null,
+        "milestones": {
+          "typical": null,
+          "top10": null,
+          "top1": null
+        },
+        "standing": {
+          "typical": null,
+          "behind": null,
+          "more": {
+            "all": null,
+            "active": null
+          }
+        },
+        "todayVs": {
+          "all": null,
+          "active": null
+        }
       },
       "states": {
         "guest": {
@@ -3154,15 +3334,15 @@
         "states": {
           "title": null,
           "hours": null,
-          "note": null
+          "note": null,
+          "years": null
         },
         "recreation": {
           "title": null,
           "text": null,
           "wins": null,
-          "losses": null,
-          "winRate": null,
-          "chessNote": null
+          "topRating": null,
+          "losses": null
         },
         "oddities": {
           "title": null,
@@ -3174,45 +3354,15 @@
           "crouch": null,
           "revives": null
         },
-        "actions": {
-          "revivedWithDeath": null,
-          "revivedWithoutDeath": null,
-          "revivedOrHelpFriend": null,
-          "performCoopMoves": null,
-          "helpTeammatesByKickingEnemies": null,
-          "headshotsEnemie": null,
-          "hitEnemiesByThrowable": null,
-          "distractEnemiesByThrowable": null,
-          "hideInSpot": null,
-          "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null
-        },
-        "archetype": {
-          "title": null,
-          "legend": null,
-          "scores": null
-        },
         "you": {
           "notEnoughHours": null,
-          "noteTitle": null,
           "allRates": null,
-          "notes": {
-            "more": null,
-            "less": null,
-            "never": null,
-            "typical": null
-          }
+          "archetype": null,
+          "archetypeNote": null,
+          "perHour": null,
+          "factor": null,
+          "share": null,
+          "typical": null
         }
       },
       "wardrobe": {
@@ -3233,7 +3383,8 @@
           "title": null,
           "type": null,
           "count": null,
-          "empty": null
+          "empty": null,
+          "text": null
         },
         "rarest": {
           "title": null,
@@ -3243,7 +3394,10 @@
         "board": {
           "title": null,
           "current": null,
-          "q1": null,
+          "q1": {
+            "all": null,
+            "active": null
+          },
           "rigs": null,
           "amps": null,
           "then": null,
@@ -3257,7 +3411,10 @@
         },
         "treasury": {
           "title": null,
-          "text": null,
+          "text": {
+            "all": null,
+            "active": null
+          },
           "murkoffCoins": null,
           "stamps": null,
           "vouchers": null,
@@ -3268,11 +3425,9 @@
         "you": {
           "owned": null,
           "rarest": null,
-          "rarestEmpty": null,
           "share": null,
           "rig": null,
-          "rigShare": null,
-          "rigNone": null
+          "rigShare": null
         }
       },
       "chronology": {
@@ -3281,58 +3436,27 @@
           "trackingSince": null,
           "empty": null,
           "firstSeen": null,
-          "websiteUsers": null,
           "suppressed": null,
           "q1Marker": null,
           "caveatFirstSeen": null,
-          "caveatAccounts": null,
           "caveatSmall": null
-        },
-        "you": {
-          "stamp": null,
-          "linked": null,
-          "era": null,
-          "onFile": null,
-          "days": null,
-          "recordsBegin": null,
-          "note": null
         }
       },
       "intake": {
-        "ofProfiles": null,
-        "empty": null,
-        "unknown": null,
-        "ledger": {
-          "profiles": null,
-          "withStats": null,
-          "afterQ1": null
-        },
-        "platforms": {
-          "title": null,
-          "caption": null
-        },
         "veterans": {
           "title": null,
           "closedBeta": null,
           "earlyAccess": null,
-          "caption": null
+          "closedBetaText": null,
+          "earlyAccessText": null
         },
-        "you": {
-          "title": null,
-          "subject": null,
-          "platform": null,
-          "platformShare": null,
-          "linked": null,
-          "linkedCount": null,
-          "clearance": null,
-          "noClearance": null
-        }
+        "total": null,
+        "afterQ1": null,
+        "platforms": null,
+        "activeTotal": null
       },
       "escalation": {
         "ladderTitle": null,
-        "ladderNote": null,
-        "fewer": null,
-        "emptyLadder": null,
         "hours": null,
         "completedTitle": null,
         "completedAxis": null,
@@ -3355,18 +3479,15 @@
           "floor": null,
           "floorValue": null,
           "noFloor": null,
-          "floorStrip": null,
-          "role": null,
-          "roleValue": null,
           "noMatches": null,
-          "winRateStrip": null,
           "fewMatches": null,
           "rank": null,
-          "noRank": null
-        }
+          "winRate": null
+        },
+        "ladderNote": null,
+        "yourFloor": null
       },
       "fieldSample": {
-        "stamp": null,
         "empty": null,
         "heatmapTitle": null,
         "heatmapNote": null,
@@ -3383,11 +3504,6 @@
         "variatorRuns": null,
         "showAll": null,
         "showLess": null,
-        "deadliestTitle": null,
-        "deadliestNote": null,
-        "rank": null,
-        "meanDeaths": null,
-        "runs": null,
         "you": {
           "team": null,
           "success": null,
@@ -3395,20 +3511,18 @@
           "variator": null,
           "noVariator": null,
           "variatorRuns": null,
-          "basis": null,
-          "exclusionNote": null
-        }
+          "basis": null
+        },
+        "zone": null,
+        "zoneLocal": null
       },
       "evaluation": {
         "provisional": null,
         "retry": null,
         "tabs": null,
-        "envelope": null,
         "ledger": {
           "votersLabel": null,
-          "shareLabel": null,
           "duelsLabel": null,
-          "sentence": null,
           "ballotsTitle": null,
           "dropOff": null
         },
@@ -3428,7 +3542,10 @@
         "board": {
           "open": null,
           "differenceHint": null,
-          "unplaced": null
+          "unplaced": null,
+          "more": null,
+          "expand": null,
+          "collapse": null
         },
         "card": {
           "votes": null,
@@ -3469,7 +3586,6 @@
           "noDuels": null
         },
         "dossier": {
-          "coverage": null,
           "filed": null,
           "notFiled": null,
           "agreement": null,
@@ -3501,13 +3617,15 @@
             "text": null,
             "closed": null,
             "action": null
-          }
+          },
+          "more": null,
+          "filedLabel": null,
+          "filedCount": null,
+          "take": null,
+          "agreementLabel": null
         }
       },
       "cover": {
-        "eyebrow": null,
-        "period": null,
-        "byline": null,
         "openFile": null,
         "viewerLabel": null
       },
@@ -3528,108 +3646,67 @@
           "population": null,
           "lifetime": null,
           "trackingSince": null,
-          "queries": null,
-          "liveTag": null,
-          "live": null,
           "sign": null
-        },
-        "method": {
-          "title": null,
-          "tracked": null,
-          "excluded": null,
-          "refresh": null,
-          "firstSeen": null,
-          "sample": null,
-          "privacy": null
         },
         "ledger": {
           "title": null,
           "profiles": null,
           "hours": null,
           "completed": null,
-          "releases": null
-        },
-        "you": {
-          "attached": null,
-          "redacted": null,
-          "open": null
+          "releases": null,
+          "activeProfiles": null
         }
       },
       "closing": {
         "stamp": null,
-        "closedOn": null,
-        "querySet": null,
-        "atCommit": null,
         "thanksTitle": null,
         "thanksTranslators": null,
         "thanksContributors": null,
         "thanksSubjects": null,
         "nextReview": null,
-        "allReports": null,
-        "backToCover": null
+        "allReports": null
       },
       "output": {
-        "ledgerTitle": null,
         "totals": {
           "completedTrials": null,
           "failedTrials": null,
           "deaths": null,
           "reagentReleases": null,
           "trialsInHours": null,
-          "distanceTraveled": null
-        },
-        "distanceNote": null,
-        "ratios": {
-          "failureRatio": null,
-          "failureRatioHint": null,
-          "deathsPerCompletion": null,
-          "deathsPerCompletionHint": null,
-          "noDamageShare": null,
-          "noDamageShareHint": null
+          "noDamage": null
         },
         "strips": {
           "title": null,
-          "caption": null,
           "trialsInHours": null,
           "completedTrials": null,
           "reagentReleases": null,
-          "deathsPerTrial": null,
-          "failureRatio": null
+          "caption": null,
+          "trialsPerDeath": null,
+          "successRate": null
         },
-        "you": {
-          "intro": null,
-          "rank": null,
-          "unranked": null
+        "ledger": {
+          "title": null,
+          "caption": null,
+          "perHundred": null
         }
       },
       "advancement": {
-        "ring": {
-          "label": null,
-          "guest": null
-        },
-        "prestigeMean": null,
-        "prestigeZero": null,
-        "mean": null,
-        "empty": null,
-        "readoutHint": null,
-        "histogramHint": null,
-        "suppressed": null,
+        "never": null,
+        "from": null,
+        "ladder": null,
+        "yourStep": null,
         "you": {
           "prestige": null,
-          "rank": null
+          "level": null
         },
-        "totalLevel": {
+        "level": {
           "title": null,
-          "axis": null,
-          "readout": null,
-          "tailReadout": null,
-          "tick": null,
-          "tail": null
+          "note": null,
+          "label": null
         }
       },
       "subjectFile": {
         "unnamed": null,
-        "none": null,
         "polaroid": {
           "withheld": null
         },
@@ -3637,34 +3714,14 @@
           "approved": null,
           "required": null
         },
-        "id": {
-          "subject": null,
-          "platform": null,
-          "level": null,
-          "fileNo": null
-        },
-        "ledger": {
-          "signature": null,
-          "archetype": null,
-          "trials": null,
-          "record": null,
-          "invasion": null,
-          "evaluation": null
-        },
         "signature": {
-          "detail": null,
           "perHour": null
-        },
-        "trials": {
-          "value": null
         },
         "record": {
           "gap": null,
           "holder": null,
-          "passed": null
-        },
-        "invasion": {
-          "season": null
+          "passed": null,
+          "of": null
         },
         "evaluation": {
           "filed": null,
@@ -3672,21 +3729,14 @@
           "hottest": null,
           "link": null
         },
-        "seals": {
-          "label": null
-        },
         "stats": {
           "trialsInHours": null,
           "completedTrials": null,
           "reagentReleases": null,
-          "level": null,
           "prestigeLevel": null,
-          "badges": null,
           "ownedItems": null,
           "escalationTrialsHighestTrialReached": null,
-          "invasionMatches": null,
           "invasionWinRate": null,
-          "revivedWithDeath": null,
           "revivedWithoutDeath": null,
           "revivedOrHelpFriend": null,
           "performCoopMoves": null,
@@ -3696,24 +3746,28 @@
           "distractEnemiesByThrowable": null,
           "hideInSpot": null,
           "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null,
-          "distanceTraveled": null,
           "chessWins": null,
-          "noDamageDuringTrial": null,
           "deaths": null,
-          "armWrestlingWins": null
-        }
+          "armWrestlingWins": null,
+          "trialsPerDeath": null,
+          "successRate": null
+        },
+        "id": {
+          "level": null,
+          "prestige": null,
+          "fileNo": null
+        },
+        "sections": {
+          "classification": null,
+          "comparison": null,
+          "strength": null,
+          "record": null,
+          "evaluation": null,
+          "rarest": null
+        },
+        "scores": null,
+        "typical": null,
+        "minHours": null
       },
       "trials": {
         "profilesWithTrials": null,
@@ -3736,19 +3790,25 @@
           "slower": null,
           "n": null,
           "empty": null,
-          "asOf": null,
-          "mine": {
-            "title": null,
-            "note": null
-          }
+          "asOf": null
         },
         "you": {
           "onFile": null,
           "onFileLabel": null,
           "mostPlayed": null,
           "completions": null,
-          "posterBest": null,
-          "hint": null
+          "missing": null,
+          "communityRank": null,
+          "rankedBy": {
+            "completions": null,
+            "reach": null
+          }
+        },
+        "deadliest": {
+          "title": null,
+          "note": null,
+          "meanDeaths": null,
+          "runs": null
         }
       },
       "records": {
@@ -3766,30 +3826,34 @@
           "escalationTrialsHighestTrialReached": null,
           "armWrestlingWins": null
         },
-        "speedrunTitle": null,
-        "speedrunNote": null,
-        "speedrunEmpty": null,
-        "program": null,
-        "difficulty": null,
-        "allDifficulties": null,
-        "trial": null,
-        "time": null,
-        "holders": null,
-        "holdersMore": null,
-        "holdersCount": null,
         "withheld": null,
-        "showAll": null,
-        "showLess": null,
-        "submissions": null,
         "you": {
-          "closest": null,
-          "gap": null,
           "beaten": null,
-          "ofRecord": null,
-          "rankToday": null
+          "ofRecord": null
+        }
+      },
+      "audience": {
+        "label": null,
+        "all": null,
+        "active": null,
+        "hint": null,
+        "error": null,
+        "scope": {
+          "active": null,
+          "all": null
+        }
+      },
+      "activity": {
+        "headline": null,
+        "rows": {
+          "days30": null,
+          "days90": null,
+          "days180": null,
+          "days365": null,
+          "days730": null,
+          "older": null
         },
-        "showHolders": null,
-        "holdersFailed": null
+        "note": null
       }
     }
   }
