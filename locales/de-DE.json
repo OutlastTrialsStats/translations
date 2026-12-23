@@ -2,6 +2,7 @@
   "stats": {
     "COMPLETED_TRIALS": "Abgeschlossene Trials",
     "DEATHS": "Todesfälle",
+    "TRIALS_PER_DEATH": null,
     "PRESTIGE": "Prestige",
     "REAGENTS_RELEASED": "Freigelassene Reagents",
     "FAILED_TRIALS": "Fehlgeschlagene Trials",
@@ -116,7 +117,9 @@
       "discordBot": null,
       "compare": "Compare",
       "maps": null,
-      "skinStudio": null
+      "skinStudio": null,
+      "claimRequest": null,
+      "deletionForm": null
     },
     "items": {
       "what-is-totstats": {
@@ -136,9 +139,7 @@
       },
       "is-it-free": {
         "q": null,
-        "a": [
-          "No. The site is a non-commercial community project. You can browse profiles, leaderboards and badges without an account. You only need to sign in with Discord if you want to link and manage your own profile."
-        ],
+        "a": null,
         "keywords": null
       },
       "data-source": {
@@ -151,17 +152,12 @@
       },
       "languages": {
         "q": null,
-        "a": [
-          "The site is available in 9 languages and picks one based on your browser. You can switch at any time with the language selector in the footer.",
-          "Translations are made by the community. If your language is missing or something reads odd, you can help out on {github}."
-        ],
+        "a": null,
         "keywords": null
       },
       "report-bug": {
         "q": null,
-        "a": [
-          "Join our {discord} and post it in the support or feedback channel. A screenshot and the link to the affected profile or page help us a lot."
-        ],
+        "a": null,
         "keywords": null
       },
       "add-account": {
@@ -235,22 +231,13 @@
       },
       "link-account": {
         "q": null,
-        "a": [
-          "Linking proves that a profile is yours. Afterwards you can hide it, choose which tabs are public, pick a background, get roles from our Discord bot and request updates more often.",
-          "We verify ownership by matching the platform ID of your Discord connection with the game profile, so the connection has to be the account you play on."
-        ],
-        "steps": [
-          "In Discord, open User Settings → Connections and connect your Steam, PlayStation or Xbox account.",
-          "Open the {linkPage} page and sign in with Discord.",
-          "Select your game profile. It is linked right away."
-        ],
+        "a": null,
+        "steps": null,
         "keywords": null
       },
       "link-epic": {
         "q": null,
-        "a": [
-          "Not automatically, because Discord doesn't offer an Epic Games connection we can use to verify your account. Open a support ticket on our {discord} and we'll link your profile manually."
-        ],
+        "a": null,
         "keywords": null
       },
       "link-not-tracked": {
@@ -263,26 +250,20 @@
       },
       "link-rules": {
         "q": null,
-        "a": [
-          "Each Discord account can link one game profile, and each game profile can only be linked to one Discord account.",
-          "To switch, unlink the current profile in your {settings} under Account and link the other one. If someone else has already linked your profile, contact us on our {discord}."
-        ],
+        "a": null,
         "keywords": null
       },
       "customize-profile": {
         "q": null,
         "a": [
-          "Yes. Once your profile is linked, you can pick one of 16 profile backgrounds in your {settings} under Appearance and choose which tabs are public under Privacy.",
+          "Yes. Once your profile is linked, you can pick one of 20 profile backgrounds in your {settings} under Appearance and choose which tabs are public under Privacy.",
           "The title shown on a profile is picked at random and can't be chosen."
         ],
         "keywords": null
       },
       "hide-profile": {
         "q": null,
-        "a": [
-          "Link your profile, open your {settings} and turn on \"Hide Profile\" under Privacy. Hidden profiles disappear from search and leaderboards, and other players can't open them. You can still see your own profile.",
-          "You can make it visible again at any time."
-        ],
+        "a": null,
         "keywords": null
       },
       "hide-sections": {
@@ -302,8 +283,8 @@
       "delete-data": {
         "q": null,
         "a": [
-          "Open your {settings}, go to Account and choose \"Delete Profile Data\". You confirm the deletion by signing in with the same Discord account once more. The deletion is then scheduled and runs 7 days later. Then we remove:",
-          "Until then you can cancel the deletion in your settings. Once it has run, it can't be undone: your profile is hidden and excluded from further collection until you turn processing back on yourself. Your Discord login and the profile link stay, so you keep control over it.",
+          "Open your {settings} and choose \"Delete Profile Data\". You confirm the deletion by signing in with the same Discord account once more. The deletion is then scheduled and runs 7 days later. Then we remove:",
+          "Until then you can cancel the deletion in your settings. Once it has run, it can't be undone: the profile is removed from your account, no longer shows up on the site and is never collected again. Your Discord login stays.",
           "If you want your website account gone as well, see {deleteAccount}."
         ],
         "bullets": [
@@ -317,16 +298,8 @@
       },
       "delete-account": {
         "q": null,
-        "a": [
-          "Sign in, open your {settings}, go to Account and choose \"Delete account\" in the Danger Zone. You confirm the deletion by signing in with the same Discord account once more. Your Discord access tokens are deleted right away; everything else follows after a 7-day grace period. We remove:",
-          "If a game profile is linked, you choose what happens to it; nothing is preselected. \"Keep\" leaves it on the site like the profile of any player without an account, with your current visibility settings; to change them later, you have to link the profile again. \"Delete\" also wipes its data and keeps it hidden and blocked from further collection. If you already requested \"Delete Profile Data\", \"Keep\" cancels that request and \"Delete\" carries it out.",
-          "You are signed out right away. Signing in again within the 7 days cancels the deletion. After that it can't be undone, and signing in with Discord again creates a new, empty account. Staff accounts can't be deleted this way; an admin has to remove the staff role first."
-        ],
-        "bullets": [
-          "your Discord ID, name, avatar and email address",
-          "the Discord access tokens we stored, right away when you confirm; we also revoke them at Discord",
-          "your profile link, pending claims and verification history"
-        ],
+        "a": null,
+        "bullets": null,
         "keywords": null
       },
       "export-data": {
@@ -339,9 +312,7 @@
       },
       "opt-out-without-account": {
         "q": null,
-        "a": [
-          "Send an email to {email} or open a ticket on our {discord} and tell us which profile it is about. We'll hide it and stop collecting its data."
-        ],
+        "a": null,
         "keywords": null
       },
       "cookies": {
@@ -447,7 +418,8 @@
         "a": null,
         "keywords": null
       }
-    }
+    },
+    "resultCount": "{count} Treffer | {count} Treffer"
   },
   "home": {
     "hero": {
@@ -459,7 +431,8 @@
       "badges": "Badges",
       "compare": "Compare",
       "map": "Map",
-      "skinStudio": "Reagent Studio"
+      "skinStudio": "Reagent Studio",
+      "replay": null
     },
     "featuredUsers": {
       "title": "Featured Reagents"
@@ -469,6 +442,18 @@
       "subtitle": "The outfits Reagents wear the most right now.",
       "equipped": "Reagents",
       "viewAll": "View all"
+    },
+    "replay": {
+      "eyebrow": null,
+      "title": null,
+      "desc": null,
+      "features": {
+        "firstPerson": null,
+        "freecam": null,
+        "players": null,
+        "outside": null
+      },
+      "cta": null
     },
     "map": {
       "eyebrow": "The Outlast Trials Map",
@@ -561,6 +546,7 @@
     "cosmeticFlagOnly": null,
     "cosmeticFlagHide": null,
     "subtitle": null,
+    "trialsPerDeathHint": null,
     "trialsProgram": "Programm",
     "trialsTrial": "Trial",
     "trialsDifficulty": "Schwierigkeit",
@@ -1074,6 +1060,14 @@
       "inventory": "Inventory",
       "history": null
     },
+    "works": {
+      "title": "Studio-Werke",
+      "all": "Alle anzeigen ({count})",
+      "fewer": "Weniger anzeigen",
+      "likes": "Likes: {count}",
+      "loadError": "Weitere Werke konnten nicht geladen werden.",
+      "more": "Mehr anzeigen"
+    },
     "moreTabs": {
       "completedTrials": "Abgeschlossene Trials",
       "joinedEvents": null,
@@ -1379,6 +1373,8 @@
     "searchTextShort": "Suche...",
     "noResultsFound": "Keine Ergebnisse gefunden",
     "clickToTrackAccount": "Hier klicken um Konto zu tracken",
+    "trackAccount": "Account tracken",
+    "trackAccountHint": "Noch nicht getrackt? Füge den Account hinzu und seine Statistiken erscheinen hier.",
     "enterSearchTerm": "Bitte gib einen Suchbegriff ein, um Reagenten zu finden",
     "searchResults": "Suchergebnisse",
     "recentPlayers": "Zuletzt angesehen",
@@ -1405,6 +1401,11 @@
     "subtitle": "Roadmap für The Outlast Trials",
     "noEntries": "Keine Roadmap-Einträge gefunden",
     "showDetails": "Details anzeigen",
+    "hideDetails": "Details ausblenden",
+    "ends": "Endet {when}",
+    "starts": "Startet {when}",
+    "assets": "Spiel-Assets",
+    "openImage": "Bild zu {title} öffnen",
     "status": {
       "inProgress": "Läuft gerade",
       "planned": "Geplant"
@@ -1413,7 +1414,15 @@
       "official": "Offiziell",
       "unofficial": "Leak"
     },
-    "features": "Aktivierungsschalter:"
+    "features": "Feature-Toggles",
+    "groups": {
+      "program": "Programm",
+      "tasks": "Aufgaben",
+      "catalog": "Katalog",
+      "news": "News",
+      "other": "Sonstiges",
+      "reset": "Beim Beitritt zurückgesetzt"
+    }
   },
   "compare": {
     "title": "Vergleichen",
@@ -1508,7 +1517,6 @@
     "unclaim_confirm": "Bist du sicher, dass du dein Spielprofil trennen möchtest? Du kannst es später erneut verknüpfen.",
     "unclaim_success": "Profil erfolgreich getrennt!",
     "unclaim_failed": "Profil konnte nicht getrennt werden",
-    "account": "Account",
     "claim_success_title": "Profil erfolgreich verknüpft!",
     "claim_success_description": "Dein Spielprofil ist jetzt mit deinem Discord-Account verbunden.",
     "already_linked_title": "Bereits verknüpft",
@@ -1522,14 +1530,12 @@
     "no_connections_claim": null,
     "claim_not_found_hint": null,
     "page_title": "Account verknüpfen",
-    "page_subtitle": "Verbinde dein Spielprofil mit deinem Discord-Account",
-    "step_1_title": "Plattform mit Discord verknüpfen",
-    "step_1_desc": "Verknüpfe in Discord Einstellungen → {connections} deinen Steam-, PlayStation-, Xbox- oder Epic-Account.",
+    "page_subtitle": "Melde dich an und verbinde dein Spielprofil",
     "steps": {
       "discord_desc": "Melde dich an, damit wir die mit Discord verknüpften Plattformen sehen.",
       "profile_desc": "Wähle dein Spielprofil oder bestätige es mit deinem Freundescode.",
       "done": "Fertig",
-      "done_desc": "Deine Statistiken, Abzeichen und Einstellungen sind bereit.",
+      "done_desc": "Sieh dir deine Statistiken und Abzeichen an und gestalte dein Profil.",
       "login_title": null,
       "login_desc": null
     },
@@ -1547,7 +1553,7 @@
       "step_label": null,
       "intro_title": null,
       "friend_code_label": null,
-      "friend_code_hint": null,
+      "friend_code_hint": "Deinen Freundescode findest du im Spiel im Freunde-Menü.",
       "friend_code_invalid": null,
       "start": null,
       "challenges_left": null,
@@ -1603,19 +1609,62 @@
       }
     },
     "email": {
-      "login": null,
-      "account": null,
-      "error_getting_url": null,
-      "denied": null
-    },
-    "step_1_email_hint": null
+      "login": "Mit E-Mail oder Passkey anmelden",
+      "account": "E-Mail-Konto",
+      "error_getting_url": "Der Anmeldelink konnte nicht geladen werden",
+      "discord_conflict": "Diese E-Mail-Adresse gehört zu einem Konto mit Discord-Anmeldung. Melde dich mit dem Discord-Konto an, das damit verbunden ist.",
+      "denied": "Die Anmeldung wurde abgebrochen",
+      "signup": "Mit E-Mail registrieren"
+    }
   },
   "settings": {
+    "identity": {
+      "title": "Name und Bild",
+      "description": "Vorerst sehen das nur du und unser Team.",
+      "picture": {
+        "title": "Profilbild",
+        "upload": "Hochladen",
+        "change": "Ändern",
+        "remove": "Entfernen",
+        "own": "Dein eigenes Bild.",
+        "discord": "Dein Discord-Bild. Lade ein eigenes hoch, um es zu ersetzen.",
+        "none": "JPEG, PNG oder WebP.",
+        "saved": "Bild gespeichert",
+        "removed": "Bild entfernt"
+      },
+      "name": {
+        "title": "Name",
+        "firstHint": "3 bis 20 Buchstaben (ohne Umlaute), Zahlen, Punkte, Binde- oder Unterstriche. Jeden Namen gibt es nur einmal.",
+        "changeHint": "Du kannst deinen Namen alle 30 Tage ändern.",
+        "changeableAt": "Du kannst deinen Namen ab dem {date} wieder ändern.",
+        "saved": "Name gespeichert"
+      },
+      "crop": {
+        "title": "Bild zuschneiden",
+        "hint": "Verschiebe das Bild und stelle den Zoom ein.",
+        "label": "Bildausschnitt, mit den Pfeiltasten verschieben",
+        "zoom": "Zoom"
+      },
+      "errors": {
+        "NAME_INVALID": "Nutze 3 bis 20 Buchstaben (ohne Umlaute), Zahlen, Punkte, Binde- oder Unterstriche, am Anfang und Ende einen Buchstaben oder eine Zahl.",
+        "NAME_RESERVED": "Dieser Name ist reserviert. Bitte wähle einen anderen.",
+        "NAME_TAKEN": "Dieser Name ist schon vergeben.",
+        "NAME_CHANGE_TOO_EARLY": "Du kannst deinen Namen nur alle 30 Tage ändern.",
+        "IMAGE_INVALID": "Dieses Bild konnte nicht verwendet werden. Bitte versuche ein anderes.",
+        "IDENTITY_LOCKED": "Unser Team hat Name und Bild dieses Kontos gesperrt. Melde dich bei Fragen bei uns.",
+        "type": "Bitte wähle ein Bild als JPEG, PNG oder WebP.",
+        "tooLarge": "Diese Datei ist zu groß.",
+        "unreadable": "Dieses Bild konnte nicht gelesen werden.",
+        "tooManyRequests": "Zu viele Versuche. Bitte warte ein paar Minuten.",
+        "generic": "Das hat nicht geklappt. Bitte versuche es noch einmal."
+      }
+    },
     "title": "Einstellungen",
     "subtitle": "Verwalte dein Profil und deine Datenschutz-Einstellungen",
     "tabs": {
       "appearance": "Darstellung",
-      "account": "Konto"
+      "account": "Konto",
+      "profile": "Spielprofil"
     },
     "saving": "Speichern…",
     "saved": "Gespeichert",
@@ -1634,11 +1683,11 @@
     },
     "processing": {
       "title": "Datenverarbeitung",
-      "hint": "Verfügbar, solange dein Profil ausgeblendet ist."
+      "hint": "Verfügbar, solange dein Profil ausgeblendet ist.",
+      "freezeHint": "Schalte sie aus, um deine Statistiken einzufrieren, solange dein Profil ausgeblendet ist."
     },
     "accounts": {
       "title": null,
-      "description": null,
       "unknownName": null,
       "primaryBadge": null,
       "makePrimary": null,
@@ -1646,10 +1695,16 @@
       "primaryFailed": null,
       "linkedOn": null,
       "limitReached": null,
-      "unlinkConfirm": null,
       "addChip": null,
       "actions": null,
-      "wipeScheduled": null
+      "wipeScheduled": null,
+      "empty": "Noch kein Spielprofil verknüpft. Verknüpfe eins, um Privatsphäre und Darstellung einzustellen.",
+      "linkedDescription": "Diese Spielprofile sind mit deinem Konto verknüpft. Dein Hauptprofil wird für den Discord-Bot, die Nennung bei Karten und den Profil-Link im Menü verwendet.",
+      "unlinkText": "Möchtest du {name} wirklich von deinem Konto trennen? Du kannst es später erneut verknüpfen.",
+      "addProfile": "Profil hinzufügen",
+      "primaryHint": "Wird für den Discord-Bot, Karten-Credits und den Profil-Link im Menü verwendet.",
+      "unlinkHint": "Löscht auch den aufgezeichneten Fortschritt. Du kannst das Profil später wieder verknüpfen.",
+      "unlinkCancelsWipeHint": "Bricht auch die geplante Datenlöschung ab und löscht den aufgezeichneten Fortschritt."
     },
     "profileDetails": {
       "title": null,
@@ -1661,7 +1716,12 @@
       "lastLogin": null,
       "lastLoginHint": null,
       "progressHistory": null,
-      "progressHistoryHint": null
+      "progressHistoryHint": null,
+      "hiddenHint": "Dein Profil ist ausgeblendet. Diese Auswahl gilt, sobald du es sichtbar machst.",
+      "itemCollection": "Item-Sammlung",
+      "itemCollectionHint": "Blendest du sie aus, verschwindest du auch aus der Sammler-Rangliste und den Besitzerlisten.",
+      "searchEngines": "Google und andere Suchmaschinen",
+      "searchEnginesHint": "Wenn du das ausschaltest, kann es eine Weile dauern, bis Treffer verschwinden. Die Suche auf TOTStats findet dein Profil weiterhin."
     },
     "lastLoginToggle": {
       "exact": "Exact",
@@ -1678,9 +1738,14 @@
         "title": null,
         "description": null,
         "signedIn": null
-      }
+      },
+      "signIn": {
+        "discord": "Du meldest dich mit Discord an.",
+        "email": "Du meldest dich per E-Mail an.",
+        "both": "Du meldest dich mit Discord oder per E-Mail an."
+      },
+      "yourData": "Deine Daten"
     },
-    "no_linked_profile": "Kein Spielprofil verknüpft. Verknüpfe ein Profil über das Benutzermenü, um Sichtbarkeitseinstellungen zu konfigurieren.",
     "privacy": {
       "title": "Privacy",
       "description": null
@@ -1699,6 +1764,10 @@
     "appearance": {
       "description": null
     },
+    "profileLayout": {
+      "title": "Profil-Layout",
+      "hint": "Ordne die Karten auf deinem Profil an."
+    },
     "background": {
       "title": "Profil-Hintergrund",
       "description": "Wähle ein Hintergrundbild, das auf deiner Profilseite angezeigt wird.",
@@ -1708,7 +1777,8 @@
       "title": null,
       "description": null,
       "up": null,
-      "down": null
+      "down": null,
+      "hint": "In der 3D-Ansicht auf deinem Profil."
     },
     "profileAccent": {
       "title": null,
@@ -1748,7 +1818,8 @@
       "description": null,
       "placeholder": "username",
       "discordPlaceholder": null,
-      "invalid": null
+      "invalid": null,
+      "hint": "Gib nur deinen Benutzernamen ein, keinen Link."
     },
     "country": {
       "title": "Country",
@@ -1756,10 +1827,8 @@
       "none": null
     },
     "deleteProfile": {
-      "sectionTitle": null,
       "title": null,
       "profileTitle": null,
-      "hint": null,
       "whatHeader": null,
       "whatItems": [
         "Trial statistics and trial history (Last Trials)",
@@ -1773,7 +1842,6 @@
       "button": null,
       "confirmTitle": null,
       "profileConfirmTitle": null,
-      "confirmText": null,
       "gracePeriod": null,
       "understand": null,
       "scheduled": null,
@@ -1790,7 +1858,9 @@
       "error": null,
       "emailReauthFailed": null,
       "emailReauthMismatch": null,
-      "emailReauthCancelled": null
+      "emailReauthCancelled": null,
+      "rowHint": "Löscht alle auf outlasttrialsstats.com gespeicherten Spieldaten und entfernt das Profil von der Seite und aus deinem Konto. Dein Spiel selbst ist nicht betroffen, und du kannst dich weiterhin anmelden.",
+      "confirmBody": "Alle deine Statistiken, Cosmetics, Badges, Invasion-Daten, Trials und Shop Packs werden endgültig entfernt. Das Profil verschwindet von der Seite und aus deinem Konto und wird nie wieder erfasst. Dein Konto bleibt bestehen."
     },
     "reauth": {
       "hint": null,
@@ -1800,8 +1870,6 @@
       "continueWithEmail": null
     },
     "accountData": {
-      "sectionTitle": null,
-      "sectionDescription": null,
       "exportTitle": null,
       "exportDescription": null,
       "exportButton": null,
@@ -1838,13 +1906,16 @@
           "verifications": "Verifications",
           "pendingClaims": null,
           "claimRequests": null,
+          "studioLooks": "Reagent-Studio-Szenen",
+          "studioWorks": "Veröffentlichte Reagent-Studio-Werke",
+          "studioLikes": "Reagent-Studio-Likes",
+          "studioReports": "Reagent-Studio-Meldungen",
           "auditEntries": null
         }
       },
       "exportError": null,
       "exportRateLimited": null,
       "deleteTitle": null,
-      "deleteHint": "Delete your Outlast Trials Stats account and disconnect your Discord login.",
       "deleteWhatItems": [
         "Your Discord ID, name, avatar and email address",
         "The Discord access tokens we stored (right away when you confirm; we also revoke them at Discord)",
@@ -1856,11 +1927,10 @@
       "profileKeepHint": null,
       "profileKeepCancelsWipe": null,
       "profileWipe": null,
-      "profileWipeHint": null,
+      "profileWipeHint": "Deine Statistiken werden gelöscht, das Profil verschwindet von der Seite und wird dauerhaft nicht mehr erfasst.",
       "profileChoiceRequired": null,
       "button": null,
       "confirmTitle": null,
-      "confirmWarning": null,
       "understand": null,
       "scheduled": null,
       "deletionCancelled": null,
@@ -1873,41 +1943,116 @@
       "deleteEmailLoginItem": null,
       "emailReauthFailed": null,
       "emailReauthMismatch": null,
-      "emailReauthCancelled": null
+      "emailReauthCancelled": null,
+      "deleteRowHint": "Löscht dein Outlast-Trials-Stats-Konto zusammen mit seinen Anmeldemethoden.",
+      "confirmBody": "Wenn du bestätigst, wirst du sofort abgemeldet. Nach einer Frist von 7 Tagen werden dein Konto und deine persönlichen Daten endgültig gelöscht. Meldest du dich innerhalb dieser 7 Tage wieder an, wird die Löschung abgebrochen; danach lässt sie sich nicht mehr rückgängig machen.",
+      "exportHint": "Eine Kopie deiner Konto- und Profildaten als HTML-Seite.",
+      "deleteHint": "Wird nach 7 Tagen endgültig gelöscht. Meldest du dich vorher wieder an, wird die Löschung abgebrochen.",
+      "deleteSentence": "Wenn du dein Konto löschst, ist es nach 7 Tagen endgültig weg, außer du meldest dich vorher wieder an."
     },
     "accountSection": {
       "title": null,
       "description": null
     },
     "loginMethods": {
-      "title": null,
-      "description": null,
-      "discord": null,
-      "email": null,
-      "emailHint": null,
-      "emailLinked": null,
-      "notLinked": null,
-      "connect": null,
-      "remove": null,
-      "manage": null,
-      "signedIn": null,
-      "removed": null,
-      "cancelled": null,
-      "linkedDiscord": null,
-      "linkedEmail": null,
-      "removeDiscordTitle": null,
-      "removeDiscordText": null,
-      "removeEmailTitle": null,
-      "removeEmailText": null,
+      "title": "Anmeldemethoden",
+      "description": "Melde dich mit Discord, mit deiner E-Mail-Adresse und einem Passkey oder mit beidem an. Mindestens eine Methode muss verbunden bleiben.",
+      "discord": "Discord",
+      "email": "E-Mail und Passkey",
+      "emailHint": "Melde dich ohne Discord mit deiner E-Mail-Adresse und einem Passwort oder einem Passkey an.",
+      "emailLinked": "Verbunden. Passwort, Passkeys und Zwei-Faktor-Anmeldung verwaltest du unten.",
+      "notLinked": "Nicht verbunden",
+      "connect": "Verbinden",
+      "remove": "Entfernen",
+      "signedIn": "Du bist mit diesem Konto angemeldet.",
+      "removed": "Die Anmeldemethode wurde entfernt.",
+      "cancelled": "Die Anmeldung wurde abgebrochen. Es wurde nichts geändert.",
+      "linkedDiscord": "Discord ist jetzt mit deinem Konto verbunden.",
+      "linkedEmail": "Deine E-Mail-Anmeldung ist jetzt mit deinem Konto verbunden.",
+      "removeDiscordTitle": "Discord-Anmeldung entfernen?",
+      "removeDiscordText": "Du kannst dich dann nicht mehr mit Discord anmelden, und Profile lassen sich nicht mehr über deine Discord-Verbindungen verknüpfen. Du kannst Discord jederzeit wieder verbinden.",
+      "removeEmailTitle": "E-Mail-Anmeldung entfernen?",
+      "removeEmailText": "Deine E-Mail-Anmeldung wird mit Passwort, Passkeys und Zwei-Faktor-Einstellungen gelöscht. Du kannst dich dann nicht mehr damit anmelden.",
+      "emailLogin": {
+        "title": "E-Mail-Anmeldung",
+        "description": "Jede Änderung öffnet unsere Anmeldeseite. Dort bestätigst du sie mit deinem Passwort oder einem Passkey, danach landest du direkt wieder hier. Nur eine neue E-Mail-Adresse braucht einen Schritt mehr.",
+        "loading": "Deine E-Mail-Anmeldung wird geladen",
+        "loadFailed": "Deine E-Mail-Anmeldung konnte nicht geladen werden",
+        "retry": "Noch einmal versuchen",
+        "address": "E-Mail-Adresse",
+        "addressHint": "{email} · Eine neue Adresse gilt erst, wenn du den Link öffnest, den wir an sie schicken.",
+        "addressUnverified": "{email} · noch nicht bestätigt",
+        "change": "Ändern",
+        "password": "Passwort",
+        "passwordChanged": "Zuletzt geändert am {date}",
+        "passwordSet": "Gesetzt",
+        "noPassword": "Kein Passwort gesetzt. Du meldest dich mit einem Passkey an.",
+        "setPassword": "Passwort festlegen",
+        "securityTitle": "Passkeys und Zwei-Faktor-Anmeldung",
+        "passkeys": "Passkeys",
+        "passkeysHint": "Melde dich mit Fingerabdruck, Gesicht oder der PIN deines Geräts an.",
+        "noPasskeys": "Noch kein Passkey. Damit meldest du dich statt mit einem Passwort mit Fingerabdruck, Gesicht oder der PIN deines Geräts an.",
+        "addPasskey": "Passkey hinzufügen",
+        "passkeyFallback": "Passkey",
+        "added": "Hinzugefügt am {date}",
+        "onlySignIn": "Deine einzige Möglichkeit, dich anzumelden. Lege ein Passwort oder einen weiteren Passkey an, bevor du ihn entfernst.",
+        "authenticator": "Authenticator-App",
+        "authenticatorHint": "Nicht eingerichtet. Nach dem Passwort gibst du zusätzlich einen Code aus einer App wie Google Authenticator ein.",
+        "authenticatorActive": "Die Zwei-Faktor-Anmeldung ist aktiv.",
+        "setUp": "Einrichten",
+        "fallback": {
+          "OTP": "Authenticator-App",
+          "SECURITY_KEY": "Sicherheitsschlüssel"
+        },
+        "recoveryCodes": "Wiederherstellungscodes",
+        "recoveryCodesHint": "Einmalcodes für den Fall, dass du deine Authenticator-App nicht nutzen kannst.",
+        "recoveryCodesNeedApp": "Verfügbar, sobald du eine Authenticator-App eingerichtet hast.",
+        "recoveryCodesOnly": "Ohne Authenticator-App brauchst du bei jeder Anmeldung mit Passwort einen dieser Codes. Richte die App ein oder entferne die Codes.",
+        "recoveryCodesCreated": "Erstellt am {date}",
+        "recoveryCodesActive": "Eingerichtet",
+        "generate": "Erstellen",
+        "regenerate": "Neu erzeugen",
+        "cancelled": "Die Änderung wurde abgebrochen. Es wurde nichts geändert.",
+        "failed": "Die Änderung konnte nicht bestätigt werden. Bitte versuch es noch einmal.",
+        "unchanged": "Es wurde nichts geändert.",
+        "actionFailed": "Die Änderung konnte nicht gespeichert werden. Bitte versuch es noch einmal.",
+        "done": {
+          "UPDATE_PASSWORD": "Dein Passwort wurde gespeichert.",
+          "ADD_PASSKEY": "Dein Passkey wurde hinzugefügt.",
+          "CONFIGURE_TOTP": "Deine Authenticator-App ist eingerichtet.",
+          "RECOVERY_CODES": "Deine neuen Wiederherstellungscodes sind aktiv. Bewahre sie sicher auf.",
+          "UPDATE_EMAIL": "Deine E-Mail-Adresse bleibt unverändert. Um sie zu ändern, gib dort eine neue Adresse ein und öffne den Link, den wir an sie schicken.",
+          "DELETE_CREDENTIAL": "Der Eintrag wurde aus deiner E-Mail-Anmeldung entfernt."
+        }
+      },
       "errors": {
-        "INVALID_REDIRECT_URI": null,
-        "AUTH_FAILED": null,
-        "LOGIN_NOT_FRESH": null,
-        "IDENTITY_ALREADY_LINKED": null,
-        "LAST_LOGIN_METHOD": null,
-        "IDP_UNAVAILABLE": null,
-        "generic": null
-      }
+        "INVALID_REDIRECT_URI": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
+        "AUTH_FAILED": "Die Anmeldung konnte nicht bestätigt werden. Bitte versuch es noch einmal.",
+        "LOGIN_NOT_FRESH": "Melde dich zu deiner Sicherheit zuerst neu an. Verbinde die neue Anmeldemethode dann innerhalb von 10 Minuten.",
+        "IDENTITY_ALREADY_LINKED": "Diese Anmeldung gehört schon zu einem anderen Outlast-Trials-Stats-Konto. Konten lassen sich nicht zusammenführen: Melde dich damit an und entferne sie dort oder lösche das Konto, oder nutze eine andere Anmeldung.",
+        "EMAIL_LOGIN_DISCARDED": "Mit dieser E-Mail-Adresse hatte schon jemand eine Anmeldung begonnen. Zu deiner Sicherheit haben wir sie entfernt. Bitte leg deine E-Mail-Anmeldung noch einmal an.",
+        "LAST_LOGIN_METHOD": "Deine einzige Anmeldemethode kannst du nicht entfernen.",
+        "IDP_UNAVAILABLE": "Unser Anmeldedienst ist gerade nicht erreichbar. Bitte versuch es später noch einmal.",
+        "IDP_NOT_LINKED": "Mit diesem Konto ist keine E-Mail-Anmeldung verbunden.",
+        "CREDENTIAL_NOT_FOUND": "Diesen Eintrag gibt es nicht mehr. Lade die Seite neu und versuch es noch einmal.",
+        "INVALID_ACCOUNT_ACTION": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal.",
+        "IDENTITY_MISMATCH": "Du hast dich mit einer anderen E-Mail-Anmeldung angemeldet als der, die mit diesem Konto verbunden ist. Bitte nutze die verbundene.",
+        "generic": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal."
+      },
+      "keepOne": "Mindestens eine Methode muss verbunden bleiben."
+    },
+    "profileVisibility": {
+      "title": "Sichtbarkeit des Profils",
+      "hint": "Ein ausgeblendetes Profil erscheint nicht in der Suche oder in Ranglisten, und andere Spieler können es nicht öffnen."
+    },
+    "unsaved": {
+      "title": "Ungespeicherte Änderungen verwerfen?",
+      "text": "Du hast deine Änderungen an „About me“ oder „Social links“ nicht gespeichert. Wenn du fortfährst, gehen sie verloren.",
+      "discard": "Änderungen verwerfen"
+    },
+    "recordProgress": {
+      "title": "Fortschritt aufzeichnen",
+      "hint": "Speichert, wie sich deine Statistiken mit der Zeit verändern. Beim Ausschalten bleibt das bisher Gespeicherte erhalten."
     }
   },
   "profileDeletionRequest": {
@@ -1930,8 +2075,8 @@
       },
       "verified": {
         "title": null,
-        "desc": null,
-        "button": null
+        "desc": "Your profile is linked, so you can delete it yourself. Open your settings and choose Delete all profile data.",
+        "button": "Open settings"
       },
       "signedOutAny": {
         "title": null,
@@ -2004,54 +2149,17 @@
     "privacyPolicy": "Datenschutzerklärung"
   },
   "contribute": {
-    "title": "Mitwirken",
-    "hero": {
-      "eyebrow": null
-    },
+    "title": "TOTStatsMonitor",
     "flow": {
-      "eyebrow": "Community",
-      "meet": null,
-      "send": null,
-      "track": null,
-      "total": null
-    },
-    "banner": {
-      "desc": "Starte unser Hintergrund-Tool beim Spielen und erhalte ein exklusives Badge"
+      "meet": "Du triffst andere Spieler in einem Match",
+      "send": "Ihre Profil-IDs werden an uns geschickt",
+      "track": "Neue Spieler erscheinen auf der Seite",
+      "total": "Bisher getrackte Profile"
     },
     "howTo": {
-      "title": "So kannst du beitragen",
-      "step1Title": "Tool herunterladen",
-      "step1Desc": "Lade das Contribute Tool herunter und starte es. Es installiert sich automatisch und startet mit Windows.",
-      "step2Title": "Spiel spielen",
-      "step2Desc": "Das Tool überwacht deine Spiel-Logs im Hintergrund und sendet neue Spieler-IDs an unser System.",
-      "step3Title": "Badge verdienen",
-      "step3Desc": "Aktive Mitwirkende erhalten ein exklusives Contributor-Badge auf ihrem Profil.",
       "download": "Herunterladen",
       "viewSource": "Auf GitHub ansehen",
-      "smartScreenNote": null
-    },
-    "features": {
-      "presence": {
-        "title": null,
-        "newTag": "New",
-        "desc": null,
-        "statusTitle": null,
-        "statusDesc": null,
-        "artworkTitle": null,
-        "artworkDesc": null
-      },
-      "data": {
-        "title": null,
-        "desc": null,
-        "discoverTitle": null,
-        "discoverDesc": null,
-        "privacyTitle": null,
-        "privacyDesc": null
-      }
-    },
-    "reward": {
-      "title": "Contributor-Belohnung",
-      "desc": "Jeder Beitrag hilft der Community zu wachsen. Aktive Mitwirkende werden mit einem exklusiven Profil-Badge ausgezeichnet."
+      "smartScreenNote": "Die Datei ist nicht signiert, deshalb warnt Windows SmartScreen beim ersten Start. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“."
     },
     "personal": {
       "title": "Deine Beiträge",
@@ -2060,63 +2168,65 @@
     },
     "leaderboard": {
       "title": "Top-Mitwirkende",
-      "totalProfiles": "{count} insgesamt getrackte Profile",
       "profiles": "Profile",
       "errorTitle": "Laden fehlgeschlagen",
       "errorMessage": "Die Top-Mitwirkenden konnten nicht geladen werden. Bitte versuche es erneut."
+    },
+    "intro": "Eine Windows-App, die deinen aktuellen Trial in deinem Discord-Profil zeigt und uns die Profil-IDs der Spieler meldet, die du triffst.",
+    "presence": {
+      "title": "Dein Trial auf Discord",
+      "body": "Dein Discord-Profil zeigt, in welchem Trial du bist, dazu Karte, Schwierigkeit, Gruppengröße und Spieldauer. Die App liest das aus dem Spiel-Log.",
+      "link": "Daneben erscheint das Bild des Trials, und ein Button führt zu deiner Statistikseite."
+    },
+    "discovery": {
+      "title": "So finden wir neue Spieler",
+      "body": "Die Seite kann nur Spieler tracken, die sie schon kennt. Während du in einem Match bist, schickt uns die App die Profil-IDs der Spieler, die du triffst.",
+      "privacy": "Deine eigene Profil-ID wird als Mitwirkender mitgeschickt. Keine Namen, kein Chat und nichts darüber, wie du gespielt hast."
+    },
+    "setup": {
+      "title": "Einrichtung",
+      "install": "Lade die App herunter und starte sie. Sie installiert sich selbst und startet mit Windows. Das kannst du im Tray-Menü abschalten.",
+      "play": "Spiel wie immer. Die App sitzt im System-Tray und liest die Log-Datei, die das Spiel ohnehin schreibt. Sie greift nicht in das Spiel, seinen Speicher oder seine Dateien ein und braucht keine Startoptionen."
+    },
+    "badge": {
+      "title": "Das Contributor-Badge",
+      "body": "Alle, die beitragen, bekommen dieses Badge auf ihr Profil."
     }
   },
   "discordBot": {
     "title": null,
-    "hero": {
-      "eyebrow": null,
-      "rolesEyebrow": "Roles",
-      "leaderboardEyebrow": "Rankings"
-    },
     "commands": {
-      "title": "Commands",
-      "subtitle": null,
-      "admin": null,
-      "setupStart": null,
-      "syncProfile": null,
-      "leaderboard": null,
-      "setupLeaderboard": null
+      "title": "Befehle",
+      "admin": "Nur für Admins",
+      "setupStart": "Führt dich durch die Rollen-Einrichtung für deinen Server.",
+      "syncProfile": "Gleicht deine eigenen Rollen mit deinen aktuellen Statistiken ab.",
+      "leaderboard": "Zeigt die Bestenliste zu einer Statistik, Seite für Seite.",
+      "setupLeaderboard": "Postet eine Bestenliste in einen Kanal und aktualisiert sie jede Stunde."
     },
     "invite": {
-      "desc": "Ein Discord-Bot, der automatisch Rollen vergibt, Nicknames synchronisiert und Bestenlisten basierend auf Spielerstatistiken aus The Outlast Trials anzeigt.",
       "addBot": "Zum Server hinzufügen",
       "viewSource": "Auf GitHub ansehen"
     },
-    "features": {
-      "roles": {
-        "title": "Rollenvergabe",
-        "desc": "Der Bot weist deinen Servermitgliedern automatisch Discord-Rollen basierend auf ihren Outlast-Trials-Statistiken zu. Spieler erhalten Rollen passend zu ihrem Prestige, Level, Rig, Invasion-Ranking und mehr — in Echtzeit aktualisiert beim Sync oder Beitritt.",
-        "categoriesTitle": "Unterstützte Kategorien",
-        "autoTitle": "Automatisch beim Beitritt",
-        "autoDesc": "Verifizierte Mitglieder erhalten ihre Rollen automatisch, wenn sie dem Server beitreten.",
-        "syncTitle": "Sync auf Abruf",
-        "syncDesc": "Spieler können ihre Rollen jederzeit aktualisieren, oder Admins synchronisieren alle Mitglieder auf einmal.",
-        "customTitle": "Voll anpassbar",
-        "customDesc": "Verknüpfe eigene Rollen mit Kategorien oder lass den Bot sie erstellen. Bot-Nachrichten können individuell angepasst werden."
-      },
-      "leaderboard": {
-        "title": "Bestenliste",
-        "desc": "Zeige Live-Bestenlisten direkt in deinen Discord-Kanälen an. Richte eine permanente Bestenliste ein, die sich stündlich aktualisiert, oder lass Spieler Rankings auf Abruf mit einem Slash-Befehl abrufen.",
-        "autoTitle": "Automatisch aktualisierende Kanäle",
-        "autoDesc": "Pinne eine Bestenliste in einen Kanal — sie aktualisiert sich stündlich mit den neuesten Daten.",
-        "onDemandTitle": "Rankings auf Abruf",
-        "onDemandDesc": "Spieler können jede Bestenlisten-Kategorie mit einem Slash-Befehl abrufen, mit Seitennavigation."
-      },
-      "nameSync": {
-        "autoTitle": "Namens-Sync",
-        "autoDesc": "Synchronisiere deinen Outlast-Trials-Profilnamen automatisch mit deinem Discord-Nickname."
-      }
-    },
     "selfHost": {
-      "title": null,
-      "desc": "Der Bot ist vollständig Open-Source und kann mit Docker und PostgreSQL selbst gehostet werden. Schau dir das GitHub-Repository für die Einrichtung an.",
-      "openSource": null,
       "viewDocs": "Dokumentation ansehen"
+    },
+    "intro": "Ein Discord-Bot, der deinen Mitgliedern Rollen und Nicknames aus ihrem Outlast-Trials-Profil gibt und Bestenlisten in deinen Kanälen postet.",
+    "roles": {
+      "title": "Rollen und Nicknames",
+      "body": "Tritt ein verifiziertes Mitglied deinem Server bei, gibt ihm der Bot die Rollen, die zu seinem Profil passen. Als Nickname setzt er den Profilnamen aus dem Spiel.",
+      "sync": "Mitglieder aktualisieren ihre Rollen selbst mit {command}. Admins können den ganzen Server auf einmal abgleichen.",
+      "setup": "Du legst fest, welche deiner Rollen für welche Kategorie steht, oder lässt den Bot sie anlegen. Auch seine Nachrichten kannst du durch eigene Übersetzungen ersetzen.",
+      "categories": "Unterstützte Kategorien"
+    },
+    "board": {
+      "title": "Bestenlisten in deinen Kanälen",
+      "body": "Poste eine Bestenliste in einem beliebigen Kanal, der Bot aktualisiert sie jede Stunde.",
+      "command": "Mit {command} rufen Mitglieder jede Statistik selbst auf und blättern durch die Plätze.",
+      "updated": "Wird stündlich aktualisiert"
+    },
+    "hosting": {
+      "title": "Selbst hosten",
+      "body": "Der Bot ist Open Source. Er läuft mit Docker und speichert seine Daten in PostgreSQL. Die Einrichtung ist auf GitHub beschrieben."
     }
   },
   "common": {
@@ -2568,6 +2678,10 @@
       "REQUEST_MESSAGE_FROM_STAFF": {
         "title": null,
         "body": null
+      },
+      "STUDIO_WORK_REMOVED": {
+        "title": null,
+        "body": null
       }
     }
   },
@@ -2653,7 +2767,10 @@
       "submit": null,
       "next": null,
       "back": null,
-      "privacyNote": null
+      "privacyNote": null,
+      "timeTooLong": "Das sind über {max} Stunden. Prüfe die Zeit.",
+      "proofIntro": "Füge einen Videolink, Screenshots oder beides hinzu.",
+      "pickMapFirst": "Wähle zuerst eine Karte"
     },
     "success": {
       "title": null,
@@ -2698,13 +2815,13 @@
       "profilePlaceholder": null,
       "changeProfile": null,
       "profileRequired": null,
-      "proofLabel": null,
       "proofHint": null,
       "proofRequired": null,
       "messageLabel": null,
       "messageHint": null,
       "privacyNote": null,
-      "submit": null
+      "submit": null,
+      "introShort": "Ein Admin prüft deine Nachweise und verknüpft das Profil mit deinem Konto."
     },
     "blocked": {
       "title": null,
@@ -2744,12 +2861,12 @@
     },
     "sections": {
       "new": null,
-      "mine": null
+      "mine": null,
+      "handled": "Erledigt"
     },
     "empty": null,
     "signInHint": null,
     "signIn": null,
-    "loadError": null,
     "types": {
       "run": null,
       "claim": null,
@@ -2768,7 +2885,9 @@
       "title": null,
       "titleUnknown": null,
       "sentOn": null,
-      "forget": null
+      "forget": null,
+      "forgotten": "Aus dieser Liste entfernt.",
+      "undo": "Rückgängig"
     },
     "states": {
       "PENDING": null,
@@ -2791,7 +2910,8 @@
       "titles": {
         "run": null,
         "claim": null,
-        "deletion": null
+        "deletion": null,
+        "report": null
       },
       "played": null,
       "team": null,
@@ -2807,7 +2927,8 @@
         "PENDING": null,
         "APPROVED": null,
         "REJECTED": null
-      }
+      },
+      "awaitingReply": "Staff hat dir geschrieben. Antworte unten, damit es mit deiner Anfrage weitergeht."
     },
     "awaiting": {
       "REQUESTER": null,
@@ -2832,7 +2953,12 @@
       "attachClose": null,
       "attachImage": null,
       "attachShow": null
-    }
+    },
+    "errorTitle": "Laden fehlgeschlagen",
+    "loadErrorPartial": "Einige deiner Anfragen konnten nicht geladen werden.",
+    "showAll": "Alle anzeigen ({count})",
+    "staffImage": "Staff hat ein Bild geschickt",
+    "emptyHere": "Hier gibt es keine Anfragen. Löschanfragen siehst du nur in dem Browser, in dem du sie gesendet hast."
   },
   "evaluation": {
     "title": null,
@@ -3017,11 +3143,14 @@
         "back": null,
         "caseFile": null,
         "index": null,
-        "jumpTo": null,
-        "fieldSample": null
+        "jumpTo": null
       },
       "chapters": {
         "cover": {
+          "label": null,
+          "summary": null
+        },
+        "activity": {
           "label": null,
           "summary": null
         },
@@ -3085,12 +3214,29 @@
       "you": {
         "title": null,
         "you": null,
-        "top": null,
-        "median": null,
         "community": null,
-        "profile": null,
         "pickProfile": null,
-        "todayVsCommunity": null
+        "redacted": null,
+        "open": null,
+        "rank": null,
+        "unranked": null,
+        "milestones": {
+          "typical": null,
+          "top10": null,
+          "top1": null
+        },
+        "standing": {
+          "typical": null,
+          "behind": null,
+          "more": {
+            "all": null,
+            "active": null
+          }
+        },
+        "todayVs": {
+          "all": null,
+          "active": null
+        }
       },
       "states": {
         "guest": {
@@ -3150,15 +3296,15 @@
         "states": {
           "title": null,
           "hours": null,
-          "note": null
+          "note": null,
+          "years": null
         },
         "recreation": {
           "title": null,
           "text": null,
           "wins": null,
-          "losses": null,
-          "winRate": null,
-          "chessNote": null
+          "topRating": null,
+          "losses": null
         },
         "oddities": {
           "title": null,
@@ -3170,45 +3316,15 @@
           "crouch": null,
           "revives": null
         },
-        "actions": {
-          "revivedWithDeath": null,
-          "revivedWithoutDeath": null,
-          "revivedOrHelpFriend": null,
-          "performCoopMoves": null,
-          "helpTeammatesByKickingEnemies": null,
-          "headshotsEnemie": null,
-          "hitEnemiesByThrowable": null,
-          "distractEnemiesByThrowable": null,
-          "hideInSpot": null,
-          "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null
-        },
-        "archetype": {
-          "title": null,
-          "legend": null,
-          "scores": null
-        },
         "you": {
           "notEnoughHours": null,
-          "noteTitle": null,
           "allRates": null,
-          "notes": {
-            "more": null,
-            "less": null,
-            "never": null,
-            "typical": null
-          }
+          "archetype": null,
+          "archetypeNote": null,
+          "perHour": null,
+          "factor": null,
+          "share": null,
+          "typical": null
         }
       },
       "wardrobe": {
@@ -3229,7 +3345,8 @@
           "title": null,
           "type": null,
           "count": null,
-          "empty": null
+          "empty": null,
+          "text": null
         },
         "rarest": {
           "title": null,
@@ -3239,7 +3356,10 @@
         "board": {
           "title": null,
           "current": null,
-          "q1": null,
+          "q1": {
+            "all": null,
+            "active": null
+          },
           "rigs": null,
           "amps": null,
           "then": null,
@@ -3253,7 +3373,10 @@
         },
         "treasury": {
           "title": null,
-          "text": null,
+          "text": {
+            "all": null,
+            "active": null
+          },
           "murkoffCoins": null,
           "stamps": null,
           "vouchers": null,
@@ -3264,11 +3387,9 @@
         "you": {
           "owned": null,
           "rarest": null,
-          "rarestEmpty": null,
           "share": null,
           "rig": null,
-          "rigShare": null,
-          "rigNone": null
+          "rigShare": null
         }
       },
       "chronology": {
@@ -3277,58 +3398,27 @@
           "trackingSince": null,
           "empty": null,
           "firstSeen": null,
-          "websiteUsers": null,
           "suppressed": null,
           "q1Marker": null,
           "caveatFirstSeen": null,
-          "caveatAccounts": null,
           "caveatSmall": null
-        },
-        "you": {
-          "stamp": null,
-          "linked": null,
-          "era": null,
-          "onFile": null,
-          "days": null,
-          "recordsBegin": null,
-          "note": null
         }
       },
       "intake": {
-        "ofProfiles": null,
-        "empty": null,
-        "unknown": null,
-        "ledger": {
-          "profiles": null,
-          "withStats": null,
-          "afterQ1": null
-        },
-        "platforms": {
-          "title": null,
-          "caption": null
-        },
         "veterans": {
           "title": null,
           "closedBeta": null,
           "earlyAccess": null,
-          "caption": null
+          "closedBetaText": null,
+          "earlyAccessText": null
         },
-        "you": {
-          "title": null,
-          "subject": null,
-          "platform": null,
-          "platformShare": null,
-          "linked": null,
-          "linkedCount": null,
-          "clearance": null,
-          "noClearance": null
-        }
+        "total": null,
+        "afterQ1": null,
+        "platforms": null,
+        "activeTotal": null
       },
       "escalation": {
         "ladderTitle": null,
-        "ladderNote": null,
-        "fewer": null,
-        "emptyLadder": null,
         "hours": null,
         "completedTitle": null,
         "completedAxis": null,
@@ -3351,18 +3441,15 @@
           "floor": null,
           "floorValue": null,
           "noFloor": null,
-          "floorStrip": null,
-          "role": null,
-          "roleValue": null,
           "noMatches": null,
-          "winRateStrip": null,
           "fewMatches": null,
           "rank": null,
-          "noRank": null
-        }
+          "winRate": null
+        },
+        "ladderNote": null,
+        "yourFloor": null
       },
       "fieldSample": {
-        "stamp": null,
         "empty": null,
         "heatmapTitle": null,
         "heatmapNote": null,
@@ -3379,11 +3466,6 @@
         "variatorRuns": null,
         "showAll": null,
         "showLess": null,
-        "deadliestTitle": null,
-        "deadliestNote": null,
-        "rank": null,
-        "meanDeaths": null,
-        "runs": null,
         "you": {
           "team": null,
           "success": null,
@@ -3391,20 +3473,18 @@
           "variator": null,
           "noVariator": null,
           "variatorRuns": null,
-          "basis": null,
-          "exclusionNote": null
-        }
+          "basis": null
+        },
+        "zone": null,
+        "zoneLocal": null
       },
       "evaluation": {
         "provisional": null,
         "retry": null,
         "tabs": null,
-        "envelope": null,
         "ledger": {
           "votersLabel": null,
-          "shareLabel": null,
           "duelsLabel": null,
-          "sentence": null,
           "ballotsTitle": null,
           "dropOff": null
         },
@@ -3424,7 +3504,10 @@
         "board": {
           "open": null,
           "differenceHint": null,
-          "unplaced": null
+          "unplaced": null,
+          "more": null,
+          "expand": null,
+          "collapse": null
         },
         "card": {
           "votes": null,
@@ -3465,7 +3548,6 @@
           "noDuels": null
         },
         "dossier": {
-          "coverage": null,
           "filed": null,
           "notFiled": null,
           "agreement": null,
@@ -3497,13 +3579,15 @@
             "text": null,
             "closed": null,
             "action": null
-          }
+          },
+          "more": null,
+          "filedLabel": null,
+          "filedCount": null,
+          "take": null,
+          "agreementLabel": null
         }
       },
       "cover": {
-        "eyebrow": null,
-        "period": null,
-        "byline": null,
         "openFile": null,
         "viewerLabel": null
       },
@@ -3524,108 +3608,67 @@
           "population": null,
           "lifetime": null,
           "trackingSince": null,
-          "queries": null,
-          "liveTag": null,
-          "live": null,
           "sign": null
-        },
-        "method": {
-          "title": null,
-          "tracked": null,
-          "excluded": null,
-          "refresh": null,
-          "firstSeen": null,
-          "sample": null,
-          "privacy": null
         },
         "ledger": {
           "title": null,
           "profiles": null,
           "hours": null,
           "completed": null,
-          "releases": null
-        },
-        "you": {
-          "attached": null,
-          "redacted": null,
-          "open": null
+          "releases": null,
+          "activeProfiles": null
         }
       },
       "closing": {
         "stamp": null,
-        "closedOn": null,
-        "querySet": null,
-        "atCommit": null,
         "thanksTitle": null,
         "thanksTranslators": null,
         "thanksContributors": null,
         "thanksSubjects": null,
         "nextReview": null,
-        "allReports": null,
-        "backToCover": null
+        "allReports": null
       },
       "output": {
-        "ledgerTitle": null,
         "totals": {
           "completedTrials": null,
           "failedTrials": null,
           "deaths": null,
           "reagentReleases": null,
           "trialsInHours": null,
-          "distanceTraveled": null
-        },
-        "distanceNote": null,
-        "ratios": {
-          "failureRatio": null,
-          "failureRatioHint": null,
-          "deathsPerCompletion": null,
-          "deathsPerCompletionHint": null,
-          "noDamageShare": null,
-          "noDamageShareHint": null
+          "noDamage": null
         },
         "strips": {
           "title": null,
-          "caption": null,
           "trialsInHours": null,
           "completedTrials": null,
           "reagentReleases": null,
-          "deathsPerTrial": null,
-          "failureRatio": null
+          "caption": null,
+          "trialsPerDeath": null,
+          "successRate": null
         },
-        "you": {
-          "intro": null,
-          "rank": null,
-          "unranked": null
+        "ledger": {
+          "title": null,
+          "caption": null,
+          "perHundred": null
         }
       },
       "advancement": {
-        "ring": {
-          "label": null,
-          "guest": null
-        },
-        "prestigeMean": null,
-        "prestigeZero": null,
-        "mean": null,
-        "empty": null,
-        "readoutHint": null,
-        "histogramHint": null,
-        "suppressed": null,
+        "never": null,
+        "from": null,
+        "ladder": null,
+        "yourStep": null,
         "you": {
           "prestige": null,
-          "rank": null
+          "level": null
         },
-        "totalLevel": {
+        "level": {
           "title": null,
-          "axis": null,
-          "readout": null,
-          "tailReadout": null,
-          "tick": null,
-          "tail": null
+          "note": null,
+          "label": null
         }
       },
       "subjectFile": {
         "unnamed": null,
-        "none": null,
         "polaroid": {
           "withheld": null
         },
@@ -3633,34 +3676,14 @@
           "approved": null,
           "required": null
         },
-        "id": {
-          "subject": null,
-          "platform": null,
-          "level": null,
-          "fileNo": null
-        },
-        "ledger": {
-          "signature": null,
-          "archetype": null,
-          "trials": null,
-          "record": null,
-          "invasion": null,
-          "evaluation": null
-        },
         "signature": {
-          "detail": null,
           "perHour": null
-        },
-        "trials": {
-          "value": null
         },
         "record": {
           "gap": null,
           "holder": null,
-          "passed": null
-        },
-        "invasion": {
-          "season": null
+          "passed": null,
+          "of": null
         },
         "evaluation": {
           "filed": null,
@@ -3668,21 +3691,14 @@
           "hottest": null,
           "link": null
         },
-        "seals": {
-          "label": null
-        },
         "stats": {
           "trialsInHours": null,
           "completedTrials": null,
           "reagentReleases": null,
-          "level": null,
           "prestigeLevel": null,
-          "badges": null,
           "ownedItems": null,
           "escalationTrialsHighestTrialReached": null,
-          "invasionMatches": null,
           "invasionWinRate": null,
-          "revivedWithDeath": null,
           "revivedWithoutDeath": null,
           "revivedOrHelpFriend": null,
           "performCoopMoves": null,
@@ -3692,24 +3708,28 @@
           "distractEnemiesByThrowable": null,
           "hideInSpot": null,
           "disarmDoorTrap": null,
-          "breakLockedDoors": null,
-          "knockedDown": null,
-          "lostHealthPoints": null,
-          "useAdrenaline": null,
-          "useBatteryBooster": null,
-          "useLargeBattery": null,
-          "useSmallBattery": null,
-          "useLargeMedicine": null,
-          "useSmallMedicine": null,
-          "useAntidote": null,
-          "useRig": null,
-          "useRigRecharges": null,
-          "distanceTraveled": null,
           "chessWins": null,
-          "noDamageDuringTrial": null,
           "deaths": null,
-          "armWrestlingWins": null
-        }
+          "armWrestlingWins": null,
+          "trialsPerDeath": null,
+          "successRate": null
+        },
+        "id": {
+          "level": null,
+          "prestige": null,
+          "fileNo": null
+        },
+        "sections": {
+          "classification": null,
+          "comparison": null,
+          "strength": null,
+          "record": null,
+          "evaluation": null,
+          "rarest": null
+        },
+        "scores": null,
+        "typical": null,
+        "minHours": null
       },
       "trials": {
         "profilesWithTrials": null,
@@ -3732,19 +3752,25 @@
           "slower": null,
           "n": null,
           "empty": null,
-          "asOf": null,
-          "mine": {
-            "title": null,
-            "note": null
-          }
+          "asOf": null
         },
         "you": {
           "onFile": null,
           "onFileLabel": null,
           "mostPlayed": null,
           "completions": null,
-          "posterBest": null,
-          "hint": null
+          "missing": null,
+          "communityRank": null,
+          "rankedBy": {
+            "completions": null,
+            "reach": null
+          }
+        },
+        "deadliest": {
+          "title": null,
+          "note": null,
+          "meanDeaths": null,
+          "runs": null
         }
       },
       "records": {
@@ -3762,30 +3788,34 @@
           "escalationTrialsHighestTrialReached": null,
           "armWrestlingWins": null
         },
-        "speedrunTitle": null,
-        "speedrunNote": null,
-        "speedrunEmpty": null,
-        "program": null,
-        "difficulty": null,
-        "allDifficulties": null,
-        "trial": null,
-        "time": null,
-        "holders": null,
-        "holdersMore": null,
-        "holdersCount": null,
         "withheld": null,
-        "showAll": null,
-        "showLess": null,
-        "submissions": null,
         "you": {
-          "closest": null,
-          "gap": null,
           "beaten": null,
-          "ofRecord": null,
-          "rankToday": null
+          "ofRecord": null
+        }
+      },
+      "audience": {
+        "label": null,
+        "all": null,
+        "active": null,
+        "hint": null,
+        "error": null,
+        "scope": {
+          "active": null,
+          "all": null
+        }
+      },
+      "activity": {
+        "headline": null,
+        "rows": {
+          "days30": null,
+          "days90": null,
+          "days180": null,
+          "days365": null,
+          "days730": null,
+          "older": null
         },
-        "showHolders": null,
-        "holdersFailed": null
+        "note": null
       }
     }
   }
