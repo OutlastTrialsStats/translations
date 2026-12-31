@@ -1286,6 +1286,23 @@
       "scoresLoadError": "加载分数详情失败",
       "groupMembers": "共同游玩的队友",
       "loadMore": "加载更早的试用",
+      "archive": {
+        "title": null,
+        "total": null,
+        "hint": null,
+        "map": null,
+        "difficulty": null,
+        "result": null,
+        "succeeded": null,
+        "failed": null,
+        "groupSize": null,
+        "from": null,
+        "until": null,
+        "reset": null,
+        "noMatches": null,
+        "loadErrorTitle": null,
+        "loadErrorMessage": null
+      },
       "noDifficulty": "无难度",
       "imposter": "入侵（伪装者）",
       "variators": "变量"

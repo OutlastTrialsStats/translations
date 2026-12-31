@@ -1286,6 +1286,23 @@
       "scoresLoadError": "Failed to load score details",
       "groupMembers": "Played together with",
       "loadMore": "Load older trials",
+      "archive": {
+        "title": "All recorded trials",
+        "total": "{count} trial | {count} trials",
+        "hint": "The game only reports the last three trials, so some of your older ones can be missing.",
+        "map": "Map or trial",
+        "difficulty": "Difficulty",
+        "result": "Result",
+        "succeeded": "Completed",
+        "failed": "Failed",
+        "groupSize": "Players",
+        "from": "From",
+        "until": "Until",
+        "reset": "Reset filters",
+        "noMatches": "No recorded trial matches these filters.",
+        "loadErrorTitle": "Trials could not be loaded",
+        "loadErrorMessage": "Please try again in a moment."
+      },
       "noDifficulty": "No Difficulty",
       "imposter": "Invasion (Imposter)",
       "variators": "Variators"
