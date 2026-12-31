@@ -43,3 +43,22 @@ jobs:
           if [ -n "$BASE_SHA" ]; then args+=(--base "$BASE_SHA"); fi
           if [ "$SYNC_PR" = "true" ]; then args+=(--allow-en-us-change); fi
           node tooling/scripts/validate.mjs "${args[@]}"
+
+  sync-automerge:
+    needs: validate
+    if: "${{ github.event_name == 'pull_request' && github.head_ref == 'sync/app' && github.event.pull_request.head.repo.full_name == github.repository }}"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Merge strings from the app
+        env:
+          GH_TOKEN: ${{ secrets.TRANSLATIONS_SYNC_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          files=$(gh pr diff "$PR_URL" --name-only)
+          if [ -z "$files" ] || echo "$files" | grep -qvE '^locales/[^/]+\.json$'; then
+            echo "::warning::Not only locale files changed, leaving the pull request open"
+            exit 0
+          fi
+          gh pr merge --merge --match-head-commit "$HEAD_SHA" "$PR_URL"
