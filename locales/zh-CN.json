@@ -1373,6 +1373,8 @@
       "metricLabel": null,
       "rangeLabel": null,
       "chartEmpty": null,
+      "subscriberChartEmpty": null,
+      "noStatFound": null,
       "metrics": {
         "trials": null,
         "reagents": null,
@@ -1384,7 +1386,8 @@
         "7d": null,
         "30d": null,
         "90d": null,
-        "all": null
+        "all": null,
+        "custom": null
       },
       "stats": {
         "LEVEL": null,
@@ -1813,7 +1816,8 @@
     },
     "progressHistory": {
       "title": null,
-      "description": null
+      "description": null,
+      "subscription": null
     },
     "appearance": {
       "description": "自定义他人看到的个人资料外观。"

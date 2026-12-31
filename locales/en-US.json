@@ -1373,6 +1373,8 @@
       "metricLabel": "Value",
       "rangeLabel": "Time range",
       "chartEmpty": "Nothing recorded for this value yet.",
+      "subscriberChartEmpty": "Nothing recorded for this value yet. It is recorded since your subscription started, and changes appear after a profile update.",
+      "noStatFound": "No matching value",
       "metrics": {
         "trials": "Trials",
         "reagents": "Reagents",
@@ -1384,7 +1386,8 @@
         "7d": "7 days",
         "30d": "30 days",
         "90d": "90 days",
-        "all": "All"
+        "all": "All",
+        "custom": "Custom"
       },
       "stats": {
         "LEVEL": "Level",
@@ -1813,7 +1816,8 @@
     },
     "progressHistory": {
       "title": "Progress history",
-      "description": "Records how level, prestige, trials, reagent releases, deaths and playtime of this linked profile change over time. Switching it off stops recording and keeps what was recorded; unlinking the profile deletes it."
+      "description": "Records how level, prestige, trials, reagent releases, deaths and playtime of this linked profile change over time. Switching it off stops recording and keeps what was recorded; unlinking the profile deletes it.",
+      "subscription": "With your subscription, all other stats and your currencies are recorded too."
     },
     "appearance": {
       "description": "Customize how your profile looks to others."
