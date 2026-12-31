@@ -1248,6 +1248,23 @@
       "scoresLoadError": "Échec du chargement des détails du score",
       "groupMembers": "A joué avec",
       "loadMore": null,
+      "archive": {
+        "title": null,
+        "total": null,
+        "hint": null,
+        "map": null,
+        "difficulty": null,
+        "result": null,
+        "succeeded": null,
+        "failed": null,
+        "groupSize": null,
+        "from": null,
+        "until": null,
+        "reset": null,
+        "noMatches": null,
+        "loadErrorTitle": null,
+        "loadErrorMessage": null
+      },
       "noDifficulty": null,
       "imposter": null,
       "variators": "Variators"
