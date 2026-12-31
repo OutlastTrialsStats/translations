@@ -12,16 +12,16 @@ account on a translation platform needed and no developer skills required.
 <!-- BEGIN COMPLETENESS TABLE -->
 | Locale | Language | Translated | Complete |
 | ------ | -------- | ---------- | -------- |
-| `en-US` | English (source) | 2794 / 2794 | 100% |
-| `it-IT` | Italian — Italiano | 2469 / 2794 | 88.3% |
-| `zh-CN` | Chinese (Simplified) — 中文 | 1968 / 2794 | 70.4% |
-| `tr-TR` | Turkish — Türkçe | 1876 / 2794 | 67.1% |
-| `de-DE` | German — Deutsch | 896 / 2794 | 32% |
-| `ru-RU` | Russian — Русский | 839 / 2794 | 30% |
-| `fr-FR` | French — Français | 747 / 2794 | 26.7% |
-| `es-ES` | Spanish — Español | 726 / 2794 | 25.9% |
-| `pl-PL` | Polish — Polski | 677 / 2794 | 24.2% |
-| `ar-SA` | Arabic — العربية | 663 / 2794 | 23.7% |
+| `en-US` | English (source) | 2798 / 2798 | 100% |
+| `it-IT` | Italian — Italiano | 2469 / 2798 | 88.2% |
+| `zh-CN` | Chinese (Simplified) — 中文 | 1968 / 2798 | 70.3% |
+| `tr-TR` | Turkish — Türkçe | 1876 / 2798 | 67% |
+| `de-DE` | German — Deutsch | 896 / 2798 | 32% |
+| `ru-RU` | Russian — Русский | 839 / 2798 | 29.9% |
+| `fr-FR` | French — Français | 747 / 2798 | 26.6% |
+| `es-ES` | Spanish — Español | 726 / 2798 | 25.9% |
+| `pl-PL` | Polish — Polski | 677 / 2798 | 24.1% |
+| `ar-SA` | Arabic — العربية | 663 / 2798 | 23.6% |
 <!-- END COMPLETENESS TABLE -->
 
 Anything that is not translated yet (`null`) shows up in English on the website, so an incomplete language never
