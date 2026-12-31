@@ -61,4 +61,4 @@ jobs:
             echo "::warning::Not only locale files changed, leaving the pull request open"
             exit 0
           fi
-          gh pr merge --merge --delete-branch --match-head-commit "$HEAD_SHA" "$PR_URL"
+          gh pr merge --merge --match-head-commit "$HEAD_SHA" "$PR_URL"

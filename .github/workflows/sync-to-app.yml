@@ -8,7 +8,7 @@ on:
 
 concurrency:
   group: sync-to-app
-  cancel-in-progress: false
+  queue: max
 
 permissions:
   contents: read
