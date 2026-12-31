@@ -1373,6 +1373,8 @@
       "metricLabel": "Valore",
       "rangeLabel": "Periodo di tempo",
       "chartEmpty": "Nessuna registrazione con questo valore per ora.",
+      "subscriberChartEmpty": null,
+      "noStatFound": null,
       "metrics": {
         "trials": "Test",
         "reagents": "Reagenti",
@@ -1384,7 +1386,8 @@
         "7d": "7 giorni",
         "30d": "30 giorni",
         "90d": "90 giorni",
-        "all": "Tutti"
+        "all": "Tutti",
+        "custom": null
       },
       "stats": {
         "LEVEL": "Livello",
@@ -1813,7 +1816,8 @@
     },
     "progressHistory": {
       "title": "Storico progressi",
-      "description": "Registra come livello, prestigio, test, reagenti rilasciati, morti e tempo di gioco di questo profilo collegato cambiano nel corso del tempo. Spegnendolo si bloccherà la registrazione mantenendo solo il materiale raccolto fin'ora; scollegando il profilo lo si elimina."
+      "description": "Registra come livello, prestigio, test, reagenti rilasciati, morti e tempo di gioco di questo profilo collegato cambiano nel corso del tempo. Spegnendolo si bloccherà la registrazione mantenendo solo il materiale raccolto fin'ora; scollegando il profilo lo si elimina.",
+      "subscription": null
     },
     "appearance": {
       "description": "Personalizza come il tuo profilo appare agli altri."
