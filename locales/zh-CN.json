@@ -1096,6 +1096,9 @@
       "inventory": "物品",
       "history": null
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": "工作室作品",
       "all": "显示全部（{count}）",
@@ -1830,6 +1833,14 @@
       "title": "个人资料背景",
       "description": "选择您的个人资料页面展示的背景图像。",
       "tileLabel": "背景{n}"
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": "夜视仪",

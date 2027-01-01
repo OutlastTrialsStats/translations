@@ -1092,6 +1092,9 @@
       "inventory": "Envanter",
       "history": null
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": null,
       "all": null,
@@ -1826,6 +1829,14 @@
       "title": "Arka plan görseli",
       "description": "Profil sayfanda gösterilecek bir arka plan görseli seç.",
       "tileLabel": "Arka plan {n}"
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": "Gece görüş gözlüğü",

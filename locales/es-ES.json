@@ -1058,6 +1058,9 @@
       "inventory": "Inventory",
       "history": null
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": null,
       "all": null,
@@ -1792,6 +1795,14 @@
       "title": "Fondo del Perfil",
       "description": "Elige una imagen de fondo que se mostrará en tu página de perfil.",
       "tileLabel": "Fondo {n}"
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": null,

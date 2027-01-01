@@ -1096,6 +1096,9 @@
       "inventory": "Inventory",
       "history": "History"
     },
+    "scene": {
+      "alt": "{name}'s Reagent Studio scene"
+    },
     "works": {
       "title": "Studio works",
       "all": "Show all ({count})",
@@ -1830,6 +1833,14 @@
       "title": "Background image",
       "description": "Choose a background image that will be shown on your profile page.",
       "tileLabel": "Background {n}"
+    },
+    "scene": {
+      "title": "Profile scene",
+      "hint": "Shows one of your Reagent Studio works at the top of your profile instead of the 3D Reagent.",
+      "reagent": "3D Reagent",
+      "empty": "Publish a work in the Reagent Studio and show it on this profile, then you can choose it here.",
+      "hiddenProfile": "Your profile is hidden, so its works cannot be chosen here. Show the profile first.",
+      "openStudio": "Open Reagent Studio"
     },
     "nightVision": {
       "title": "Night vision goggles",

@@ -1058,6 +1058,9 @@
       "inventory": "Inventory",
       "history": null
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": null,
       "all": null,
@@ -1792,6 +1795,14 @@
       "title": "Profile Background",
       "description": null,
       "tileLabel": null
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": null,
