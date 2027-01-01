@@ -2215,15 +2215,6 @@
       "downloadFailed": "Could not load the replay. Please try again.",
       "viewerNoAnswer": "The viewer did not respond. Open the replay again.",
       "pages": "Pages",
-      "download": {
-        "title": "OTR Recorder",
-        "description": "Our team gave your account access to the recorder. Please don't pass the file on.",
-        "version": "Version {version} for Windows, {size} MB",
-        "button": "Download recorder",
-        "unpublished": "There is no recorder to download right now. Please check back later.",
-        "loadError": "Could not load the recorder.",
-        "error": "Could not download the recorder. Please try again."
-      },
       "recorders": {
         "title": "Connected recorders",
         "description": "A connected recorder can only add replays to your account. It sees nothing else of it.",
