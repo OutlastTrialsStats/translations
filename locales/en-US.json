@@ -201,7 +201,7 @@
         "a": [
           "Every tracked profile gets a basic check (name, platform, last login) about every 12 hours.",
           "Stats, inventory and recent trials are only fetched again if you have logged into the game since the last update. After a session, expect your new numbers within roughly 12 hours, depending on how busy the queue is. If you haven't played, there is nothing new to fetch.",
-          "Trial and cosmetic leaderboards are rebuilt every 2 hours. The general leaderboards change as soon as a profile is updated."
+          "Trial leaderboards are rebuilt every 2 hours, cosmetic leaderboards every 12 hours. The general leaderboards change as soon as a profile is updated."
         ],
         "keywords": "refresh update schedule interval hours sync"
       },
@@ -374,7 +374,7 @@
           "your profile is hidden ({hideProfile})",
           "you are outside the top 1,000 of that category",
           "your profile was added recently and hasn't been fully processed yet",
-          "trial and cosmetic leaderboards are only rebuilt every 2 hours",
+          "trial leaderboards are only rebuilt every 2 hours, cosmetic leaderboards every 12 hours",
           "the entry was removed by our team, for example because of an exploit or a glitched time"
         ],
         "keywords": "missing leaderboard not listed rank excluded"
