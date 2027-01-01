@@ -1058,6 +1058,9 @@
       "inventory": "Inventaire",
       "history": null
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": null,
       "all": null,
@@ -1792,6 +1795,14 @@
       "title": "Arrière-plan du profil",
       "description": "Choisissez une image d'arrière-plan qui sera affichée sur votre page de profil.",
       "tileLabel": "Arrière-plan {n}"
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": null,

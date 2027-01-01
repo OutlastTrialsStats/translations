@@ -1058,6 +1058,9 @@
       "inventory": "Inventory",
       "history": null
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": "Studio-Werke",
       "all": "Alle anzeigen ({count})",
@@ -1792,6 +1795,14 @@
       "title": "Profil-Hintergrund",
       "description": "Wähle ein Hintergrundbild, das auf deiner Profilseite angezeigt wird.",
       "tileLabel": "Hintergrund {n}"
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": null,

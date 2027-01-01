@@ -1062,6 +1062,9 @@
       "inventory": "Инвентарь",
       "history": null
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": "Работы из студии",
       "all": "Показать все ({count})",
@@ -1796,6 +1799,14 @@
       "title": "Фон профиля",
       "description": "Выберите фоновое изображение, которое будет показано на странице вашего профиля.",
       "tileLabel": "Фон {n}"
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": null,

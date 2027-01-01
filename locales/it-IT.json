@@ -1096,6 +1096,9 @@
       "inventory": "Inventario",
       "history": "Storico"
     },
+    "scene": {
+      "alt": null
+    },
     "works": {
       "title": null,
       "all": null,
@@ -1830,6 +1833,14 @@
       "title": "Sfondo Profilo",
       "description": "Scegli un'immagine di sfondo che verrà mostrata sulla pagina del tuo profilo.",
       "tileLabel": "Sfondo {n}"
+    },
+    "scene": {
+      "title": null,
+      "hint": null,
+      "reagent": null,
+      "empty": null,
+      "hiddenProfile": null,
+      "openStudio": null
     },
     "nightVision": {
       "title": "Visore notturno",
