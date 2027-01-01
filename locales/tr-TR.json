@@ -2211,6 +2211,15 @@
       "downloadFailed": null,
       "viewerNoAnswer": null,
       "pages": null,
+      "download": {
+        "title": null,
+        "description": null,
+        "version": null,
+        "button": null,
+        "unpublished": null,
+        "loadError": null,
+        "error": null
+      },
       "recorders": {
         "title": null,
         "description": null,
