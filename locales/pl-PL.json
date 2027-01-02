@@ -1058,9 +1058,6 @@
       "inventory": "Inventory",
       "history": null
     },
-    "scene": {
-      "alt": null
-    },
     "works": {
       "title": null,
       "all": null,
@@ -1251,23 +1248,6 @@
       "scoresLoadError": "Nie udało się załadować szczegółów wyniku",
       "groupMembers": "Grał wspólnie z",
       "loadMore": null,
-      "archive": {
-        "title": null,
-        "total": null,
-        "hint": null,
-        "map": null,
-        "difficulty": null,
-        "result": null,
-        "succeeded": null,
-        "failed": null,
-        "groupSize": null,
-        "from": null,
-        "until": null,
-        "reset": null,
-        "noMatches": null,
-        "loadErrorTitle": null,
-        "loadErrorMessage": null
-      },
       "noDifficulty": null,
       "imposter": null,
       "variators": "Variators"
@@ -1338,8 +1318,6 @@
       "metricLabel": null,
       "rangeLabel": null,
       "chartEmpty": null,
-      "subscriberChartEmpty": null,
-      "noStatFound": null,
       "metrics": {
         "trials": null,
         "reagents": null,
@@ -1351,8 +1329,7 @@
         "7d": null,
         "30d": null,
         "90d": null,
-        "all": null,
-        "custom": null
+        "all": null
       },
       "stats": {
         "LEVEL": null,
@@ -1686,8 +1663,7 @@
       "appearance": "Appearance",
       "account": "Account",
       "profile": "Profil gry",
-      "api": null,
-      "replays": null
+      "api": null
     },
     "saving": "Saving…",
     "saved": "Saved",
@@ -1782,8 +1758,7 @@
     },
     "progressHistory": {
       "title": null,
-      "description": null,
-      "subscription": null
+      "description": null
     },
     "appearance": {
       "description": null
@@ -1796,14 +1771,6 @@
       "title": "Profile Background",
       "description": null,
       "tileLabel": null
-    },
-    "scene": {
-      "title": null,
-      "hint": null,
-      "reagent": null,
-      "empty": null,
-      "hiddenProfile": null,
-      "openStudio": null
     },
     "nightVision": {
       "title": null,
@@ -1943,10 +1910,7 @@
           "studioLikes": null,
           "studioReports": null,
           "auditEntries": null,
-          "apiAccess": null,
-          "subscription": null,
-          "replays": null,
-          "replayRecorders": null
+          "apiAccess": null
         }
       },
       "exportError": null,
@@ -2151,70 +2115,6 @@
         "PLAN_LIMIT_REACHED": null,
         "INTERNAL_ERROR": null
       }
-    },
-    "replays": {
-      "title": null,
-      "description": null,
-      "count": null,
-      "full": null,
-      "ended": null,
-      "empty": null,
-      "emptyNoSubscription": null,
-      "loadError": null,
-      "recordedAt": null,
-      "uploadedAt": null,
-      "duration": null,
-      "verified": null,
-      "open": null,
-      "openNamed": null,
-      "delete": null,
-      "deleteNamed": null,
-      "deleteTitle": null,
-      "deleteText": null,
-      "deleted": null,
-      "deleteError": null,
-      "popupBlocked": null,
-      "downloadFailed": null,
-      "viewerNoAnswer": null,
-      "pages": null,
-      "recorders": {
-        "title": null,
-        "description": null,
-        "empty": null,
-        "loadError": null,
-        "version": null,
-        "connected": null,
-        "lastUpload": null,
-        "neverUploaded": null,
-        "disconnect": null,
-        "disconnectNamed": null,
-        "disconnectTitle": null,
-        "disconnectText": null,
-        "disconnected": null,
-        "disconnectError": null,
-        "code": null,
-        "codeHint": null,
-        "check": null,
-        "full": null,
-        "confirmTitle": null,
-        "confirm": null,
-        "confirmText": null,
-        "device": null,
-        "recorder": null,
-        "requested": null,
-        "waiting": null,
-        "compare": null,
-        "otherCode": null,
-        "notAccepted": null,
-        "done": null
-      },
-      "errors": {
-        "CODE_INVALID": null,
-        "TOO_MANY_ATTEMPTS": null,
-        "RECORDER_LIMIT": null,
-        "CONNECT_UNAVAILABLE": null,
-        "connect": null
-      }
     }
   },
   "profileDeletionRequest": {
@@ -2263,6 +2163,9 @@
       "contactRequired": null,
       "contactLength": null,
       "messageLabel": null,
+      "emailLabel": null,
+      "emailHint": null,
+      "emailInvalid": null,
       "messageHint": null,
       "confirm": null,
       "confirmRequired": null,

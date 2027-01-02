@@ -1096,9 +1096,6 @@
       "inventory": "Inventory",
       "history": "History"
     },
-    "scene": {
-      "alt": "{name}'s Reagent Studio scene"
-    },
     "works": {
       "title": "Studio works",
       "all": "Show all ({count})",
@@ -1289,23 +1286,6 @@
       "scoresLoadError": "Failed to load score details",
       "groupMembers": "Played together with",
       "loadMore": "Load older trials",
-      "archive": {
-        "title": "All recorded trials",
-        "total": "{count} trial | {count} trials",
-        "hint": "The game only reports the last three trials, so some of your older ones can be missing.",
-        "map": "Map or trial",
-        "difficulty": "Difficulty",
-        "result": "Result",
-        "succeeded": "Completed",
-        "failed": "Failed",
-        "groupSize": "Players",
-        "from": "From",
-        "until": "Until",
-        "reset": "Reset filters",
-        "noMatches": "No recorded trial matches these filters.",
-        "loadErrorTitle": "Trials could not be loaded",
-        "loadErrorMessage": "Please try again in a moment."
-      },
       "noDifficulty": "No Difficulty",
       "imposter": "Invasion (Imposter)",
       "variators": "Variators"
@@ -1376,8 +1356,6 @@
       "metricLabel": "Value",
       "rangeLabel": "Time range",
       "chartEmpty": "Nothing recorded for this value yet.",
-      "subscriberChartEmpty": "Nothing recorded for this value yet. It is recorded since your subscription started, and changes appear after a profile update.",
-      "noStatFound": "No matching value",
       "metrics": {
         "trials": "Trials",
         "reagents": "Reagents",
@@ -1389,8 +1367,7 @@
         "7d": "7 days",
         "30d": "30 days",
         "90d": "90 days",
-        "all": "All",
-        "custom": "Custom"
+        "all": "All"
       },
       "stats": {
         "LEVEL": "Level",
@@ -1724,8 +1701,7 @@
       "appearance": "Appearance",
       "account": "Account",
       "profile": "Game Profile",
-      "api": "API",
-      "replays": "Replays"
+      "api": "API"
     },
     "saving": "Saving…",
     "saved": "Saved",
@@ -1820,8 +1796,7 @@
     },
     "progressHistory": {
       "title": "Progress history",
-      "description": "Records how level, prestige, trials, reagent releases, deaths and playtime of this linked profile change over time. Switching it off stops recording and keeps what was recorded; unlinking the profile deletes it.",
-      "subscription": "With your subscription, all other stats and your currencies are recorded too."
+      "description": "Records how level, prestige, trials, reagent releases, deaths and playtime of this linked profile change over time. Switching it off stops recording and keeps what was recorded; unlinking the profile deletes it."
     },
     "appearance": {
       "description": "Customize how your profile looks to others."
@@ -1834,14 +1809,6 @@
       "title": "Background image",
       "description": "Choose a background image that will be shown on your profile page.",
       "tileLabel": "Background {n}"
-    },
-    "scene": {
-      "title": "Profile scene",
-      "hint": "Shows one of your Reagent Studio works at the top of your profile instead of the 3D Reagent.",
-      "reagent": "3D Reagent",
-      "empty": "Publish a work in the Reagent Studio and show it on this profile, then you can choose it here.",
-      "hiddenProfile": "Your profile is hidden, so its works cannot be chosen here. Show the profile first.",
-      "openStudio": "Open Reagent Studio"
     },
     "nightVision": {
       "title": "Night vision goggles",
@@ -1981,10 +1948,7 @@
           "studioLikes": "Reagent Studio likes",
           "studioReports": "Reagent Studio reports",
           "auditEntries": "Activity log",
-          "apiAccess": "API access",
-          "subscription": "Subscription",
-          "replays": "Replays",
-          "replayRecorders": "Connected recorders"
+          "apiAccess": "API access"
         }
       },
       "exportError": "Could not create your data export. Please try again in a minute.",
@@ -2189,70 +2153,6 @@
         "PLAN_LIMIT_REACHED": "Daily limit reached",
         "INTERNAL_ERROR": "Error on our side"
       }
-    },
-    "replays": {
-      "title": "Your replays",
-      "description": "Trials uploaded by a recorder that is connected to your account. Only you can see them here.",
-      "count": "{used} of {max} replays",
-      "full": "Your list is full. New recordings are still uploaded, but not added here. Delete replays to make room.",
-      "ended": "Your subscription has ended. You can still see and delete your replays here, but not open them, and new ones are not added.",
-      "empty": "No replays yet. Connect your recorder below, then every trial you record appears here.",
-      "emptyNoSubscription": "No replays yet. Replays in your account are part of the subscription.",
-      "loadError": "Could not load your replays.",
-      "recordedAt": "Recorded {date}",
-      "uploadedAt": "Uploaded {date}",
-      "duration": "{minutes} min",
-      "verified": "Verified",
-      "open": "Open",
-      "openNamed": "Open the replay: {name}",
-      "delete": "Delete",
-      "deleteNamed": "Delete the replay: {name}",
-      "deleteTitle": "Delete replay?",
-      "deleteText": "Your replay from {date} is deleted from our server for good. A copy on your PC stays.",
-      "deleted": "Replay deleted",
-      "deleteError": "Could not delete the replay. Please try again.",
-      "popupBlocked": "Your browser blocked the viewer. Allow popups for this site and try again.",
-      "downloadFailed": "Could not load the replay. Please try again.",
-      "viewerNoAnswer": "The viewer did not respond. Open the replay again.",
-      "pages": "Pages",
-      "recorders": {
-        "title": "Connected recorders",
-        "description": "A connected recorder can only add replays to your account. It sees nothing else of it.",
-        "empty": "No recorder is connected.",
-        "loadError": "Could not load your recorders.",
-        "version": "Recorder {version}",
-        "connected": "connected {date}",
-        "lastUpload": "Last replay: {date}",
-        "neverUploaded": "No replay yet",
-        "disconnect": "Disconnect",
-        "disconnectNamed": "Disconnect {name}",
-        "disconnectTitle": "Disconnect recorder?",
-        "disconnectText": "New recordings of {name} are no longer added to your account. Your replays stay.",
-        "disconnected": "Recorder disconnected",
-        "disconnectError": "Could not disconnect the recorder. Please try again.",
-        "code": "Code from the recorder",
-        "codeHint": "Choose \"Connect account\" in the recorder menu and enter the code it shows.",
-        "check": "Continue",
-        "full": "You have connected {max} recorders. Disconnect one to add another.",
-        "confirmTitle": "Connect this recorder?",
-        "confirm": "Connect",
-        "confirmText": "Trials it records from now on are added to your account. Only continue if you started this on your own PC just now.",
-        "device": "PC",
-        "recorder": "Recorder",
-        "requested": "Code requested",
-        "waiting": "Almost done: compare this number with the recorder on {name}",
-        "compare": "Choose Yes in the recorder only if it shows the same number. If it shows another one, choose No: somebody else entered your code.",
-        "otherCode": "Enter another code",
-        "notAccepted": "The recorder declined the account or was closed. Get a new code there to try again.",
-        "done": "Recorder connected"
-      },
-      "errors": {
-        "CODE_INVALID": "This code is wrong, already used or expired. Get a new one in the recorder.",
-        "TOO_MANY_ATTEMPTS": "Too many attempts. Please try again in 10 minutes.",
-        "RECORDER_LIMIT": "You have too many connected recorders. Disconnect one first.",
-        "CONNECT_UNAVAILABLE": "Recorders cannot be connected right now. Please try again later.",
-        "connect": "Could not connect the recorder. Please try again."
-      }
     }
   },
   "profileDeletionRequest": {
@@ -2301,11 +2201,14 @@
       "contactRequired": "Tell us how we can reach you.",
       "contactLength": "Use between {min} and {max} characters.",
       "messageLabel": "Message (optional)",
+      "emailLabel": "Email for updates (optional)",
+      "emailHint": "We email you a confirmation, staff replies and the decision. If you leave this empty, we use the contact above if it is an email address.",
+      "emailInvalid": "Enter a valid email address.",
       "messageHint": "Anything that shows the profile is yours, like your friend code or platform account.",
       "confirm": "I own this profile and understand that the deletion is permanent.",
       "confirmRequired": "Please confirm before sending the request.",
       "submit": "Send deletion request",
-      "privacyNote": "We only use your details to handle this request. Only staff see them, and your contact, message and screenshots are deleted once the request is handled. We keep the status and dates so your status link keeps working.",
+      "privacyNote": "We only use your details to handle this request. Only staff see them, and your contact details, message and screenshots are deleted once the request is handled. We keep the status and dates so your status link keeps working.",
       "privacyLink": "Privacy policy"
     },
     "screenshots": {
