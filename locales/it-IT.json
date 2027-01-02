@@ -1096,9 +1096,6 @@
       "inventory": "Inventario",
       "history": "Storico"
     },
-    "scene": {
-      "alt": null
-    },
     "works": {
       "title": null,
       "all": null,
@@ -1289,23 +1286,6 @@
       "scoresLoadError": "Caricamento dei dettagli punteggio fallito",
       "groupMembers": "Giocato insieme a",
       "loadMore": "Carica test più vecchi",
-      "archive": {
-        "title": null,
-        "total": null,
-        "hint": null,
-        "map": null,
-        "difficulty": null,
-        "result": null,
-        "succeeded": null,
-        "failed": null,
-        "groupSize": null,
-        "from": null,
-        "until": null,
-        "reset": null,
-        "noMatches": null,
-        "loadErrorTitle": null,
-        "loadErrorMessage": null
-      },
       "noDifficulty": "Nessuna Difficoltà",
       "imposter": "Invasione (Impostore)",
       "variators": "Variators"
@@ -1376,8 +1356,6 @@
       "metricLabel": "Valore",
       "rangeLabel": "Periodo di tempo",
       "chartEmpty": "Nessuna registrazione con questo valore per ora.",
-      "subscriberChartEmpty": null,
-      "noStatFound": null,
       "metrics": {
         "trials": "Test",
         "reagents": "Reagenti",
@@ -1389,8 +1367,7 @@
         "7d": "7 giorni",
         "30d": "30 giorni",
         "90d": "90 giorni",
-        "all": "Tutti",
-        "custom": null
+        "all": "Tutti"
       },
       "stats": {
         "LEVEL": "Livello",
@@ -1724,8 +1701,7 @@
       "appearance": "Aspetto",
       "account": "Account",
       "profile": "Profilo di gioco",
-      "api": null,
-      "replays": null
+      "api": null
     },
     "saving": "Salvataggio…",
     "saved": "Salvato",
@@ -1820,8 +1796,7 @@
     },
     "progressHistory": {
       "title": "Storico progressi",
-      "description": "Registra come livello, prestigio, test, reagenti rilasciati, morti e tempo di gioco di questo profilo collegato cambiano nel corso del tempo. Spegnendolo si bloccherà la registrazione mantenendo solo il materiale raccolto fin'ora; scollegando il profilo lo si elimina.",
-      "subscription": null
+      "description": "Registra come livello, prestigio, test, reagenti rilasciati, morti e tempo di gioco di questo profilo collegato cambiano nel corso del tempo. Spegnendolo si bloccherà la registrazione mantenendo solo il materiale raccolto fin'ora; scollegando il profilo lo si elimina."
     },
     "appearance": {
       "description": "Personalizza come il tuo profilo appare agli altri."
@@ -1834,14 +1809,6 @@
       "title": "Sfondo Profilo",
       "description": "Scegli un'immagine di sfondo che verrà mostrata sulla pagina del tuo profilo.",
       "tileLabel": "Sfondo {n}"
-    },
-    "scene": {
-      "title": null,
-      "hint": null,
-      "reagent": null,
-      "empty": null,
-      "hiddenProfile": null,
-      "openStudio": null
     },
     "nightVision": {
       "title": "Visore notturno",
@@ -1981,10 +1948,7 @@
           "studioLikes": null,
           "studioReports": null,
           "auditEntries": "Log attività",
-          "apiAccess": null,
-          "subscription": null,
-          "replays": null,
-          "replayRecorders": null
+          "apiAccess": null
         }
       },
       "exportError": "Non siamo riusciti ad esportare i tuoi dati. Riprova tra qualche minuto.",
@@ -2189,70 +2153,6 @@
         "PLAN_LIMIT_REACHED": null,
         "INTERNAL_ERROR": null
       }
-    },
-    "replays": {
-      "title": null,
-      "description": null,
-      "count": null,
-      "full": null,
-      "ended": null,
-      "empty": null,
-      "emptyNoSubscription": null,
-      "loadError": null,
-      "recordedAt": null,
-      "uploadedAt": null,
-      "duration": null,
-      "verified": null,
-      "open": null,
-      "openNamed": null,
-      "delete": null,
-      "deleteNamed": null,
-      "deleteTitle": null,
-      "deleteText": null,
-      "deleted": null,
-      "deleteError": null,
-      "popupBlocked": null,
-      "downloadFailed": null,
-      "viewerNoAnswer": null,
-      "pages": null,
-      "recorders": {
-        "title": null,
-        "description": null,
-        "empty": null,
-        "loadError": null,
-        "version": null,
-        "connected": null,
-        "lastUpload": null,
-        "neverUploaded": null,
-        "disconnect": null,
-        "disconnectNamed": null,
-        "disconnectTitle": null,
-        "disconnectText": null,
-        "disconnected": null,
-        "disconnectError": null,
-        "code": null,
-        "codeHint": null,
-        "check": null,
-        "full": null,
-        "confirmTitle": null,
-        "confirm": null,
-        "confirmText": null,
-        "device": null,
-        "recorder": null,
-        "requested": null,
-        "waiting": null,
-        "compare": null,
-        "otherCode": null,
-        "notAccepted": null,
-        "done": null
-      },
-      "errors": {
-        "CODE_INVALID": null,
-        "TOO_MANY_ATTEMPTS": null,
-        "RECORDER_LIMIT": null,
-        "CONNECT_UNAVAILABLE": null,
-        "connect": null
-      }
     }
   },
   "profileDeletionRequest": {
@@ -2301,6 +2201,9 @@
       "contactRequired": "Dicci come possiamo contattarti.",
       "contactLength": "Usa tra i {min} e {max} caratteri.",
       "messageLabel": "Messaggio (facoltativo)",
+      "emailLabel": null,
+      "emailHint": null,
+      "emailInvalid": null,
       "messageHint": "Qualsiasi cosa che dimostri che il profilo sia tuo, come il tuo codice amico o account piattaforma.",
       "confirm": "Sono il proprietario del profilo e comprendo che la sua eliminazione sia permanente.",
       "confirmRequired": "Si prega di confermare prima di inviare la richiesta.",

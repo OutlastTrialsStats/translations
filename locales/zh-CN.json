@@ -1096,9 +1096,6 @@
       "inventory": "物品",
       "history": null
     },
-    "scene": {
-      "alt": null
-    },
     "works": {
       "title": "工作室作品",
       "all": "显示全部（{count}）",
@@ -1289,23 +1286,6 @@
       "scoresLoadError": "加载分数详情失败",
       "groupMembers": "共同游玩的队友",
       "loadMore": "加载更早的试用",
-      "archive": {
-        "title": null,
-        "total": null,
-        "hint": null,
-        "map": null,
-        "difficulty": null,
-        "result": null,
-        "succeeded": null,
-        "failed": null,
-        "groupSize": null,
-        "from": null,
-        "until": null,
-        "reset": null,
-        "noMatches": null,
-        "loadErrorTitle": null,
-        "loadErrorMessage": null
-      },
       "noDifficulty": "无难度",
       "imposter": "入侵（伪装者）",
       "variators": "变量"
@@ -1376,8 +1356,6 @@
       "metricLabel": null,
       "rangeLabel": null,
       "chartEmpty": null,
-      "subscriberChartEmpty": null,
-      "noStatFound": null,
       "metrics": {
         "trials": null,
         "reagents": null,
@@ -1389,8 +1367,7 @@
         "7d": null,
         "30d": null,
         "90d": null,
-        "all": null,
-        "custom": null
+        "all": null
       },
       "stats": {
         "LEVEL": null,
@@ -1724,8 +1701,7 @@
       "appearance": "外观",
       "account": "账户",
       "profile": "游戏档案",
-      "api": null,
-      "replays": null
+      "api": null
     },
     "saving": "保存中…",
     "saved": "已保存",
@@ -1820,8 +1796,7 @@
     },
     "progressHistory": {
       "title": null,
-      "description": null,
-      "subscription": null
+      "description": null
     },
     "appearance": {
       "description": "自定义他人看到的个人资料外观。"
@@ -1834,14 +1809,6 @@
       "title": "个人资料背景",
       "description": "选择您的个人资料页面展示的背景图像。",
       "tileLabel": "背景{n}"
-    },
-    "scene": {
-      "title": null,
-      "hint": null,
-      "reagent": null,
-      "empty": null,
-      "hiddenProfile": null,
-      "openStudio": null
     },
     "nightVision": {
       "title": "夜视仪",
@@ -1981,10 +1948,7 @@
           "studioLikes": "Reagent Studio 点赞",
           "studioReports": "Reagent Studio 举报",
           "auditEntries": "活动日志",
-          "apiAccess": null,
-          "subscription": null,
-          "replays": null,
-          "replayRecorders": null
+          "apiAccess": null
         }
       },
       "exportError": "无法创建你的数据导出。请稍后一分钟再试。",
@@ -2189,70 +2153,6 @@
         "PLAN_LIMIT_REACHED": null,
         "INTERNAL_ERROR": null
       }
-    },
-    "replays": {
-      "title": null,
-      "description": null,
-      "count": null,
-      "full": null,
-      "ended": null,
-      "empty": null,
-      "emptyNoSubscription": null,
-      "loadError": null,
-      "recordedAt": null,
-      "uploadedAt": null,
-      "duration": null,
-      "verified": null,
-      "open": null,
-      "openNamed": null,
-      "delete": null,
-      "deleteNamed": null,
-      "deleteTitle": null,
-      "deleteText": null,
-      "deleted": null,
-      "deleteError": null,
-      "popupBlocked": null,
-      "downloadFailed": null,
-      "viewerNoAnswer": null,
-      "pages": null,
-      "recorders": {
-        "title": null,
-        "description": null,
-        "empty": null,
-        "loadError": null,
-        "version": null,
-        "connected": null,
-        "lastUpload": null,
-        "neverUploaded": null,
-        "disconnect": null,
-        "disconnectNamed": null,
-        "disconnectTitle": null,
-        "disconnectText": null,
-        "disconnected": null,
-        "disconnectError": null,
-        "code": null,
-        "codeHint": null,
-        "check": null,
-        "full": null,
-        "confirmTitle": null,
-        "confirm": null,
-        "confirmText": null,
-        "device": null,
-        "recorder": null,
-        "requested": null,
-        "waiting": null,
-        "compare": null,
-        "otherCode": null,
-        "notAccepted": null,
-        "done": null
-      },
-      "errors": {
-        "CODE_INVALID": null,
-        "TOO_MANY_ATTEMPTS": null,
-        "RECORDER_LIMIT": null,
-        "CONNECT_UNAVAILABLE": null,
-        "connect": null
-      }
     }
   },
   "profileDeletionRequest": {
@@ -2301,6 +2201,9 @@
       "contactRequired": "请告诉我们您的联系方式。",
       "contactLength": "使用 {min} 到 {max} 个字符。",
       "messageLabel": "消息（可选）",
+      "emailLabel": null,
+      "emailHint": null,
+      "emailInvalid": null,
       "messageHint": "任何能表明该资料属于你的信息，例如好友代码或平台账号。",
       "confirm": "我拥有此个人资料，并理解删除是永久性的。",
       "confirmRequired": "发送请求前请先确认。",
